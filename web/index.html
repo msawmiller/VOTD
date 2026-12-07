@@ -693,6 +693,45 @@ html.layout-gallery .col { padding-top: 136px; }
   html.layout-gallery .gal-cap { grid-column: 1; margin-top: -14px; }
 }
 
+/* ================= Light theme: the whole page goes light; the Gallery band takes the art's lightest color.
+   Anything sitting on an image (video card, full-bleed overlay, art wall buttons) keeps white ink. ================= */
+html.theme-light {
+  color-scheme: light;
+  --canvas: #ffffff; --surface-primary: #f5f3f3; --surface-elevated: #ffffff; --surface-secondary: #e9e7e7;
+  --text-primary: #121212; --text-secondary: #5f5d5d; --text-tertiary: #8c8a8a; --text-everlight: #121212; --text-everwhite: #121212;
+  --border-subtle: rgba(18,18,18,.12); --border-default: rgba(18,18,18,.22); --active-selected: rgba(18,18,18,.07);
+  --btn-contrast-fill: #121212; --btn-contrast-text: #ffffff;
+}
+html.theme-light body { background: var(--canvas); }
+html.theme-light :focus-visible { outline-color: #121212; }
+html.theme-light .nav-item:hover, html.theme-light .recent:hover { background: rgba(18,18,18,.05); }
+html.theme-light .composer textarea:focus { border-color: #121212; }
+html.theme-light #bg::after { background: linear-gradient(to bottom, rgba(255,255,255,0) 35%, rgba(255,255,255,.55) 70%, #fff 100%); }
+html.theme-light .btn-stroked-m { border-color: currentColor; }
+html.theme-light .btn-stroked-m.on { background: var(--btn-contrast-fill); }
+html.theme-light .xcard, html.theme-light .qs-card { background: var(--surface-primary); }
+html.theme-light .logo-full { filter: invert(1) hue-rotate(180deg); }   /* white wordmark PNG → dark, red mark stays red */
+html.theme-light.tidy3 .verse-text { color: rgba(18,18,18,.92); }
+html.theme-light.tidy3 .dv-body { color: rgba(18,18,18,.84); }
+html.theme-light.tidy3 .cmt-text { color: rgba(18,18,18,.8); }
+html.theme-light.tidy3.layout-full .sp-left .verse-text { color: rgba(255,255,255,.92); }
+html.theme-light.tidy3.layout-full .sp-left .cmt-text { color: rgba(255,255,255,.8); }
+html.theme-light .replay-btn:hover, html.theme-light .toast, html.theme-light .dp-day.sel, html.theme-light .seg button.on { background: #121212; color: #fff; }
+html.theme-light .comments { box-shadow: 0 40px 100px rgba(0,0,0,.18), 0 0 0 1px rgba(0,0,0,.06); }
+html.theme-light .comment-backdrop { background: rgba(0,0,0,.3); }
+html.theme-light .day-pop, html.theme-light .vmenu { box-shadow: 0 16px 40px rgba(0,0,0,.16); }
+html.theme-light .qs-sparkles i { color: #f0b400; }
+/* white ink stays on anything over an image */
+html.theme-light :is(.video-card, .wall-dl, .more-btn, .sp-right),
+html.theme-light.layout-full .sp-left {
+  --text-everwhite: #fff; --text-everlight: #fff; --text-secondary: #bfbdbd; --text-tertiary: #b0aeae; --border-subtle: rgba(255,255,255,.15);
+}
+html.theme-light .wall-dl, html.theme-light .more-btn { color: #fff; }
+/* Gallery: the Watch link below the band reads the band's ink */
+html.theme-light.layout-gallery .fw { color: var(--sp-ink); }
+html.theme-light.layout-gallery .fw-by { color: var(--sp-ink2); }
+html.theme-light.layout-gallery .sp-right { box-shadow: 0 18px 50px rgba(0,0,0,.14); }
+
 /* day picker: layout + panel switches */
 .dp-opt { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; font-size: 12px; color: var(--text-secondary); }
 .dp-opt[hidden] { display: none; }
@@ -776,7 +815,7 @@ html.layout-gallery .col { padding-top: 136px; }
         <div class="dp-grid" id="dpGrid"></div>
         <div class="dp-foot"><span class="ref" id="dpRef"></span><button class="dp-link" id="dpToday" type="button">Today</button><button class="dp-link" id="dpOrig" type="button">Original</button></div>
         <div class="dp-opt"><span>Layout</span><div class="seg" id="segLayout"><button type="button" data-v="full">Full</button><button type="button" data-v="gallery">Gallery</button><button type="button" data-v="stack">Stacked</button></div></div>
-        <div class="dp-opt" id="optPanel"><span>Panel</span><div class="seg" id="segPanel"><button type="button" data-v="dark">Dark</button><button type="button" data-v="light">Light</button></div></div>
+        <div class="dp-opt" id="optPanel"><span>Theme</span><div class="seg" id="segPanel"><button type="button" data-v="dark">Dark</button><button type="button" data-v="light">Light</button></div></div>
         <p class="dp-hint"><kbd>&larr;</kbd> <kbd>&rarr;</kbd> step through days</p>
       </div>
     </div>
@@ -1310,7 +1349,6 @@ html.layout-gallery .col { padding-top: 136px; }
     function segs() {
       $$('#segLayout button').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-v') === layout); });
       $$('#segPanel button').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-v') === curPanel()); });
-      $('#optPanel').hidden = layout !== 'split' && layout !== 'gallery';   // the panel color only exists in Split and Gallery
     }
     function setLayout(mode) {
       layout = mode; stopWatching();
@@ -1324,14 +1362,18 @@ html.layout-gallery .col { padding-top: 136px; }
       try { localStorage.setItem('votd-layout', mode); } catch (e) {}
       segs(); if (window.fitVerseRef) window.fitVerseRef();
     }
-    /* Split and Gallery each remember their own panel color; Gallery starts light, like a print */
-    var galPanel = 'light';
-    try { galPanel = localStorage.getItem('votd-panel-gallery') || 'light'; } catch (e) {}
-    function curPanel() { return layout === 'gallery' ? galPanel : panel; }
-    function applyPanel() { html.classList.toggle('panel-light', (layout === 'split' || layout === 'gallery') && curPanel() === 'light'); }
+    /* page theme: dark (default) or light; in Gallery the band follows it (darkest vs lightest color of the art) */
+    var theme = 'dark';
+    try { theme = localStorage.getItem('votd-theme') === 'light' ? 'light' : 'dark'; } catch (e) {}
+    function curPanel() { return theme; }
+    function applyPanel() {
+      html.classList.toggle('theme-light', theme === 'light');
+      html.classList.toggle('panel-light', theme === 'light');
+      var m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute('content', theme === 'light' ? '#ffffff' : '#121212');
+    }
     function setPanel(p) {
-      if (layout === 'gallery') { galPanel = p; try { localStorage.setItem('votd-panel-gallery', p); } catch (e) {} }
-      else { panel = p; try { localStorage.setItem('votd-panel', p); } catch (e) {} }
+      theme = p === 'light' ? 'light' : 'dark';
+      try { localStorage.setItem('votd-theme', theme); localStorage.removeItem('votd-panel-gallery'); } catch (e) {}
       applyPanel(); segs();
     }
     $('#segLayout').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) setLayout(b.getAttribute('data-v')); });
