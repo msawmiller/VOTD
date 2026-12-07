@@ -10,7 +10,8 @@
           "public/**",
           "scraped-layout.json",
           "bible-chunk1.css",
-          "bible-chunk2.css"
+          "bible-chunk2.css",
+          "web/**"
         ]
       }
     }

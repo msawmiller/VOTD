@@ -422,6 +422,8 @@ function isCacheStale() {
 app.use('/fonts', express.static(join(__dirname, 'fonts')));
 app.use('/public', express.static(join(__dirname, 'public')));
 app.use('/images', express.static(join(__dirname, 'images')));
+// votd-web prototype (static page: layouts Split / Full / Gallery / Stacked, data in web/days.json)
+app.use('/web', express.static(join(__dirname, 'web')));
 app.get('/css/bible-chunk1.css', (_req, res) => res.sendFile(join(__dirname, 'bible-chunk1.css')));
 app.get('/css/bible-chunk2.css', (_req, res) => res.sendFile(join(__dirname, 'bible-chunk2.css')));
 
