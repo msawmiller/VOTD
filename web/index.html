@@ -660,8 +660,9 @@ html.layout-full .cmt-open span { font-size: 13px; letter-spacing: 0; text-trans
 html.layout-gallery .split { --g-edge: max(var(--sp-pad), calc((100% - 880px) / 2));
   display: grid; grid-template-columns: minmax(0, 300fr) minmax(0, 516fr); grid-template-rows: auto auto; column-gap: 64px; row-gap: 14px; align-items: start;
   height: auto; padding: 56px var(--g-edge) 76px; background: var(--sp-panel); color: var(--sp-ink); transition: background .5s ease; }
-/* light band: the image's dominant color (tools/palette.mjs galleryBg), not the split panel's muted tint */
-html.layout-gallery.panel-light .split { --sp-panel: var(--t-gallery-bg, var(--t-panel-light, #d9cfc6)); --sp-ink: var(--t-gallery-ink, var(--t-ink-light, #1f1a16)); --sp-accent: var(--t-gallery-accent, var(--t-accent-light, #8a3d0c)); }
+/* band colors come from the art itself (tools/palette.mjs): dark = the image's darkest color, light = its lightest */
+html.layout-gallery .split { --sp-panel: var(--t-gallery-dark, var(--t-panel-dark, #2a2622)); --sp-accent: var(--t-gallery-accent-dark, var(--t-accent-dark, #f0a050)); }
+html.layout-gallery.panel-light .split { --sp-panel: var(--t-gallery-light, var(--t-panel-light, #d9cfc6)); --sp-ink: var(--t-gallery-ink, var(--t-ink-light, #1f1a16)); --sp-accent: var(--t-gallery-accent, var(--t-accent-light, #8a3d0c)); }
 html.layout-gallery .sp-left { grid-row: 1 / span 2; position: static; background: none; }
 html.layout-gallery .sp-content { flex: none; padding: 4px 0 0; justify-content: flex-start; overflow: visible; }
 html.layout-gallery .sp-bar, html.layout-gallery .sp-shade, html.layout-gallery .sp-share { display: none; }
@@ -774,7 +775,7 @@ html.layout-gallery .col { padding-top: 136px; }
         </div>
         <div class="dp-grid" id="dpGrid"></div>
         <div class="dp-foot"><span class="ref" id="dpRef"></span><button class="dp-link" id="dpToday" type="button">Today</button><button class="dp-link" id="dpOrig" type="button">Original</button></div>
-        <div class="dp-opt"><span>Layout</span><div class="seg" id="segLayout"><button type="button" data-v="split">Split</button><button type="button" data-v="full">Full</button><button type="button" data-v="gallery">Gallery</button><button type="button" data-v="stack">Stacked</button></div></div>
+        <div class="dp-opt"><span>Layout</span><div class="seg" id="segLayout"><button type="button" data-v="full">Full</button><button type="button" data-v="gallery">Gallery</button><button type="button" data-v="stack">Stacked</button></div></div>
         <div class="dp-opt" id="optPanel"><span>Panel</span><div class="seg" id="segPanel"><button type="button" data-v="dark">Dark</button><button type="button" data-v="light">Light</button></div></div>
         <p class="dp-hint"><kbd>&larr;</kbd> <kbd>&rarr;</kbd> step through days</p>
       </div>
@@ -1272,7 +1273,7 @@ html.layout-gallery .col { padding-top: 136px; }
     var splitEl = $('#split'), spRight = $('#spRight'), spContent = $('#spContent'), spVideo = $('#spVideo');
     var heroSec = $('.hero'), heroLeft = $('.hero-left');
     var movable = [$('.verse-info'), $('#heroText'), $('.cta-block'), $('#cmtCard')];
-    var TV = { panelDark: '--t-panel-dark', accentDark: '--t-accent-dark', panelLight: '--t-panel-light', inkLight: '--t-ink-light', accentLight: '--t-accent-light', barDark: '--t-bar-dark', barAccent: '--t-bar-accent', galleryBg: '--t-gallery-bg', galleryInk: '--t-gallery-ink', galleryAccent: '--t-gallery-accent' };
+    var TV = { panelDark: '--t-panel-dark', accentDark: '--t-accent-dark', panelLight: '--t-panel-light', inkLight: '--t-ink-light', accentLight: '--t-accent-light', barDark: '--t-bar-dark', barAccent: '--t-bar-accent', galleryDark: '--t-gallery-dark', galleryAccentDark: '--t-gallery-accent-dark', galleryLight: '--t-gallery-light', galleryInk: '--t-gallery-ink', galleryAccent: '--t-gallery-accent' };
     function verseScale(t) { var n = (t || '').length; return n < 80 ? 1.15 : n < 140 ? 1 : n < 200 ? .86 : n < 280 ? .75 : .64; }
     function setSplit(v) {
       var th = v.theme || {};
@@ -1303,8 +1304,9 @@ html.layout-gallery .col { padding-top: 136px; }
     $('#galShare').addEventListener('click', function () { $('#spShare').click(); });
     $('#spShare').addEventListener('click', function () { var w = $('.wall'); if (w) w.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' }); });
 
-    var layout = 'split', panel = 'dark';
-    try { layout = localStorage.getItem('votd-layout') || 'split'; panel = localStorage.getItem('votd-panel') || 'dark'; } catch (e) {}
+    var layout = 'gallery', panel = 'dark';
+    try { layout = localStorage.getItem('votd-layout') || 'gallery'; panel = localStorage.getItem('votd-panel') || 'dark'; } catch (e) {}
+    if (['full', 'gallery', 'stack'].indexOf(layout) < 0) layout = 'gallery';   // Split was retired
     function segs() {
       $$('#segLayout button').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-v') === layout); });
       $$('#segPanel button').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-v') === curPanel()); });

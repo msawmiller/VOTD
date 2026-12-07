@@ -74,9 +74,11 @@
    "panelLight": "hsl(196 25% 80%)",
    "inkLight": "hsl(259 10% 13%)",
    "accentLight": "hsl(359 50% 42%)",
-   "galleryBg": "hsl(193 23% 80%)",
-   "galleryInk": "hsl(193 23% 14%)",
-   "galleryAccent": "hsl(193 33% 34%)",
+   "galleryDark": "hsl(347 15% 20%)",
+   "galleryAccentDark": "hsl(347 30% 68%)",
+   "galleryLight": "hsl(196 13% 78%)",
+   "galleryInk": "hsl(196 13% 13%)",
+   "galleryAccent": "hsl(196 30% 32%)",
    "barDark": "hsl(259 10% 8%)",
    "barAccent": "hsl(359 55% 40%)"
   }
@@ -137,9 +139,11 @@
    "panelLight": "hsl(200 13% 80%)",
    "inkLight": "hsl(51 15% 13%)",
    "accentLight": "hsl(54 50% 32%)",
-   "galleryBg": "hsl(206 4% 82%)",
-   "galleryInk": "hsl(206 4% 14%)",
-   "galleryAccent": "hsl(206 30% 34%)",
+   "galleryDark": "hsl(90 46% 12%)",
+   "galleryAccentDark": "hsl(90 61% 68%)",
+   "galleryLight": "hsl(190 2% 78%)",
+   "galleryInk": "hsl(190 2% 13%)",
+   "galleryAccent": "hsl(190 30% 32%)",
    "barDark": "hsl(51 25% 8%)",
    "barAccent": "hsl(54 55% 32%)"
   }
@@ -214,9 +218,11 @@
    "panelLight": "hsl(0 0% 80%)",
    "inkLight": "hsl(0 0% 13%)",
    "accentLight": "hsl(0 50% 42%)",
-   "galleryBg": "hsl(0 0% 82%)",
-   "galleryInk": "hsl(0 0% 14%)",
-   "galleryAccent": "hsl(0 30% 34%)",
+   "galleryDark": "hsl(0 0% 16%)",
+   "galleryAccentDark": "hsl(0 30% 68%)",
+   "galleryLight": "hsl(0 0% 78%)",
+   "galleryInk": "hsl(0 0% 13%)",
+   "galleryAccent": "hsl(0 30% 32%)",
    "barDark": "hsl(0 0% 8%)",
    "barAccent": "hsl(0 55% 40%)"
   }
@@ -303,9 +309,11 @@
    "panelLight": "hsl(27 17% 80%)",
    "inkLight": "hsl(211 15% 13%)",
    "accentLight": "hsl(34 50% 42%)",
-   "galleryBg": "hsl(211 28% 80%)",
-   "galleryInk": "hsl(211 28% 14%)",
-   "galleryAccent": "hsl(211 38% 34%)",
+   "galleryDark": "hsl(210 8% 7%)",
+   "galleryAccentDark": "hsl(210 30% 68%)",
+   "galleryLight": "hsl(34 19% 78%)",
+   "galleryInk": "hsl(34 19% 13%)",
+   "galleryAccent": "hsl(34 34% 32%)",
    "barDark": "hsl(211 24% 8%)",
    "barAccent": "hsl(34 55% 40%)"
   }
@@ -399,9 +407,11 @@
    "panelLight": "hsl(196 22% 80%)",
    "inkLight": "hsl(196 15% 13%)",
    "accentLight": "hsl(191 50% 42%)",
-   "galleryBg": "hsl(196 25% 80%)",
-   "galleryInk": "hsl(196 25% 14%)",
-   "galleryAccent": "hsl(196 35% 34%)",
+   "galleryDark": "hsl(3 8% 13%)",
+   "galleryAccentDark": "hsl(3 30% 68%)",
+   "galleryLight": "hsl(194 21% 78%)",
+   "galleryInk": "hsl(194 21% 13%)",
+   "galleryAccent": "hsl(194 36% 32%)",
    "barDark": "hsl(196 20% 8%)",
    "barAccent": "hsl(191 55% 40%)"
   }
@@ -474,9 +484,11 @@
    "panelLight": "hsl(192 25% 80%)",
    "inkLight": "hsl(191 15% 13%)",
    "accentLight": "hsl(192 68% 39%)",
-   "galleryBg": "hsl(197 58% 80%)",
-   "galleryInk": "hsl(197 30% 14%)",
-   "galleryAccent": "hsl(197 68% 34%)",
+   "galleryDark": "hsl(97 31% 11%)",
+   "galleryAccentDark": "hsl(97 46% 68%)",
+   "galleryLight": "hsl(197 55% 78%)",
+   "galleryInk": "hsl(197 30% 13%)",
+   "galleryAccent": "hsl(197 70% 32%)",
    "barDark": "hsl(191 25% 8%)",
    "barAccent": "hsl(192 68% 39%)"
   }
@@ -550,9 +562,11 @@
    "panelLight": "hsl(209 25% 80%)",
    "inkLight": "hsl(225 15% 13%)",
    "accentLight": "hsl(206 50% 42%)",
-   "galleryBg": "hsl(209 30% 80%)",
-   "galleryInk": "hsl(209 30% 14%)",
-   "galleryAccent": "hsl(209 40% 34%)",
+   "galleryDark": "hsl(71 1% 11%)",
+   "galleryAccentDark": "hsl(71 30% 68%)",
+   "galleryLight": "hsl(210 27% 78%)",
+   "galleryInk": "hsl(210 27% 13%)",
+   "galleryAccent": "hsl(210 42% 32%)",
    "barDark": "hsl(225 24% 8%)",
    "barAccent": "hsl(206 55% 40%)"
   }
@@ -654,9 +668,11 @@
    "panelLight": "hsl(25 16% 80%)",
    "inkLight": "hsl(23 15% 13%)",
    "accentLight": "hsl(22 50% 42%)",
-   "galleryBg": "hsl(19 44% 80%)",
-   "galleryInk": "hsl(19 30% 14%)",
-   "galleryAccent": "hsl(19 54% 34%)",
+   "galleryDark": "hsl(169 12% 7%)",
+   "galleryAccentDark": "hsl(169 30% 68%)",
+   "galleryLight": "hsl(23 15% 78%)",
+   "galleryInk": "hsl(23 15% 13%)",
+   "galleryAccent": "hsl(23 30% 32%)",
    "barDark": "hsl(23 25% 8%)",
    "barAccent": "hsl(22 55% 40%)"
   }
@@ -742,9 +758,11 @@
    "panelLight": "hsl(210 11% 80%)",
    "inkLight": "hsl(202 15% 13%)",
    "accentLight": "hsl(202 55% 32%)",
-   "galleryBg": "hsl(201 58% 80%)",
-   "galleryInk": "hsl(201 30% 14%)",
-   "galleryAccent": "hsl(201 68% 34%)",
+   "galleryDark": "hsl(202 50% 20%)",
+   "galleryAccentDark": "hsl(202 70% 68%)",
+   "galleryLight": "hsl(346 6% 78%)",
+   "galleryInk": "hsl(346 6% 13%)",
+   "galleryAccent": "hsl(346 30% 32%)",
    "barDark": "hsl(202 25% 8%)",
    "barAccent": "hsl(202 55% 32%)"
   }
@@ -846,9 +864,11 @@
    "panelLight": "hsl(43 25% 80%)",
    "inkLight": "hsl(23 15% 13%)",
    "accentLight": "hsl(52 61% 42%)",
-   "galleryBg": "hsl(43 29% 80%)",
-   "galleryInk": "hsl(43 29% 14%)",
-   "galleryAccent": "hsl(43 39% 34%)",
+   "galleryDark": "hsl(69 11% 20%)",
+   "galleryAccentDark": "hsl(69 30% 68%)",
+   "galleryLight": "hsl(52 28% 80%)",
+   "galleryInk": "hsl(52 28% 13%)",
+   "galleryAccent": "hsl(52 43% 32%)",
    "barDark": "hsl(23 18% 8%)",
    "barAccent": "hsl(52 61% 40%)"
   }
@@ -929,9 +949,11 @@
    "panelLight": "hsl(31 25% 80%)",
    "inkLight": "hsl(36 15% 13%)",
    "accentLight": "hsl(31 50% 42%)",
-   "galleryBg": "hsl(39 48% 80%)",
-   "galleryInk": "hsl(39 30% 14%)",
-   "galleryAccent": "hsl(39 58% 34%)",
+   "galleryDark": "hsl(18 26% 15%)",
+   "galleryAccentDark": "hsl(18 41% 68%)",
+   "galleryLight": "hsl(39 42% 78%)",
+   "galleryInk": "hsl(39 30% 13%)",
+   "galleryAccent": "hsl(39 57% 32%)",
    "barDark": "hsl(36 25% 8%)",
    "barAccent": "hsl(31 55% 40%)"
   }
@@ -999,9 +1021,11 @@
    "panelLight": "hsl(80 25% 80%)",
    "inkLight": "hsl(78 15% 13%)",
    "accentLight": "hsl(82 50% 42%)",
-   "galleryBg": "hsl(80 31% 80%)",
-   "galleryInk": "hsl(80 30% 14%)",
-   "galleryAccent": "hsl(80 41% 34%)",
+   "galleryDark": "hsl(86 24% 20%)",
+   "galleryAccentDark": "hsl(86 39% 68%)",
+   "galleryLight": "hsl(208 18% 85%)",
+   "galleryInk": "hsl(208 18% 13%)",
+   "galleryAccent": "hsl(208 33% 32%)",
    "barDark": "hsl(78 25% 8%)",
    "barAccent": "hsl(82 55% 40%)"
   }
@@ -1090,9 +1114,11 @@
    "panelLight": "hsl(15 25% 80%)",
    "inkLight": "hsl(20 15% 13%)",
    "accentLight": "hsl(16 50% 42%)",
-   "galleryBg": "hsl(0 24% 80%)",
-   "galleryInk": "hsl(0 24% 14%)",
-   "galleryAccent": "hsl(0 34% 34%)",
+   "galleryDark": "hsl(15 47% 20%)",
+   "galleryAccentDark": "hsl(15 62% 68%)",
+   "galleryLight": "hsl(4 21% 78%)",
+   "galleryInk": "hsl(4 21% 13%)",
+   "galleryAccent": "hsl(4 36% 32%)",
    "barDark": "hsl(20 25% 8%)",
    "barAccent": "hsl(16 55% 40%)"
   }
@@ -1165,9 +1191,11 @@
    "panelLight": "hsl(4 25% 80%)",
    "inkLight": "hsl(348 15% 13%)",
    "accentLight": "hsl(197 73% 32%)",
-   "galleryBg": "hsl(197 58% 80%)",
-   "galleryInk": "hsl(197 30% 14%)",
-   "galleryAccent": "hsl(197 68% 34%)",
+   "galleryDark": "hsl(201 45% 20%)",
+   "galleryAccentDark": "hsl(201 60% 68%)",
+   "galleryLight": "hsl(197 34% 78%)",
+   "galleryInk": "hsl(197 30% 13%)",
+   "galleryAccent": "hsl(197 49% 32%)",
    "barDark": "hsl(348 25% 8%)",
    "barAccent": "hsl(197 73% 32%)"
   }
@@ -1248,9 +1276,11 @@
    "panelLight": "hsl(23 13% 80%)",
    "inkLight": "hsl(18 15% 13%)",
    "accentLight": "hsl(13 50% 41%)",
-   "galleryBg": "hsl(14 52% 80%)",
-   "galleryInk": "hsl(14 30% 14%)",
-   "galleryAccent": "hsl(14 62% 34%)",
+   "galleryDark": "hsl(12 50% 18%)",
+   "galleryAccentDark": "hsl(12 67% 68%)",
+   "galleryLight": "hsl(204 11% 82%)",
+   "galleryInk": "hsl(204 11% 13%)",
+   "galleryAccent": "hsl(204 30% 32%)",
    "barDark": "hsl(18 25% 8%)",
    "barAccent": "hsl(13 55% 40%)"
   }
@@ -1338,9 +1368,11 @@
    "panelLight": "hsl(192 2% 80%)",
    "inkLight": "hsl(188 15% 13%)",
    "accentLight": "hsl(188 50% 42%)",
-   "galleryBg": "hsl(188 30% 80%)",
-   "galleryInk": "hsl(188 30% 14%)",
-   "galleryAccent": "hsl(188 40% 34%)",
+   "galleryDark": "hsl(188 32% 19%)",
+   "galleryAccentDark": "hsl(188 47% 68%)",
+   "galleryLight": "hsl(3 31% 78%)",
+   "galleryInk": "hsl(3 30% 13%)",
+   "galleryAccent": "hsl(3 46% 32%)",
    "barDark": "hsl(188 25% 8%)",
    "barAccent": "hsl(188 55% 40%)"
   }
@@ -1421,9 +1453,11 @@
    "panelLight": "hsl(189 25% 80%)",
    "inkLight": "hsl(189 15% 13%)",
    "accentLight": "hsl(189 90% 42%)",
-   "galleryBg": "hsl(189 58% 80%)",
-   "galleryInk": "hsl(189 30% 14%)",
-   "galleryAccent": "hsl(189 68% 34%)",
+   "galleryDark": "hsl(195 50% 20%)",
+   "galleryAccentDark": "hsl(195 70% 68%)",
+   "galleryLight": "hsl(195 55% 88%)",
+   "galleryInk": "hsl(195 30% 13%)",
+   "galleryAccent": "hsl(195 70% 32%)",
    "barDark": "hsl(189 25% 8%)",
    "barAccent": "hsl(189 90% 40%)"
   }
@@ -1504,9 +1538,11 @@
    "panelLight": "hsl(38 25% 80%)",
    "inkLight": "hsl(32 15% 13%)",
    "accentLight": "hsl(37 50% 42%)",
-   "galleryBg": "hsl(32 37% 80%)",
-   "galleryInk": "hsl(32 30% 14%)",
-   "galleryAccent": "hsl(32 47% 34%)",
+   "galleryDark": "hsl(19 50% 7%)",
+   "galleryAccentDark": "hsl(19 70% 68%)",
+   "galleryLight": "hsl(39 31% 78%)",
+   "galleryInk": "hsl(39 30% 13%)",
+   "galleryAccent": "hsl(39 46% 32%)",
    "barDark": "hsl(32 25% 8%)",
    "barAccent": "hsl(37 55% 40%)"
   }
@@ -1600,9 +1636,11 @@
    "panelLight": "hsl(357 25% 80%)",
    "inkLight": "hsl(0 15% 13%)",
    "accentLight": "hsl(357 50% 42%)",
-   "galleryBg": "hsl(0 37% 80%)",
-   "galleryInk": "hsl(0 30% 14%)",
-   "galleryAccent": "hsl(0 47% 34%)",
+   "galleryDark": "hsl(0 30% 20%)",
+   "galleryAccentDark": "hsl(0 45% 68%)",
+   "galleryLight": "hsl(359 29% 78%)",
+   "galleryInk": "hsl(359 29% 13%)",
+   "galleryAccent": "hsl(359 44% 32%)",
    "barDark": "hsl(0 25% 8%)",
    "barAccent": "hsl(357 55% 40%)"
   }
@@ -1690,9 +1728,11 @@
    "panelLight": "hsl(35 25% 80%)",
    "inkLight": "hsl(38 15% 13%)",
    "accentLight": "hsl(35 50% 42%)",
-   "galleryBg": "hsl(35 49% 80%)",
-   "galleryInk": "hsl(35 30% 14%)",
-   "galleryAccent": "hsl(35 59% 34%)",
+   "galleryDark": "hsl(36 50% 18%)",
+   "galleryAccentDark": "hsl(36 70% 68%)",
+   "galleryLight": "hsl(35 49% 78%)",
+   "galleryInk": "hsl(35 30% 13%)",
+   "galleryAccent": "hsl(35 64% 32%)",
    "barDark": "hsl(38 25% 8%)",
    "barAccent": "hsl(35 55% 40%)"
   }
@@ -1773,9 +1813,11 @@
    "panelLight": "hsl(1 25% 80%)",
    "inkLight": "hsl(339 15% 13%)",
    "accentLight": "hsl(33 92% 42%)",
-   "galleryBg": "hsl(339 39% 80%)",
-   "galleryInk": "hsl(339 30% 14%)",
-   "galleryAccent": "hsl(339 49% 34%)",
+   "galleryDark": "hsl(336 30% 17%)",
+   "galleryAccentDark": "hsl(336 45% 68%)",
+   "galleryLight": "hsl(24 55% 78%)",
+   "galleryInk": "hsl(24 30% 13%)",
+   "galleryAccent": "hsl(24 70% 32%)",
    "barDark": "hsl(339 25% 8%)",
    "barAccent": "hsl(33 92% 40%)"
   }
@@ -1863,9 +1905,11 @@
    "panelLight": "hsl(194 25% 80%)",
    "inkLight": "hsl(191 15% 13%)",
    "accentLight": "hsl(194 62% 42%)",
-   "galleryBg": "hsl(194 58% 80%)",
-   "galleryInk": "hsl(194 30% 14%)",
-   "galleryAccent": "hsl(194 68% 34%)",
+   "galleryDark": "hsl(300 16% 7%)",
+   "galleryAccentDark": "hsl(300 31% 68%)",
+   "galleryLight": "hsl(192 45% 78%)",
+   "galleryInk": "hsl(192 30% 13%)",
+   "galleryAccent": "hsl(192 60% 32%)",
    "barDark": "hsl(191 18% 8%)",
    "barAccent": "hsl(194 62% 40%)"
   }
@@ -1933,9 +1977,11 @@
    "panelLight": "hsl(17 25% 80%)",
    "inkLight": "hsl(9 13% 13%)",
    "accentLight": "hsl(18 50% 42%)",
-   "galleryBg": "hsl(197 31% 80%)",
-   "galleryInk": "hsl(197 30% 14%)",
-   "galleryAccent": "hsl(197 41% 34%)",
+   "galleryDark": "hsl(14 23% 20%)",
+   "galleryAccentDark": "hsl(14 38% 68%)",
+   "galleryLight": "hsl(6 11% 86%)",
+   "galleryInk": "hsl(6 11% 13%)",
+   "galleryAccent": "hsl(6 30% 32%)",
    "barDark": "hsl(9 13% 8%)",
    "barAccent": "hsl(18 55% 40%)"
   }
@@ -1996,9 +2042,11 @@
    "panelLight": "hsl(37 17% 80%)",
    "inkLight": "hsl(60 15% 13%)",
    "accentLight": "hsl(49 50% 32%)",
-   "galleryBg": "hsl(37 22% 80%)",
-   "galleryInk": "hsl(37 22% 14%)",
-   "galleryAccent": "hsl(37 32% 34%)",
+   "galleryDark": "hsl(54 28% 18%)",
+   "galleryAccentDark": "hsl(54 43% 68%)",
+   "galleryLight": "hsl(39 25% 78%)",
+   "galleryInk": "hsl(39 25% 13%)",
+   "galleryAccent": "hsl(39 40% 32%)",
    "barDark": "hsl(60 25% 8%)",
    "barAccent": "hsl(49 55% 32%)"
   }
@@ -2058,9 +2106,11 @@
    "panelLight": "hsl(40 25% 80%)",
    "inkLight": "hsl(36 15% 13%)",
    "accentLight": "hsl(36 50% 42%)",
-   "galleryBg": "hsl(36 26% 80%)",
-   "galleryInk": "hsl(36 26% 14%)",
-   "galleryAccent": "hsl(36 36% 34%)",
+   "galleryDark": "hsl(333 8% 12%)",
+   "galleryAccentDark": "hsl(333 30% 68%)",
+   "galleryLight": "hsl(5 7% 78%)",
+   "galleryInk": "hsl(5 7% 13%)",
+   "galleryAccent": "hsl(5 30% 32%)",
    "barDark": "hsl(36 23% 8%)",
    "barAccent": "hsl(36 55% 40%)"
   }
@@ -2134,9 +2184,11 @@
    "panelLight": "hsl(0 0% 80%)",
    "inkLight": "hsl(0 0% 13%)",
    "accentLight": "hsl(0 50% 42%)",
-   "galleryBg": "hsl(0 0% 82%)",
-   "galleryInk": "hsl(0 0% 14%)",
-   "galleryAccent": "hsl(0 30% 34%)",
+   "galleryDark": "hsl(270 0% 7%)",
+   "galleryAccentDark": "hsl(270 30% 68%)",
+   "galleryLight": "hsl(270 0% 78%)",
+   "galleryInk": "hsl(270 0% 13%)",
+   "galleryAccent": "hsl(270 30% 32%)",
    "barDark": "hsl(0 0% 8%)",
    "barAccent": "hsl(0 55% 40%)"
   }
@@ -2197,9 +2249,11 @@
    "panelLight": "hsl(192 25% 80%)",
    "inkLight": "hsl(195 15% 13%)",
    "accentLight": "hsl(0 96% 35%)",
-   "galleryBg": "hsl(197 29% 80%)",
-   "galleryInk": "hsl(197 29% 14%)",
-   "galleryAccent": "hsl(197 39% 34%)",
+   "galleryDark": "hsl(360 50% 20%)",
+   "galleryAccentDark": "hsl(360 70% 68%)",
+   "galleryLight": "hsl(31 15% 78%)",
+   "galleryInk": "hsl(31 15% 13%)",
+   "galleryAccent": "hsl(31 30% 32%)",
    "barDark": "hsl(195 24% 8%)",
    "barAccent": "hsl(0 96% 35%)"
   }
@@ -2260,9 +2314,11 @@
    "panelLight": "hsl(0 0% 80%)",
    "inkLight": "hsl(0 0% 13%)",
    "accentLight": "hsl(0 50% 42%)",
-   "galleryBg": "hsl(0 0% 82%)",
-   "galleryInk": "hsl(0 0% 14%)",
-   "galleryAccent": "hsl(0 30% 34%)",
+   "galleryDark": "hsl(0 0% 9%)",
+   "galleryAccentDark": "hsl(0 30% 68%)",
+   "galleryLight": "hsl(0 0% 78%)",
+   "galleryInk": "hsl(0 0% 13%)",
+   "galleryAccent": "hsl(0 30% 32%)",
    "barDark": "hsl(0 0% 8%)",
    "barAccent": "hsl(0 55% 40%)"
   }
@@ -2330,9 +2386,11 @@
    "panelLight": "hsl(164 25% 80%)",
    "inkLight": "hsl(170 15% 13%)",
    "accentLight": "hsl(21 89% 42%)",
-   "galleryBg": "hsl(170 58% 80%)",
-   "galleryInk": "hsl(170 30% 14%)",
-   "galleryAccent": "hsl(170 68% 34%)",
+   "galleryDark": "hsl(169 50% 20%)",
+   "galleryAccentDark": "hsl(169 70% 68%)",
+   "galleryLight": "hsl(169 55% 78%)",
+   "galleryInk": "hsl(169 30% 13%)",
+   "galleryAccent": "hsl(169 70% 32%)",
    "barDark": "hsl(170 25% 8%)",
    "barAccent": "hsl(21 89% 40%)"
   }
@@ -2434,9 +2492,11 @@
    "panelLight": "hsl(53 24% 80%)",
    "inkLight": "hsl(37 15% 13%)",
    "accentLight": "hsl(44 50% 42%)",
-   "galleryBg": "hsl(53 28% 80%)",
-   "galleryInk": "hsl(53 28% 14%)",
-   "galleryAccent": "hsl(53 38% 34%)",
+   "galleryDark": "hsl(40 28% 9%)",
+   "galleryAccentDark": "hsl(40 43% 68%)",
+   "galleryLight": "hsl(50 26% 78%)",
+   "galleryInk": "hsl(50 26% 13%)",
+   "galleryAccent": "hsl(50 41% 32%)",
    "barDark": "hsl(37 25% 8%)",
    "barAccent": "hsl(44 55% 40%)"
   }
@@ -2517,9 +2577,11 @@
    "panelLight": "hsl(170 25% 80%)",
    "inkLight": "hsl(172 15% 13%)",
    "accentLight": "hsl(170 55% 42%)",
-   "galleryBg": "hsl(172 31% 80%)",
-   "galleryInk": "hsl(172 30% 14%)",
-   "galleryAccent": "hsl(172 41% 34%)",
+   "galleryDark": "hsl(308 1% 15%)",
+   "galleryAccentDark": "hsl(308 30% 68%)",
+   "galleryLight": "hsl(171 21% 78%)",
+   "galleryInk": "hsl(171 21% 13%)",
+   "galleryAccent": "hsl(171 36% 32%)",
    "barDark": "hsl(172 25% 8%)",
    "barAccent": "hsl(170 55% 40%)"
   }
@@ -2580,9 +2642,11 @@
    "panelLight": "hsl(195 25% 80%)",
    "inkLight": "hsl(326 15% 13%)",
    "accentLight": "hsl(352 50% 42%)",
-   "galleryBg": "hsl(326 22% 80%)",
-   "galleryInk": "hsl(326 22% 14%)",
-   "galleryAccent": "hsl(326 32% 34%)",
+   "galleryDark": "hsl(207 30% 7%)",
+   "galleryAccentDark": "hsl(207 45% 68%)",
+   "galleryLight": "hsl(294 8% 78%)",
+   "galleryInk": "hsl(294 8% 13%)",
+   "galleryAccent": "hsl(294 30% 32%)",
    "barDark": "hsl(326 18% 8%)",
    "barAccent": "hsl(352 55% 40%)"
   }
@@ -2643,9 +2707,11 @@
    "panelLight": "hsl(359 25% 80%)",
    "inkLight": "hsl(0 15% 13%)",
    "accentLight": "hsl(359 77% 42%)",
-   "galleryBg": "hsl(359 58% 80%)",
-   "galleryInk": "hsl(359 30% 14%)",
-   "galleryAccent": "hsl(359 68% 34%)",
+   "galleryDark": "hsl(360 50% 20%)",
+   "galleryAccentDark": "hsl(360 70% 68%)",
+   "galleryLight": "hsl(360 55% 78%)",
+   "galleryInk": "hsl(360 30% 13%)",
+   "galleryAccent": "hsl(360 70% 32%)",
    "barDark": "hsl(0 25% 8%)",
    "barAccent": "hsl(359 77% 40%)"
   }
@@ -2727,9 +2793,11 @@
    "panelLight": "hsl(49 8% 80%)",
    "inkLight": "hsl(197 15% 13%)",
    "accentLight": "hsl(37 96% 42%)",
-   "galleryBg": "hsl(41 58% 80%)",
-   "galleryInk": "hsl(41 30% 14%)",
-   "galleryAccent": "hsl(41 68% 34%)",
+   "galleryDark": "hsl(199 34% 14%)",
+   "galleryAccentDark": "hsl(199 49% 68%)",
+   "galleryLight": "hsl(38 55% 78%)",
+   "galleryInk": "hsl(38 30% 13%)",
+   "galleryAccent": "hsl(38 70% 32%)",
    "barDark": "hsl(197 25% 8%)",
    "barAccent": "hsl(37 96% 40%)"
   }
@@ -2804,9 +2872,11 @@
    "panelLight": "hsl(158 25% 80%)",
    "inkLight": "hsl(160 15% 13%)",
    "accentLight": "hsl(2 50% 42%)",
-   "galleryBg": "hsl(158 35% 80%)",
-   "galleryInk": "hsl(158 30% 14%)",
-   "galleryAccent": "hsl(158 45% 34%)",
+   "galleryDark": "hsl(4 37% 17%)",
+   "galleryAccentDark": "hsl(4 52% 68%)",
+   "galleryLight": "hsl(156 31% 78%)",
+   "galleryInk": "hsl(156 30% 13%)",
+   "galleryAccent": "hsl(156 46% 32%)",
    "barDark": "hsl(160 25% 8%)",
    "barAccent": "hsl(2 55% 40%)"
   }
@@ -2881,9 +2951,11 @@
    "panelLight": "hsl(27 21% 80%)",
    "inkLight": "hsl(25 14% 13%)",
    "accentLight": "hsl(28 50% 42%)",
-   "galleryBg": "hsl(25 22% 80%)",
-   "galleryInk": "hsl(25 22% 14%)",
-   "galleryAccent": "hsl(25 32% 34%)",
+   "galleryDark": "hsl(24 13% 10%)",
+   "galleryAccentDark": "hsl(24 30% 68%)",
+   "galleryLight": "hsl(0 0% 90%)",
+   "galleryInk": "hsl(0 0% 13%)",
+   "galleryAccent": "hsl(0 30% 32%)",
    "barDark": "hsl(25 14% 8%)",
    "barAccent": "hsl(28 55% 40%)"
   }
@@ -2951,9 +3023,11 @@
    "panelLight": "hsl(18 25% 80%)",
    "inkLight": "hsl(24 15% 13%)",
    "accentLight": "hsl(7 50% 42%)",
-   "galleryBg": "hsl(16 58% 80%)",
-   "galleryInk": "hsl(16 30% 14%)",
-   "galleryAccent": "hsl(16 68% 34%)",
+   "galleryDark": "hsl(178 13% 10%)",
+   "galleryAccentDark": "hsl(178 30% 68%)",
+   "galleryLight": "hsl(21 13% 78%)",
+   "galleryInk": "hsl(21 13% 13%)",
+   "galleryAccent": "hsl(21 30% 32%)",
    "barDark": "hsl(24 25% 8%)",
    "barAccent": "hsl(7 55% 40%)"
   }
@@ -3035,9 +3109,11 @@
    "panelLight": "hsl(30 25% 80%)",
    "inkLight": "hsl(29 15% 13%)",
    "accentLight": "hsl(30 50% 35%)",
-   "galleryBg": "hsl(29 39% 80%)",
-   "galleryInk": "hsl(29 30% 14%)",
-   "galleryAccent": "hsl(29 49% 34%)",
+   "galleryDark": "hsl(29 7% 14%)",
+   "galleryAccentDark": "hsl(29 30% 68%)",
+   "galleryLight": "hsl(29 0% 90%)",
+   "galleryInk": "hsl(29 0% 13%)",
+   "galleryAccent": "hsl(29 30% 32%)",
    "barDark": "hsl(29 25% 8%)",
    "barAccent": "hsl(30 55% 35%)"
   }
@@ -3106,9 +3182,11 @@
    "panelLight": "hsl(38 25% 80%)",
    "inkLight": "hsl(38 15% 13%)",
    "accentLight": "hsl(38 70% 42%)",
-   "galleryBg": "hsl(30 22% 80%)",
-   "galleryInk": "hsl(30 22% 14%)",
-   "galleryAccent": "hsl(30 32% 34%)",
+   "galleryDark": "hsl(38 30% 20%)",
+   "galleryAccentDark": "hsl(38 45% 68%)",
+   "galleryLight": "hsl(28 11% 80%)",
+   "galleryInk": "hsl(28 11% 13%)",
+   "galleryAccent": "hsl(28 30% 32%)",
    "barDark": "hsl(38 25% 8%)",
    "barAccent": "hsl(38 70% 40%)"
   }
@@ -3191,9 +3269,11 @@
    "panelLight": "hsl(20 24% 80%)",
    "inkLight": "hsl(202 15% 13%)",
    "accentLight": "hsl(34 50% 42%)",
-   "galleryBg": "hsl(214 22% 80%)",
-   "galleryInk": "hsl(214 22% 14%)",
-   "galleryAccent": "hsl(214 32% 34%)",
+   "galleryDark": "hsl(11 11% 12%)",
+   "galleryAccentDark": "hsl(11 30% 68%)",
+   "galleryLight": "hsl(214 12% 78%)",
+   "galleryInk": "hsl(214 12% 13%)",
+   "galleryAccent": "hsl(214 30% 32%)",
    "barDark": "hsl(202 25% 8%)",
    "barAccent": "hsl(34 55% 40%)"
   }
@@ -3276,9 +3356,11 @@
    "panelLight": "hsl(319 25% 80%)",
    "inkLight": "hsl(266 15% 13%)",
    "accentLight": "hsl(197 80% 34%)",
-   "galleryBg": "hsl(211 58% 80%)",
-   "galleryInk": "hsl(211 30% 14%)",
-   "galleryAccent": "hsl(211 68% 34%)",
+   "galleryDark": "hsl(220 43% 20%)",
+   "galleryAccentDark": "hsl(220 58% 68%)",
+   "galleryLight": "hsl(12 40% 79%)",
+   "galleryInk": "hsl(12 30% 13%)",
+   "galleryAccent": "hsl(12 55% 32%)",
    "barDark": "hsl(266 25% 8%)",
    "barAccent": "hsl(197 80% 34%)"
   }
@@ -3375,9 +3457,11 @@
    "panelLight": "hsl(18 6% 80%)",
    "inkLight": "hsl(22 15% 13%)",
    "accentLight": "hsl(22 50% 42%)",
-   "galleryBg": "hsl(198 48% 80%)",
-   "galleryInk": "hsl(198 30% 14%)",
-   "galleryAccent": "hsl(198 58% 34%)",
+   "galleryDark": "hsl(200 29% 20%)",
+   "galleryAccentDark": "hsl(200 44% 68%)",
+   "galleryLight": "hsl(164 19% 90%)",
+   "galleryInk": "hsl(164 19% 13%)",
+   "galleryAccent": "hsl(164 34% 32%)",
    "barDark": "hsl(22 25% 8%)",
    "barAccent": "hsl(22 55% 40%)"
   }
@@ -3474,9 +3558,11 @@
    "panelLight": "hsl(119 19% 80%)",
    "inkLight": "hsl(240 7% 13%)",
    "accentLight": "hsl(128 50% 42%)",
-   "galleryBg": "hsl(120 40% 80%)",
-   "galleryInk": "hsl(120 30% 14%)",
-   "galleryAccent": "hsl(120 50% 34%)",
+   "galleryDark": "hsl(104 0% 7%)",
+   "galleryAccentDark": "hsl(104 30% 68%)",
+   "galleryLight": "hsl(119 34% 78%)",
+   "galleryInk": "hsl(119 30% 13%)",
+   "galleryAccent": "hsl(119 49% 32%)",
    "barDark": "hsl(240 7% 8%)",
    "barAccent": "hsl(128 55% 40%)"
   }
@@ -3552,9 +3638,11 @@
    "panelLight": "hsl(180 22% 80%)",
    "inkLight": "hsl(168 15% 13%)",
    "accentLight": "hsl(188 50% 42%)",
-   "galleryBg": "hsl(188 37% 80%)",
-   "galleryInk": "hsl(188 30% 14%)",
-   "galleryAccent": "hsl(188 47% 34%)",
+   "galleryDark": "hsl(155 28% 13%)",
+   "galleryAccentDark": "hsl(155 43% 68%)",
+   "galleryLight": "hsl(186 33% 78%)",
+   "galleryInk": "hsl(186 30% 13%)",
+   "galleryAccent": "hsl(186 48% 32%)",
    "barDark": "hsl(168 25% 8%)",
    "barAccent": "hsl(188 55% 40%)"
   }
@@ -3621,9 +3709,11 @@
    "panelLight": "hsl(28 25% 80%)",
    "inkLight": "hsl(29 15% 13%)",
    "accentLight": "hsl(29 50% 37%)",
-   "galleryBg": "hsl(29 25% 80%)",
-   "galleryInk": "hsl(29 25% 14%)",
-   "galleryAccent": "hsl(29 35% 34%)",
+   "galleryDark": "hsl(101 14% 7%)",
+   "galleryAccentDark": "hsl(101 30% 68%)",
+   "galleryLight": "hsl(44 4% 80%)",
+   "galleryInk": "hsl(44 4% 13%)",
+   "galleryAccent": "hsl(44 30% 32%)",
    "barDark": "hsl(29 22% 8%)",
    "barAccent": "hsl(29 55% 37%)"
   }
@@ -3699,9 +3789,11 @@
    "panelLight": "hsl(33 25% 80%)",
    "inkLight": "hsl(46 15% 13%)",
    "accentLight": "hsl(32 50% 42%)",
-   "galleryBg": "hsl(33 31% 80%)",
-   "galleryInk": "hsl(33 30% 14%)",
-   "galleryAccent": "hsl(33 41% 34%)",
+   "galleryDark": "hsl(33 50% 8%)",
+   "galleryAccentDark": "hsl(33 70% 68%)",
+   "galleryLight": "hsl(33 23% 78%)",
+   "galleryInk": "hsl(33 23% 13%)",
+   "galleryAccent": "hsl(33 38% 32%)",
    "barDark": "hsl(46 25% 8%)",
    "barAccent": "hsl(32 55% 40%)"
   }
@@ -3770,9 +3862,11 @@
    "panelLight": "hsl(203 18% 80%)",
    "inkLight": "hsl(178 15% 13%)",
    "accentLight": "hsl(210 50% 42%)",
-   "galleryBg": "hsl(210 49% 80%)",
-   "galleryInk": "hsl(210 30% 14%)",
-   "galleryAccent": "hsl(210 59% 34%)",
+   "galleryDark": "hsl(155 28% 13%)",
+   "galleryAccentDark": "hsl(155 43% 68%)",
+   "galleryLight": "hsl(214 45% 78%)",
+   "galleryInk": "hsl(214 30% 13%)",
+   "galleryAccent": "hsl(214 60% 32%)",
    "barDark": "hsl(178 21% 8%)",
    "barAccent": "hsl(210 55% 40%)"
   }
@@ -3855,9 +3949,11 @@
    "panelLight": "hsl(26 22% 80%)",
    "inkLight": "hsl(27 15% 13%)",
    "accentLight": "hsl(27 50% 42%)",
-   "galleryBg": "hsl(27 44% 80%)",
-   "galleryInk": "hsl(27 30% 14%)",
-   "galleryAccent": "hsl(27 54% 34%)",
+   "galleryDark": "hsl(29 23% 20%)",
+   "galleryAccentDark": "hsl(29 38% 68%)",
+   "galleryLight": "hsl(26 45% 78%)",
+   "galleryInk": "hsl(26 30% 13%)",
+   "galleryAccent": "hsl(26 60% 32%)",
    "barDark": "hsl(27 25% 8%)",
    "barAccent": "hsl(27 55% 40%)"
   }
@@ -3954,9 +4050,11 @@
    "panelLight": "hsl(144 25% 80%)",
    "inkLight": "hsl(147 15% 13%)",
    "accentLight": "hsl(144 50% 42%)",
-   "galleryBg": "hsl(147 35% 80%)",
-   "galleryInk": "hsl(147 30% 14%)",
-   "galleryAccent": "hsl(147 45% 34%)",
+   "galleryDark": "hsl(145 26% 9%)",
+   "galleryAccentDark": "hsl(145 41% 68%)",
+   "galleryLight": "hsl(146 27% 78%)",
+   "galleryInk": "hsl(146 27% 13%)",
+   "galleryAccent": "hsl(146 42% 32%)",
    "barDark": "hsl(147 25% 8%)",
    "barAccent": "hsl(144 55% 40%)"
   }
@@ -4039,9 +4137,11 @@
    "panelLight": "hsl(218 9% 80%)",
    "inkLight": "hsl(216 15% 13%)",
    "accentLight": "hsl(204 56% 42%)",
-   "galleryBg": "hsl(204 58% 80%)",
-   "galleryInk": "hsl(204 30% 14%)",
-   "galleryAccent": "hsl(204 68% 34%)",
+   "galleryDark": "hsl(202 41% 7%)",
+   "galleryAccentDark": "hsl(202 56% 68%)",
+   "galleryLight": "hsl(210 5% 78%)",
+   "galleryInk": "hsl(210 5% 13%)",
+   "galleryAccent": "hsl(210 30% 32%)",
    "barDark": "hsl(216 25% 8%)",
    "barAccent": "hsl(204 56% 40%)"
   }
@@ -4124,9 +4224,11 @@
    "panelLight": "hsl(40 25% 80%)",
    "inkLight": "hsl(56 15% 13%)",
    "accentLight": "hsl(41 59% 42%)",
-   "galleryBg": "hsl(210 58% 80%)",
-   "galleryInk": "hsl(210 30% 14%)",
-   "galleryAccent": "hsl(210 68% 34%)",
+   "galleryDark": "hsl(100 9% 20%)",
+   "galleryAccentDark": "hsl(100 30% 68%)",
+   "galleryLight": "hsl(148 44% 78%)",
+   "galleryInk": "hsl(148 30% 13%)",
+   "galleryAccent": "hsl(148 59% 32%)",
    "barDark": "hsl(56 25% 8%)",
    "barAccent": "hsl(41 59% 40%)"
   }
@@ -4195,9 +4297,11 @@
    "panelLight": "hsl(32 25% 80%)",
    "inkLight": "hsl(30 15% 13%)",
    "accentLight": "hsl(32 92% 42%)",
-   "galleryBg": "hsl(30 41% 80%)",
-   "galleryInk": "hsl(30 30% 14%)",
-   "galleryAccent": "hsl(30 51% 34%)",
+   "galleryDark": "hsl(28 39% 17%)",
+   "galleryAccentDark": "hsl(28 54% 68%)",
+   "galleryLight": "hsl(29 40% 78%)",
+   "galleryInk": "hsl(29 30% 13%)",
+   "galleryAccent": "hsl(29 55% 32%)",
    "barDark": "hsl(30 25% 8%)",
    "barAccent": "hsl(32 92% 40%)"
   }
@@ -4266,9 +4370,11 @@
    "panelLight": "hsl(31 25% 80%)",
    "inkLight": "hsl(48 15% 13%)",
    "accentLight": "hsl(33 58% 42%)",
-   "galleryBg": "hsl(31 44% 80%)",
-   "galleryInk": "hsl(31 30% 14%)",
-   "galleryAccent": "hsl(31 54% 34%)",
+   "galleryDark": "hsl(31 38% 20%)",
+   "galleryAccentDark": "hsl(31 53% 68%)",
+   "galleryLight": "hsl(212 1% 80%)",
+   "galleryInk": "hsl(212 1% 13%)",
+   "galleryAccent": "hsl(212 30% 32%)",
    "barDark": "hsl(48 25% 8%)",
    "barAccent": "hsl(33 58% 40%)"
   }
@@ -4337,9 +4443,11 @@
    "panelLight": "hsl(27 25% 80%)",
    "inkLight": "hsl(31 15% 13%)",
    "accentLight": "hsl(32 50% 32%)",
-   "galleryBg": "hsl(31 39% 80%)",
-   "galleryInk": "hsl(31 30% 14%)",
-   "galleryAccent": "hsl(31 49% 34%)",
+   "galleryDark": "hsl(85 1% 7%)",
+   "galleryAccentDark": "hsl(85 30% 68%)",
+   "galleryLight": "hsl(32 22% 78%)",
+   "galleryInk": "hsl(32 22% 13%)",
+   "galleryAccent": "hsl(32 37% 32%)",
    "barDark": "hsl(31 25% 8%)",
    "barAccent": "hsl(32 55% 32%)"
   }
@@ -4429,9 +4537,11 @@
    "panelLight": "hsl(141 25% 80%)",
    "inkLight": "hsl(161 15% 13%)",
    "accentLight": "hsl(161 56% 42%)",
-   "galleryBg": "hsl(141 38% 80%)",
-   "galleryInk": "hsl(141 30% 14%)",
-   "galleryAccent": "hsl(141 48% 34%)",
+   "galleryDark": "hsl(123 25% 20%)",
+   "galleryAccentDark": "hsl(123 40% 68%)",
+   "galleryLight": "hsl(140 40% 78%)",
+   "galleryInk": "hsl(140 30% 13%)",
+   "galleryAccent": "hsl(140 55% 32%)",
    "barDark": "hsl(161 25% 8%)",
    "barAccent": "hsl(161 56% 40%)"
   }
@@ -4521,9 +4631,11 @@
    "panelLight": "hsl(35 12% 80%)",
    "inkLight": "hsl(48 15% 13%)",
    "accentLight": "hsl(60 50% 42%)",
-   "galleryBg": "hsl(30 22% 80%)",
-   "galleryInk": "hsl(30 22% 14%)",
-   "galleryAccent": "hsl(30 32% 34%)",
+   "galleryDark": "hsl(107 26% 11%)",
+   "galleryAccentDark": "hsl(107 41% 68%)",
+   "galleryLight": "hsl(39 6% 78%)",
+   "galleryInk": "hsl(39 6% 13%)",
+   "galleryAccent": "hsl(39 30% 32%)",
    "barDark": "hsl(48 25% 8%)",
    "barAccent": "hsl(60 55% 40%)"
   }
@@ -4599,9 +4711,11 @@
    "panelLight": "hsl(31 9% 80%)",
    "inkLight": "hsl(31 15% 13%)",
    "accentLight": "hsl(34 50% 42%)",
-   "galleryBg": "hsl(31 22% 80%)",
-   "galleryInk": "hsl(31 22% 14%)",
-   "galleryAccent": "hsl(31 32% 34%)",
+   "galleryDark": "hsl(42 26% 7%)",
+   "galleryAccentDark": "hsl(42 41% 68%)",
+   "galleryLight": "hsl(33 12% 78%)",
+   "galleryInk": "hsl(33 12% 13%)",
+   "galleryAccent": "hsl(33 30% 32%)",
    "barDark": "hsl(31 25% 8%)",
    "barAccent": "hsl(34 55% 40%)"
   }
@@ -4670,9 +4784,11 @@
    "panelLight": "hsl(47 25% 80%)",
    "inkLight": "hsl(25 15% 13%)",
    "accentLight": "hsl(36 50% 42%)",
-   "galleryBg": "hsl(25 26% 80%)",
-   "galleryInk": "hsl(25 26% 14%)",
-   "galleryAccent": "hsl(25 36% 34%)",
+   "galleryDark": "hsl(24 24% 20%)",
+   "galleryAccentDark": "hsl(24 39% 68%)",
+   "galleryLight": "hsl(180 19% 90%)",
+   "galleryInk": "hsl(180 19% 13%)",
+   "galleryAccent": "hsl(180 34% 32%)",
    "barDark": "hsl(25 23% 8%)",
    "barAccent": "hsl(36 55% 40%)"
   }
@@ -4755,9 +4871,11 @@
    "panelLight": "hsl(27 25% 80%)",
    "inkLight": "hsl(19 15% 13%)",
    "accentLight": "hsl(30 50% 33%)",
-   "galleryBg": "hsl(25 7% 82%)",
-   "galleryInk": "hsl(25 7% 14%)",
-   "galleryAccent": "hsl(25 30% 34%)",
+   "galleryDark": "hsl(236 1% 10%)",
+   "galleryAccentDark": "hsl(236 30% 68%)",
+   "galleryLight": "hsl(12 2% 78%)",
+   "galleryInk": "hsl(12 2% 13%)",
+   "galleryAccent": "hsl(12 30% 32%)",
    "barDark": "hsl(19 25% 8%)",
    "barAccent": "hsl(30 55% 33%)"
   }
@@ -4840,9 +4958,11 @@
    "panelLight": "hsl(187 25% 80%)",
    "inkLight": "hsl(190 15% 13%)",
    "accentLight": "hsl(191 88% 38%)",
-   "galleryBg": "hsl(191 58% 80%)",
-   "galleryInk": "hsl(191 30% 14%)",
-   "galleryAccent": "hsl(191 68% 34%)",
+   "galleryDark": "hsl(190 50% 20%)",
+   "galleryAccentDark": "hsl(190 70% 68%)",
+   "galleryLight": "hsl(186 42% 78%)",
+   "galleryInk": "hsl(186 30% 13%)",
+   "galleryAccent": "hsl(186 57% 32%)",
    "barDark": "hsl(190 25% 8%)",
    "barAccent": "hsl(191 88% 38%)"
   }
@@ -4911,9 +5031,11 @@
    "panelLight": "hsl(4 25% 80%)",
    "inkLight": "hsl(315 14% 13%)",
    "accentLight": "hsl(9 50% 42%)",
-   "galleryBg": "hsl(9 25% 80%)",
-   "galleryInk": "hsl(9 25% 14%)",
-   "galleryAccent": "hsl(9 35% 34%)",
+   "galleryDark": "hsl(346 16% 20%)",
+   "galleryAccentDark": "hsl(346 31% 68%)",
+   "galleryLight": "hsl(8 20% 78%)",
+   "galleryInk": "hsl(8 20% 13%)",
+   "galleryAccent": "hsl(8 35% 32%)",
    "barDark": "hsl(315 14% 8%)",
    "barAccent": "hsl(9 55% 40%)"
   }
