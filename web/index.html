@@ -117,7 +117,7 @@ svg { display: block; }
 .nav-item.active { background: var(--active-selected); }
 .nav-item.primary { color: var(--text-primary); }
 .eyebrow { display: flex; align-items: center; gap: 2px; padding: 25px 12px 3px; }
-.eyebrow span { font-size: 11px; font-weight: 500; letter-spacing: .44px; text-transform: uppercase; color: var(--text-tertiary); }
+.eyebrow span { font-size: 12px; font-weight: 500; letter-spacing: 0; color: var(--text-tertiary); }
 .eyebrow .icon { width: 12px; height: 12px; color: var(--text-tertiary); }
 .recent { display: flex; align-items: center; gap: 12px; height: 40px; padding: 8px 12px; border-radius: var(--radius-12); }
 .recent:hover { background: rgba(255,255,255,.08); }
@@ -283,7 +283,7 @@ html.nav-collapsed .sidenav .collapse .icon { transform: rotate(180deg); }
 .dv-av { width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--border-default); background: var(--img-mavuno) center / cover no-repeat, #111; flex: none; }
 
 .xcard { background: rgba(18,18,18,.5); border: 1.5px solid var(--border-subtle); border-radius: 48px; border-radius: clamp(24px, 5.33cqi, 48px); padding: 72px; padding: clamp(24px, 8cqi, 72px); display: flex; flex-direction: column; gap: 24px; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
-.xcard .eb { font-size: 16.5px; font-size: clamp(12px, 1.83cqi, 18px); font-weight: 500; line-height: 1.25; letter-spacing: .66px; text-transform: uppercase; }
+.xcard .eb { font-size: 16.5px; font-size: clamp(12px, 1.83cqi, 18px); font-weight: 500; line-height: 1.25; letter-spacing: 0; }
 .xcard .serif { font-family: var(--font-serif); font-weight: 600; font-size: 60px; font-size: clamp(28px, 6.67cqi, 68px); line-height: 1.18; }
 .xcard .ref { font-size: 24px; font-size: clamp(16px, 2.67cqi, 26px); font-weight: 500; line-height: 1.25; }
 .xcard .bold { font-size: 58.5px; font-size: clamp(28px, 6.5cqi, 66px); font-weight: 700; line-height: 1.1; letter-spacing: -.3px; }
@@ -420,7 +420,7 @@ html.tidy2 .cmt-name, html.tidy2 .comment .name { font-size: 16px; }  /* Label/M
 /* Three tiers: small tracked eyebrows (secondary), one display headline per block, body set quieter. */
 html.tidy3 .verse-info { gap: 12px; }
 html.tidy3 .verse-info .eb, html.tidy3 .dv-eyebrow, html.tidy3 .xcard .eb, html.tidy3 .dv-plan-label, html.tidy3 .wall-label {
-  font-size: 12px; font-weight: 500; line-height: 1.25; letter-spacing: .08em; text-transform: uppercase; color: var(--text-secondary);
+  font-size: 13px; font-weight: 500; line-height: 1.25; letter-spacing: 0; color: var(--text-secondary);
 }
 html.tidy3 .wall-label { text-align: center; }
 html.tidy3 .verse-text { font-size: clamp(26px, 2.4vw, 36px); line-height: 1.3; letter-spacing: -.005em; color: rgba(255,255,255,.92); }
@@ -446,7 +446,7 @@ html.tidy3 .xcard .ref { font-size: 14px; letter-spacing: .02em; }
 
 /* minimal comments card: no box, just a hairline, smaller avatar, quieter meta, counts hidden */
 html.tidy3 .cmt-card { background: none; border: 0; border-top: 1px solid var(--border-subtle); border-radius: 0; padding: 20px 0 0; gap: 14px; backdrop-filter: none; -webkit-backdrop-filter: none; }
-html.tidy3 .cmt-open span { font-size: 12px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--text-secondary); }
+html.tidy3 .cmt-open span { font-size: 13px; font-weight: 500; letter-spacing: 0; color: var(--text-secondary); }
 html.tidy3 .cmt-open .ico { width: 14px; height: 14px; color: var(--text-secondary); }
 html.tidy3 .cmt-body { gap: 12px; min-height: 40px; align-items: flex-start; }
 html.tidy3 .cmt-av { width: 32px; height: 32px; font-size: 12px; }
@@ -556,10 +556,10 @@ html.layout-split .col > .sec, html.layout-split .col > .qr-strip { width: 100%;
 html.layout-split .sp-content .verse-info { display: contents; }
 html.layout-split .sp-content .verse-info .eb { order: 0; display: flex; align-items: center; gap: 10px; margin-bottom: 22px; color: var(--sp-ink2); }
 .eb-date { display: none; }
-html.layout-split .eb-date { display: inline-flex; align-items: center; padding: 3px 7px 2px; border-radius: 4px; background: color-mix(in oklab, var(--sp-accent) 16%, transparent); color: var(--sp-accent); font-size: 11px; font-weight: 700; letter-spacing: .06em; transition: background .5s; }
+html.layout-split .eb-date { display: inline-flex; align-items: center; padding: 3px 7px 2px; border-radius: 4px; background: color-mix(in oklab, var(--sp-accent) 16%, transparent); color: var(--sp-accent); font-size: 11px; font-weight: 600; letter-spacing: 0; transition: background .5s; }
 html.layout-split .eb-date:empty { display: none; }
 html.layout-split .sp-content .verse-text { order: 1; color: var(--sp-ink); font-size: clamp(24px, calc(2.9vw * var(--vs, 1)), calc(58px * var(--vs, 1))); line-height: 1.17; letter-spacing: -.012em; text-wrap: balance; }
-html.layout-split .sp-content .verse-info .ref { order: 2; width: auto; white-space: normal; font-size: 13px !important; font-weight: 700; line-height: 1.3; letter-spacing: .1em; text-transform: uppercase; margin-top: 22px; color: var(--sp-ink); }
+html.layout-split .sp-content .verse-info .ref { order: 2; width: auto; white-space: normal; font-size: 13px !important; font-weight: 700; line-height: 1.3; letter-spacing: 0; margin-top: 22px; color: var(--sp-ink); }
 html.layout-split .sp-content .cta-block { order: 3; margin-top: 26px; }
 html.layout-split .sp-content .read-link { display: none; }
 html.layout-split .sp-content .cmt-card { order: 4; margin-top: 30px; max-width: 520px; }
@@ -571,7 +571,7 @@ html.layout-split .sp-left .cmt-text { color: var(--sp-ink2); }
 .sp-watch[hidden] { display: none; }
 .sp-thumb { flex: none; width: 54px; height: 92px; border-radius: 6px; background: #000 var(--img-video) center top / cover no-repeat; box-shadow: 0 4px 14px rgba(0,0,0,.4); }
 .sp-watch-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
-.sp-label { font-size: 14px; font-weight: 700; line-height: 1.2; letter-spacing: .08em; text-transform: uppercase; }
+.sp-label { font-size: 15px; font-weight: 600; line-height: 1.2; letter-spacing: 0; }
 .sp-by { font-size: 13px; font-weight: 500; line-height: 1.3; color: rgba(255,255,255,.7); overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
 .sp-play { flex: none; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: #fff; color: #121212; }
 .sp-play svg { width: 16px; height: 16px; margin-left: 2px; }
@@ -606,7 +606,7 @@ html.layout-split #videoCard { --vh: min(711px, calc(var(--sph) - 64px)); }
   .sp-right { height: min(86vh, 780px); }
   html.layout-split #videoCard { --vh: min(711px, calc(min(86vh, 780px) - 64px)); }
 }
-@media (max-width: 600px) { .sp-bar { height: 104px; } .sp-label { font-size: 12px; } .sp-thumb { width: 46px; height: 78px; } }
+@media (max-width: 600px) { .sp-bar { height: 104px; } .sp-label { font-size: 13px; } .sp-thumb { width: 46px; height: 78px; } }
 @media (prefers-reduced-motion: reduce) { .sp-art { animation: none; } }
 
 
@@ -638,7 +638,7 @@ html.layout-full .fw[hidden] { display: none; }
 .fw-label svg { flex: none; width: 10px; height: 10px; }
 .fw:hover .fw-thumb { transform: translateY(-2px); }
 .fw-text { display: flex; flex-direction: column; gap: 3px; text-shadow: 0 1px 8px rgba(0,0,0,.35); }
-.fw-label { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.fw-label { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 600; letter-spacing: 0; }
 .fw-by { font-size: 13px; font-weight: 500; color: rgba(255,255,255,.75); }
 /* while the video plays over the art, the overlay steps aside */
 html.layout-full .sp-left { transition: opacity .3s ease; }
@@ -667,9 +667,9 @@ html.layout-gallery .sp-left { grid-row: 1 / span 2; position: static; backgroun
 html.layout-gallery .sp-content { flex: none; padding: 4px 0 0; justify-content: flex-start; overflow: visible; }
 html.layout-gallery .sp-bar, html.layout-gallery .sp-shade, html.layout-gallery .sp-share { display: none; }
 html.layout-gallery .sp-content .verse-info .eb { margin-bottom: 18px; font-size: 13px; letter-spacing: 0; text-transform: none; }
-html.layout-gallery .eb-date { font-size: 13px; font-weight: 600; letter-spacing: 0; }
-html.layout-gallery .sp-content .verse-text { font-size: clamp(18px, calc(1.55vw * var(--vs, 1)), calc(23px * var(--vs, 1))); line-height: 1.42; letter-spacing: 0; text-wrap: pretty; }
-html.layout-gallery .sp-content .verse-info .ref { margin-top: 20px; font-size: 15px !important; letter-spacing: 0; text-transform: none; }
+html.layout-gallery .eb-date { padding: 2px 6px 1px; border-radius: 3px; font-size: 11px; font-weight: 500; letter-spacing: 0; background: color-mix(in oklab, var(--sp-accent) 10%, transparent); }
+html.layout-gallery .sp-content .verse-text { font-size: clamp(18px, calc(1.55vw * var(--vs, 1)), calc(23px * var(--vs, 1))); line-height: 1.26; letter-spacing: -.012em; text-wrap: pretty; }
+html.layout-gallery .sp-content .verse-info .ref { margin-top: 16px; font-size: 15px !important; letter-spacing: 0; text-transform: none; }
 html.layout-gallery .sp-content .verse-info .ref::before { content: '– '; }
 html.layout-gallery .sp-content .cta-block { margin-top: 32px; }
 html.layout-gallery .sp-content .cta-block .cta { gap: 20px; }
@@ -710,7 +710,12 @@ html.theme-light #bg::after { background: linear-gradient(to bottom, rgba(255,25
 html.theme-light .btn-stroked-m { border-color: currentColor; }
 html.theme-light .btn-stroked-m.on { background: var(--btn-contrast-fill); }
 html.theme-light .xcard, html.theme-light .qs-card { background: var(--surface-primary); }
-html.theme-light .logo-full { filter: invert(1) hue-rotate(180deg); }   /* white wordmark PNG → dark, red mark stays red */
+/* light mode: the PNG's white wordmark is recolored through a mask; the red app icon is drawn untouched
+   (inverting the whole image shifted the icon's colors) */
+html.theme-light .logo-full { position: relative; background: none; }
+html.theme-light .logo-full::before { content: ''; position: absolute; left: 0; top: 0; width: 32px; height: 32px; background: var(--img-logo) left center / auto 32px no-repeat; }
+html.theme-light .logo-full::after { content: ''; position: absolute; inset: 0 0 0 32px; background: var(--text-primary, #121212);
+  -webkit-mask: var(--img-logo) -32px center / auto 32px no-repeat; mask: var(--img-logo) -32px center / auto 32px no-repeat; }
 html.theme-light.tidy3 .verse-text { color: rgba(18,18,18,.92); }
 html.theme-light.tidy3 .dv-body { color: rgba(18,18,18,.84); }
 html.theme-light.tidy3 .cmt-text { color: rgba(18,18,18,.8); }
@@ -782,9 +787,60 @@ html.layout-gallery .col { padding-top: 72px; }
 /* Watch: partner logo + speaker name lockup under the label */
 .fw-lock { display: inline-flex; align-items: center; gap: 8px; }
 .fw-logo { flex: none; width: 22px; height: 22px; border-radius: 50%; background: #fff center / cover no-repeat; box-shadow: 0 0 0 1px var(--sp-line, rgba(255,255,255,.2)); }
-.fw-logo[hidden] { display: none; }
+/* the publisher logo is often the speaker's own headshot, doubling the video thumb beside it: name only */
+.fw-logo, .fw-logo[hidden] { display: none; }
 html.layout-gallery .fw-text { gap: 8px; }
 html.layout-gallery .fw-by { font-size: 14px; font-weight: 600; color: var(--sp-ink); }
+
+/* ================= Gallery: 4px baseline grid =================
+   Every line height and vertical gap in the verse column is a multiple of --bl, and the
+   1px rule above the comments is paid for out of its padding, so each line box lands on the grid. */
+html.layout-gallery .split { --bl: 4px; }
+html.layout-gallery .sp-content { padding-top: 0; }
+html.layout-gallery .sp-content .verse-info .eb { line-height: 16px; margin-bottom: 12px; }
+html.layout-gallery .eb-date { line-height: 12px; padding: 2px 6px; }
+html.layout-gallery .sp-content .verse-info .ref { line-height: 20px; margin-top: 16px; }
+html.layout-gallery .sp-content .cta-block { margin-top: 32px; }
+html.layout-gallery .sp-content .cta-block .cta { height: 24px; }
+html.layout-gallery .sp-content .cta-block .cta button { height: 24px; line-height: 20px; }
+html.layout-gallery .sp-content .cmt-card { margin-top: 28px; padding-top: 19px; gap: 12px; }
+html.layout-gallery .cmt-head, html.layout-gallery .cmt-open span { line-height: 16px; }
+html.layout-gallery .cmt-main { gap: 4px; }
+html.layout-gallery .cmt-meta, html.layout-gallery .cmt-name, html.layout-gallery .cmt-time { line-height: 16px; }
+html.layout-gallery .cmt-text { line-height: 20px; }
+html.layout-gallery .fw-text { gap: 8px; padding-bottom: 4px; }
+html.layout-gallery .fw-label { line-height: 16px; }
+html.layout-gallery .fw-lock { min-height: 24px; }
+html.layout-gallery .fw-by { line-height: 20px; }
+html.layout-gallery .gal-cap { line-height: 16px; }
+html.layout-gallery .fw-lock { height: 24px; min-height: 0; }
+html.layout-gallery .fw-by { line-height: 24px; }
+/* The art's height is snapped down to the grid (its width is the 516fr column), so the caption and
+   the bottom-anchored Watch lockup stay on it too. */
+html.layout-gallery .split { container-type: inline-size; row-gap: 16px; }
+html.layout-gallery .sp-right { aspect-ratio: auto; height: round(down, calc((100cqi - 64px) * 516 / 816 * 4 / 3), var(--bl)); }
+@media (max-width: 900px) {
+  html.layout-gallery .sp-right { height: round(down, calc(100cqi * 4 / 3), var(--bl)); }
+  html.layout-gallery .gal-cap { margin-top: -12px; }
+}
+/* Baseline nudges: line boxes sit on the grid; these shift each style's baseline onto it.
+   Measured offsets: Inter 13/16 = 12.5, 15/20 = 15.5, 14/20 = 15. The serif's baseline sits at
+   half its line height + .348em, so the verse's nudge is computed for any fluid size. */
+html.layout-gallery .sp-content .verse-info .eb,
+html.layout-gallery .cmt-name,
+html.layout-gallery .fw-label,
+html.layout-gallery .gal-cap > * { position: relative; top: -.5px; }
+html.layout-gallery .sp-content .verse-info .ref,
+html.layout-gallery .cmt-text { position: relative; top: .5px; }
+html.layout-gallery .sp-content .cta-block .cta button > span:not(.hwrap) { position: relative; top: -1px; }
+html.layout-gallery .fw-by { position: relative; top: -1px; }
+/* button text snaps to whole pixels, so a half-pixel shift overshoots: lift the baseline with the line box instead */
+html.layout-gallery .cmt-open span { line-height: 15px; margin-bottom: 1px; }
+/* caption row: 40px tall (thumbs 34 + 3px padding) with the 16px text centered, so it lands on the grid */
+html.layout-gallery .gal-thumbs { padding: 3px; }
+html.layout-gallery .gal-cap { height: 40px; }
+html.layout-gallery .sp-content .verse-text { --vlh: round(nearest, 1.26em, var(--bl)); line-height: var(--vlh); position: relative;
+  top: calc(round(nearest, var(--vlh) / 2 + .348em, var(--bl)) - var(--vlh) / 2 - .348em); }
 
 /* ================= Picture in picture: a playing video follows you down the page in a corner mini player ================= */
 #pip { position: fixed; right: 24px; bottom: 24px; z-index: 80; display: none; }
