@@ -1393,11 +1393,11 @@ html[data-band="haze"] .gal-bg::before { inset: -15%; background-image: var(--ga
     }
     /* Gallery band texture: solid color, strata (stretched slice of the art) or haze (melted art) */
     var band = 'strata';
-    try { band = localStorage.getItem('votd-band') || 'strata'; } catch (e) {}
+    try { band = localStorage.getItem('votd-band-v2') || 'strata'; } catch (e) {}
     if (['solid', 'strata', 'haze'].indexOf(band) < 0) band = 'strata';
     function setBand(b) {
       band = b; html.setAttribute('data-band', b);
-      try { localStorage.setItem('votd-band', b); } catch (e) {}
+      try { localStorage.setItem('votd-band-v2', b); } catch (e) {}
       $$('#segBand button').forEach(function (x) { x.classList.toggle('on', x.getAttribute('data-v') === band); });
       $('#optBand').hidden = layout !== 'gallery';
     }
