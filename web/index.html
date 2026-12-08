@@ -786,6 +786,21 @@ html.layout-gallery .col { padding-top: 72px; }
 html.layout-gallery .fw-text { gap: 8px; }
 html.layout-gallery .fw-by { font-size: 14px; font-weight: 600; color: var(--sp-ink); }
 
+/* ================= Picture in picture: a playing video follows you down the page in a corner mini player ================= */
+#pip { position: fixed; right: 24px; bottom: 24px; z-index: 80; display: none; }
+html.pip-on #pip { display: block; animation: pipIn .35s cubic-bezier(.2, .8, .2, 1); }
+@keyframes pipIn { from { opacity: 0; transform: translateY(18px) scale(.96); } }
+html.pip-on #pip #videoCard { --vh: min(380px, 55vh); border-radius: 18px; box-shadow: 0 24px 60px rgba(0,0,0,.5), 0 0 0 1px rgba(255,255,255,.08); }
+#pip .creator, #pip .vmenu-wrap { display: none; }
+.pip-bar { position: absolute; top: 10px; right: 10px; z-index: 6; display: flex; gap: 6px; opacity: 0; transition: opacity .2s ease; }
+#pip:hover .pip-bar, #pip:focus-within .pip-bar { opacity: 1; }
+@media (hover: none) { .pip-bar { opacity: 1; } }
+.pip-btn { width: 30px; height: 30px; padding: 0; border-radius: 50%; display: grid; place-items: center; background: rgba(0,0,0,.55); color: #fff; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+.pip-btn:hover { background: rgba(0,0,0,.75); }
+.pip-btn svg { width: 16px; height: 16px; }
+@media (max-width: 600px) { #pip { right: 12px; bottom: 12px; } html.pip-on #pip #videoCard { --vh: min(300px, 45vh); } }
+@media (prefers-reduced-motion: reduce) { html.pip-on #pip { animation: none; } }
+
 /* day picker: layout + panel switches */
 .dp-opt { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; font-size: 12px; color: var(--text-secondary); }
 .dp-opt[hidden] { display: none; }
@@ -1416,6 +1431,7 @@ html.layout-gallery .fw-by { font-size: 14px; font-weight: 600; color: var(--sp-
     });
 
     function setSplit(v) {
+      if (window.votdExitPip) window.votdExitPip();
       var th = v.theme || {};
       Object.keys(TV).forEach(function (k) { if (th[k]) splitEl.style.setProperty(TV[k], th[k]); else splitEl.style.removeProperty(TV[k]); });
       $('#heroText').style.setProperty('--vs', verseScale(v.text));
@@ -1455,7 +1471,7 @@ html.layout-gallery .fw-by { font-size: 14px; font-weight: 600; color: var(--sp-
       $$('#segPanel button').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-v') === curPanel()); });
     }
     function setLayout(mode) {
-      layout = mode; stopWatching();
+      if (window.votdExitPip) window.votdExitPip(); layout = mode; stopWatching();
       var overArt = mode === 'split' || mode === 'full' || mode === 'gallery';   // full-bleed and gallery reuse the split hero markup
       html.classList.toggle('layout-split', overArt);
       html.classList.toggle('layout-full', mode === 'full');
@@ -1480,6 +1496,51 @@ html.layout-gallery .fw-by { font-size: 14px; font-weight: 600; color: var(--sp-
       try { localStorage.setItem('votd-theme', theme); localStorage.removeItem('votd-panel-gallery'); } catch (e) {}
       applyPanel(); segs();
     }
+    /* Picture in picture: once the playing video scrolls out of view it docks in the corner; scrolling back puts it home */
+    var pip = document.createElement('div');
+    pip.id = 'pip';
+    pip.innerHTML = '<div class="pip-bar">'
+      + '<button type="button" class="pip-btn" id="pipBack" aria-label="Back to the verse"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2.5h4v4M13.5 2.5 8.5 7.5M6.5 13.5h-4v-4M2.5 13.5l5-5"/></svg></button>'
+      + '<button type="button" class="pip-btn" id="pipClose" aria-label="Close video"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 4l8 8M12 4l-8 8"/></svg></button></div>';
+    document.body.appendChild(pip);
+    var pipSlot = null, pipPh = null, pipVis = new Map();
+    function overArtNow() { return html.classList.contains('layout-split'); }
+    function pipHome() { return overArtNow() ? spRight : heroSec; }
+    function pipWanted() { return playing && (!overArtNow() || spRight.classList.contains('watching')); }
+    function enterPip() {
+      if (pipSlot) return;
+      pipSlot = { parent: card.parentNode, next: card.nextSibling };
+      if (!overArtNow()) {   // hold the card's place in the stacked hero so the page doesn't jump
+        var r = card.getBoundingClientRect();
+        pipPh = document.createElement('div'); pipPh.style.cssText = 'flex:none;width:' + r.width + 'px;height:' + r.height + 'px';
+        pipSlot.parent.insertBefore(pipPh, card);
+      }
+      pip.insertBefore(card, pip.firstChild);
+      html.classList.add('pip-on');
+    }
+    function exitPip() {
+      if (!pipSlot) return;
+      pipSlot.parent.insertBefore(card, pipPh || pipSlot.next);
+      if (pipPh) { pipPh.remove(); pipPh = null; }
+      pipSlot = null; html.classList.remove('pip-on');
+    }
+    window.votdExitPip = exitPip;
+    function pipCheck() {
+      var shown = (pipVis.get(pipHome()) || 0) >= 0.3;
+      if (shown) exitPip();
+      else if (pipWanted()) enterPip();
+    }
+    if ('IntersectionObserver' in window) {
+      var pipIO = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { pipVis.set(en.target, en.isIntersecting ? en.intersectionRatio : 0); });
+        pipCheck();
+      }, { threshold: [0, 0.3, 0.6] });
+      pipIO.observe(spRight); pipIO.observe(heroSec);
+    }
+    vid.addEventListener('play', pipCheck);
+    $('#pipBack').addEventListener('click', function () { pipHome().scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' }); });
+    $('#pipClose').addEventListener('click', function () { setPlaying(false); exitPip(); if (overArtNow()) stopWatching(); });
+
     /* Gallery band texture: solid color, strata (stretched slice of the art) or haze (melted art) */
     var band = 'strata';
     try { band = localStorage.getItem('votd-band-v2') || 'strata'; } catch (e) {}
