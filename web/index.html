@@ -927,6 +927,22 @@ html.layout-editorial .fw-label { top: 0; gap: 5px; display: inline-flex; align-
 html.layout-editorial .fw-label svg { width: 7px; height: 7px; }
 html.layout-editorial .fw-lock { height: auto; }
 html.layout-editorial .fw-by { font-family: Inter, sans-serif; font-size: 15px; font-weight: 500; line-height: 22px; letter-spacing: -.005em; color: var(--ed-ink); top: 0; }
+/* desktop: the speaker video as a tall poster filling the metadata column, under the actions */
+@media (min-width: 901px) {
+  html.layout-editorial .split { grid-template-rows: auto auto auto 1fr auto auto; }
+  html.layout-editorial .split .sp-content .cta-block { grid-row: 4; align-self: start; margin: 4px 0 40px; }
+  html.layout-editorial .split .sp-content .verse-text { grid-row: 3 / 5; }
+  html.layout-editorial .split .sp-content .cmt-card { grid-row: 5 / 7; align-self: start; margin-top: 0; }
+  html.layout-editorial .fw { grid-row: 5 / 7; flex-direction: column; align-items: stretch; gap: 14px; width: 100%; cursor: pointer; }
+  html.layout-editorial .fw-thumb { width: 100%; height: auto; aspect-ratio: 9 / 16; max-height: 62vh; border-radius: 10px; overflow: hidden; }
+  html.layout-editorial .fw-thumb::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 55%, rgba(0,0,0,.35) 100%); }
+  html.layout-editorial .fw-thumb::after { content: ""; position: absolute; left: 14px; bottom: 14px; width: 44px; height: 44px; border-radius: 50%;
+    background: rgba(255,255,255,.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M5 3.2v9.6c0 .5.6.8 1 .5l7.4-4.8c.4-.3.4-.8 0-1L6 2.7c-.4-.3-1 0-1 .5z' fill='%23121212'/%3E%3C/svg%3E") 55% 50% / 18px no-repeat;
+    box-shadow: 0 4px 14px rgba(0,0,0,.25); transition: transform .2s; }
+  html.layout-editorial .fw:hover .fw-thumb { transform: none; }
+  html.layout-editorial .fw:hover .fw-thumb::after { transform: scale(1.08); }
+  html.layout-editorial .fw-text { gap: 2px; }
+}
 html.layout-editorial .sp-content .cta-block { grid-row: 5; margin-top: 4px; }
 html.layout-editorial .sp-content .cta-block .cta { gap: 8px; height: auto; }
 html.layout-editorial .sp-content .cta-block .cta button { width: 34px; height: 34px; justify-content: center; gap: 0; border: 1px solid var(--ed-line); border-radius: 50%; color: var(--ed-ink); }
