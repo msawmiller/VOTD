@@ -879,6 +879,120 @@ html.tidy #pip .vid-controls .time, #pip .vid-controls .time { font-size: 12px; 
 .seg button { padding: 4px 12px; border-radius: 12px; font-size: 12px; font-weight: 600; color: var(--text-secondary); }
 .seg button.on { background: #fff; color: #121212; }
 
+
+/* ================= Editorial layout: a magazine story (after WePresent) =================
+   Centered title, the day's textless art as a near full-bleed cover, then a two-column story:
+   a narrow metadata column on the left (labels over values), the verse as the standfirst on the right,
+   the devotional as body copy in the same column, a pull quote hung in the left margin and the day's
+   verse images as a pair inside the story. Two serif sizes do almost all the work. */
+html { --ed-meta: 200px; --ed-gap: 56px; --ed-text: 600px; --ed-w: calc(var(--ed-meta) + var(--ed-gap) + var(--ed-text));
+  --ed-paper: #121212; --ed-ink: #f2efe9; --ed-ink2: rgba(242,239,233,.62); --ed-line: rgba(242,239,233,.16); }
+html.theme-light { --ed-paper: #e8e6e1; --ed-ink: #171615; --ed-ink2: rgba(23,22,21,.6); --ed-line: rgba(23,22,21,.16); }
+html.layout-editorial body, html.layout-editorial .main { background: var(--ed-paper); }
+html.layout-editorial .split {
+  --sp-ink: var(--ed-ink); --sp-ink2: var(--ed-ink2); --sp-ink3: var(--ed-ink2); --sp-line: var(--ed-line); --sp-panel: transparent;
+  display: grid; height: auto; margin-top: 72px; padding: 72px 0 96px; background: var(--ed-paper); color: var(--ed-ink);
+  grid-template-columns: 12px [wide-start] 1fr [meta-start] minmax(0, var(--ed-meta)) [meta-end] var(--ed-gap) [text-start] minmax(0, var(--ed-text)) [text-end] 1fr [wide-end] 12px;
+  grid-template-rows: auto auto auto auto auto 1fr auto; }
+html.layout-editorial .sp-left, html.layout-editorial .sp-content { display: contents; }
+html.layout-editorial .sp-bar, html.layout-editorial .sp-shade, html.layout-editorial .sp-share, html.layout-editorial .gal-cap, html.layout-editorial .gal-bg { display: none !important; }
+
+/* title block: two centered lines, light sans, like a story headline */
+html.layout-editorial .sp-content .verse-info .eb { grid-column: meta-start / text-end; grid-row: 1; justify-self: center; display: flex; flex-direction: column; align-items: center; gap: 0;
+  margin: 0 0 56px; text-align: center; font-size: clamp(32px, 3.4vw, 48px); font-weight: 400; line-height: 1.2; letter-spacing: -.03em; color: var(--ed-ink); top: 0; }
+html.layout-editorial .eb-date { display: block; padding: 0; background: none; border-radius: 0; color: var(--ed-ink2); font-size: 0; font-weight: 400; letter-spacing: inherit; }
+html.layout-editorial .eb-date::after { content: attr(data-long); font-size: clamp(32px, 3.4vw, 48px); }
+
+/* cover: the textless art, edge to edge with a 12px margin */
+html.layout-editorial .sp-right { grid-column: wide-start / wide-end; grid-row: 2; height: auto; aspect-ratio: auto; justify-self: stretch; height: clamp(360px, 40vw, 64vh); margin-bottom: 72px; border-radius: 0; background: #000; }
+html.layout-editorial .sp-art { animation: none; background-position: center 40%; }
+html.layout-editorial #videoCard { --vh: min(620px, calc(100vh - 220px)); }
+
+/* metadata column: tiny Inter labels over serif values */
+html.layout-editorial .sp-content .verse-info .ref,
+html.layout-editorial .fw, html.layout-editorial .sp-content .cta-block { grid-column: meta-start / meta-end; align-self: start; margin: 0 0 20px; }
+html.layout-editorial .sp-content .verse-info .ref { grid-row: 3; width: auto; white-space: normal; font-family: var(--font-serif); font-size: 16px !important; font-weight: 400; line-height: 22px; letter-spacing: 0; text-transform: none; color: var(--ed-ink); top: 0; }
+html.layout-editorial .sp-content .verse-info .ref::before, html.layout-editorial .fw-label { display: block; font-family: Inter, sans-serif; font-size: 11px; font-weight: 500; line-height: 16px; letter-spacing: 0; color: var(--ed-ink2); }
+html.layout-editorial .sp-content .verse-info .ref::before { content: 'Reference'; }
+html.layout-editorial .sp-content .verse-info .ref::after { content: ' \00b7  NIV'; color: var(--ed-ink2); }
+html.layout-editorial .fw { grid-row: 4; display: flex; align-items: center; gap: 12px; padding: 0; color: var(--ed-ink); text-align: left; }
+html.layout-editorial .fw[hidden] { display: none; }
+html.layout-editorial .fw-thumb { width: 36px; height: 60px; border-radius: 4px; box-shadow: none; }
+html.layout-editorial .fw-text { gap: 0; padding: 0; text-shadow: none; }
+html.layout-editorial .fw-label { top: 0; gap: 5px; display: inline-flex; align-items: center; }
+html.layout-editorial .fw-label svg { width: 7px; height: 7px; }
+html.layout-editorial .fw-lock { height: auto; }
+html.layout-editorial .fw-by { font-family: var(--font-serif); font-size: 16px; font-weight: 400; line-height: 22px; color: var(--ed-ink); top: 0; }
+html.layout-editorial .sp-content .cta-block { grid-row: 5; margin-top: 4px; }
+html.layout-editorial .sp-content .cta-block .cta { gap: 8px; height: auto; }
+html.layout-editorial .sp-content .cta-block .cta button { width: 34px; height: 34px; justify-content: center; gap: 0; border: 1px solid var(--ed-line); border-radius: 50%; color: var(--ed-ink); }
+html.layout-editorial .sp-content .cta-block .cta button:hover { border-color: var(--ed-ink2); }
+html.layout-editorial .sp-content .cta-block .cta button > span:not(.hwrap) { display: none; }
+html.layout-editorial .sp-content .cta-block .cta .ico, html.layout-editorial .sp-content .cta-block .cta .hwrap { width: 16px; height: 16px; color: var(--ed-ink); }
+
+/* the verse is the standfirst */
+html.layout-editorial .sp-content .verse-text { grid-column: text-start / text-end; grid-row: 3 / 7; align-self: start; margin: -6px 0 0; max-width: none;
+  font-size: clamp(24px, calc(2.05vw * var(--vs, 1)), calc(30px * var(--vs, 1))); line-height: 1.3; letter-spacing: -.012em; color: var(--ed-ink); top: 0; }
+html.layout-editorial .sp-content .cmt-card { grid-column: text-start / text-end; grid-row: 7; margin-top: 40px; max-width: none; }
+
+/* the page below: the devotional set as the story's body, in the same text column */
+html.layout-editorial .col { width: min(var(--ed-w), calc(100vw - var(--side) - 48px)) !important; padding-top: 24px; }
+html.layout-editorial .col > .sec, html.layout-editorial .col > .qr-strip { width: 100%; }
+html.layout-editorial .sec.devo { padding-left: calc(var(--ed-meta) + var(--ed-gap)); container-type: normal; }
+html.layout-editorial .devo-head { margin-bottom: 28px; }
+html.layout-editorial .dv-eyebrow { font-size: 11px; font-weight: 500; line-height: 16px; color: var(--ed-ink2); margin-bottom: 8px; }
+html.layout-editorial .devo-head h2 { font-family: var(--font-serif); font-size: clamp(30px, 2.6vw, 38px); font-weight: 400; line-height: 1.12; letter-spacing: -.02em; color: var(--ed-ink); }
+html.layout-editorial .dv-body { max-width: none; font-family: var(--font-serif); font-size: 18px; line-height: 26px; letter-spacing: -.003em; color: var(--ed-ink); }
+html.layout-editorial .dv-body p { margin: 0 0 14px; }
+html.layout-editorial .dv-body strong { font-weight: 600; }
+/* subheads: small Inter labels that sit tight on the paragraph they introduce */
+html.layout-editorial .dv-body p.dv-h { margin: 32px 0 6px; font-family: Inter, sans-serif; font-size: 13px; font-weight: 600; line-height: 20px; letter-spacing: 0; color: var(--ed-ink); }
+html.layout-editorial .dv-body p.dv-h:first-child { margin-top: 0; }
+html.layout-editorial .dv-body p.dv-h strong { font-weight: inherit; }
+html.layout-editorial .dv-body p.dv-h + p.dv-h { margin-top: 20px; }
+/* scripture inside the devotional: reference as a label, the passage as an indented serif block */
+html.layout-editorial .dv-body p.dv-scr { margin: 0 0 18px; padding-left: 20px; border-left: 1px solid var(--ed-line); }
+html.layout-editorial .dv-scr-ref { display: block; margin-bottom: 4px; font-family: Inter, sans-serif; font-size: 12px; font-weight: 500; line-height: 16px; color: var(--ed-ink2); font-variant-numeric: tabular-nums; }
+html.layout-editorial .dv-plan { max-width: none; }
+.dv-pull, .dv-pair { display: none; }
+/* scripture cited inside a devotional, every layout: the reference as a small label over the passage */
+.dv-scr-ref { display: block; margin-bottom: 2px; font-size: .7em; font-weight: 500; line-height: 1.4; color: var(--text-secondary); font-variant-numeric: tabular-nums; }
+html.layout-editorial .dv-pull { display: block; float: left; clear: left; width: var(--ed-meta); margin: 4px 0 24px calc(-1 * (var(--ed-meta) + var(--ed-gap)));
+  font-family: var(--font-serif); font-size: 24px; line-height: 30px; letter-spacing: -.01em; text-indent: -.42em; color: var(--ed-ink); text-wrap: pretty; }
+html.layout-editorial .dv-pair { display: grid; grid-template-columns: repeat(var(--n, 2), minmax(0, 1fr)); gap: 16px; clear: both; margin: 40px 0 40px calc(-1 * (var(--ed-meta) + var(--ed-gap))); }
+html.layout-editorial .dv-img { position: relative; aspect-ratio: 1; background: center / cover no-repeat; }
+html.layout-editorial .dv-img-share { width: 36px; height: 36px; right: 8px; bottom: 8px; opacity: 0; transition: opacity .2s; }
+html.layout-editorial .dv-img-share .ico { width: 20px; height: 20px; }
+html.layout-editorial .dv-img:hover .dv-img-share, html.layout-editorial .dv-img-share:focus-visible { opacity: 1; }
+@media (hover: none) { html.layout-editorial .dv-img-share { opacity: 1; } }
+/* the story's images are the share point, so the separate share wall would only repeat them */
+html.layout-editorial .col > .sec:has(.wall) { display: none; }
+
+/* the cards below become story sections: label in the metadata column, text in the story column.
+   The Scripture card is dropped: the verse already leads the story. */
+html.layout-editorial .col > .sec:has(#cardText) { display: none; }
+html.layout-editorial .xcard { display: grid; grid-template-columns: var(--ed-meta) minmax(0, 1fr); column-gap: var(--ed-gap); align-items: baseline;
+  padding: 32px 0 0; border: 0; border-top: 1px solid var(--ed-line); border-radius: 0; background: none; backdrop-filter: none; -webkit-backdrop-filter: none; }
+html.layout-editorial .xcard .eb { font-size: 11px; font-weight: 500; line-height: 16px; color: var(--ed-ink2); margin: 0; }
+html.layout-editorial .xcard .bold, html.layout-editorial .xcard .serif { font-family: var(--font-serif); font-size: 24px; font-weight: 400; line-height: 32px; letter-spacing: -.01em; color: var(--ed-ink); }
+html.layout-editorial .wall { border: 0; border-top: 1px solid var(--ed-line); border-radius: 0; background: none; padding-left: 0; padding-right: 0; }
+html.layout-editorial .wall-label { font-size: 11px; font-weight: 500; line-height: 16px; color: var(--ed-ink2); }
+@media (max-width: 900px) {
+  html.layout-editorial .xcard { grid-template-columns: 1fr; row-gap: 12px; }
+}
+@media (max-width: 900px) {
+  html.layout-editorial .split { padding-top: 40px; grid-template-columns: 12px [wide-start meta-start text-start] 1fr [wide-end meta-end text-end] 12px; grid-template-rows: none; }
+  html.layout-editorial .split > *, html.layout-editorial .sp-left * { grid-row: auto !important; }
+  html.layout-editorial .sp-content .verse-info .eb, html.layout-editorial .sp-content .verse-text, html.layout-editorial .sp-content .verse-info .ref,
+  html.layout-editorial .fw, html.layout-editorial .sp-content .cta-block, html.layout-editorial .sp-content .cmt-card { margin-left: 12px; margin-right: 12px; }
+  html.layout-editorial .sp-right { height: auto; aspect-ratio: 4 / 5; margin-bottom: 40px; }
+  html.layout-editorial .sp-content .verse-info .eb { order: 1; margin-bottom: 32px; } html.layout-editorial .sp-right { order: 2; }
+  html.layout-editorial .sp-content .verse-text { order: 3; margin-top: 0; margin-bottom: 24px; } html.layout-editorial .sp-content .verse-info .ref { order: 4; }
+  html.layout-editorial .fw { order: 5; } html.layout-editorial .sp-content .cta-block { order: 6; } html.layout-editorial .sp-content .cmt-card { order: 7; }
+  html.layout-editorial .sec.devo { padding-left: 0; }
+  html.layout-editorial .dv-pull { float: none; width: auto; margin: 32px 0; font-size: 26px; line-height: 32px; }
+  html.layout-editorial .dv-pair { margin-left: 0; grid-template-columns: 1fr 1fr; }
+}
 </style>
 </head>
 <body>
@@ -954,7 +1068,7 @@ html.tidy #pip .vid-controls .time, #pip .vid-controls .time { font-size: 12px; 
         </div>
         <div class="dp-grid" id="dpGrid"></div>
         <div class="dp-foot"><span class="ref" id="dpRef"></span><button class="dp-link" id="dpToday" type="button">Today</button><button class="dp-link" id="dpOrig" type="button">Original</button></div>
-        <div class="dp-opt"><span>Layout</span><div class="seg" id="segLayout"><button type="button" data-v="full">Full</button><button type="button" data-v="gallery">Gallery</button><button type="button" data-v="stack">Stacked</button></div></div>
+        <div class="dp-opt"><span>Layout</span><div class="seg" id="segLayout"><button type="button" data-v="full">Full</button><button type="button" data-v="gallery">Gallery</button><button type="button" data-v="stack">Stacked</button><button type="button" data-v="editorial">Editorial</button></div></div>
         <div class="dp-opt" id="optBand"><span>Band</span><div class="seg" id="segBand"><button type="button" data-v="solid">Solid</button><button type="button" data-v="strata">Strata</button><button type="button" data-v="haze">Haze</button></div></div>
         <div class="dp-opt" id="optPanel"><span>Theme</span><div class="seg" id="segPanel"><button type="button" data-v="dark">Dark</button><button type="button" data-v="light">Light</button></div></div>
         <p class="dp-hint"><kbd>&larr;</kbd> <kbd>&rarr;</kbd> step through days</p>
@@ -1444,7 +1558,7 @@ html.tidy #pip .vid-controls .time, #pip .vid-controls .time { font-size: 12px; 
       if (Array.isArray(o)) { for (var i = 0; i < o.length; i++) o[i] = typeof o[i] === 'string' ? smartQuotes(o[i]) : smarten(o[i]); return o; }
       if (o && typeof o === 'object') for (var k in o) {
         var val = o[k];
-        if (typeof val === 'string') { if (!RAW_KEYS[k] && !/^(https?:|data:|#|\/)/.test(val)) o[k] = smartQuotes(val); }
+        if (typeof val === 'string') { if (!RAW_KEYS[k] && !/^(https?:|data:|\/)|^#[0-9a-f]{3,8}$/i.test(val)) o[k] = smartQuotes(val); }
         else smarten(val);
       }
       return o;
@@ -1532,6 +1646,7 @@ html.tidy #pip .vid-controls .time, #pip .vid-controls .time { font-size: 12px; 
       Object.keys(TV).forEach(function (k) { if (th[k]) splitEl.style.setProperty(TV[k], th[k]); else splitEl.style.removeProperty(TV[k]); });
       $('#heroText').style.setProperty('--vs', verseScale(v.text));
       $('#ebDate').textContent = v.date ? short(v.date) : '';
+      $('#ebDate').setAttribute('data-long', v.date ? (function (d) { return d.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }); })(parse(v.date)) : '');
       var vd = v.video, sp = (vd && vd.speaker) || {};
       $('#spWatch').hidden = !vd;
       $('#spThumb').style.backgroundImage = vd && vd.poster ? 'url("' + vd.poster + '")' : '';
@@ -1561,17 +1676,18 @@ html.tidy #pip .vid-controls .time, #pip .vid-controls .time { font-size: 12px; 
 
     var layout = 'gallery', panel = 'dark';
     try { layout = localStorage.getItem('votd-layout') || 'gallery'; panel = localStorage.getItem('votd-panel') || 'dark'; } catch (e) {}
-    if (['full', 'gallery', 'stack'].indexOf(layout) < 0) layout = 'gallery';   // Split was retired
+    if (['full', 'gallery', 'stack', 'editorial'].indexOf(layout) < 0) layout = 'gallery';   // Split was retired
     function segs() {
       $$('#segLayout button').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-v') === layout); });
       $$('#segPanel button').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-v') === curPanel()); });
     }
     function setLayout(mode) {
       if (window.votdExitPip) window.votdExitPip(); layout = mode; stopWatching();
-      var overArt = mode === 'split' || mode === 'full' || mode === 'gallery';   // full-bleed and gallery reuse the split hero markup
+      var overArt = mode === 'split' || mode === 'full' || mode === 'gallery' || mode === 'editorial';   // full-bleed and gallery reuse the split hero markup
       html.classList.toggle('layout-split', overArt);
       html.classList.toggle('layout-full', mode === 'full');
       html.classList.toggle('layout-gallery', mode === 'gallery');
+      html.classList.toggle('layout-editorial', mode === 'editorial');
       applyPanel();
       if (overArt) { movable.forEach(function (e) { spContent.appendChild(e); }); spVideo.appendChild(card); }
       else { movable.forEach(function (e) { heroLeft.appendChild(e); }); heroSec.appendChild(card); }
@@ -1654,20 +1770,53 @@ html.tidy #pip .vid-controls .time, #pip .vid-controls .time { font-size: 12px; 
     setBand(band); setSplit(orig); setLayout(layout);
 
     /* devotional, its plan, Share Your Faith and Prayer; sections the day doesn't have are hidden */
+    var SCRIPTURE_CITE = /^((?:[1-3] ?)?[A-Z][a-z]+(?: (?:of )?[A-Z][a-z]+)? \d+:\d+(?:[-\u2013]\d+(?::\d+)?)?)\s*(?:\(([A-Z]{2,6})\))?\s*[-\u2013\u2014:]\s*([\s\S]+)$/;
     function paras(t) {
       return String(t || '').replace(/\u00a0/g, ' ').split(/\n\s*\n/).map(function (p) { return p.trim(); }).filter(Boolean)
         .map(function (p) {
           var h = /^#{1,6}\s+(.*)$/.exec(p);   // plan devotionals use markdown headings
-          if (h) return '<p class="dv-h"><strong>' + esc(h[1].trim()) + '</strong></p>';
+          if (h) return '<p class="dv-h"><strong>' + esc(h[1].trim().replace(/:$/, '')) + '</strong></p>';
+          if (p.length <= 40 && /:$/.test(p) && p.indexOf('\n') < 0) return '<p class="dv-h"><strong>' + esc(p.replace(/:$/, '')) + '</strong></p>';   // "Scriptures:", "Reflection:"
+          var c = SCRIPTURE_CITE.exec(p);   // "Isaiah 43:18–19 (NIV)– “Forget the former things…”"
+          if (c) return '<p class="dv-scr"><span class="dv-scr-ref">' + esc(c[1].replace(/[-\u2013](?=\d)/g, '\u2013') + (c[2] ? ' ' + c[2] : '')) + '</span>' + lordSC(esc(c[3].trim())) + '</p>';
           return '<p>' + lordSC(esc(p)).replace(/\s*\n\s*/g, '<br>') + '</p>';
         }).join('');
+    }
+    /* Editorial extras: a pull quote hung in the margin and a pair of the day's verse images inside the story */
+    function storyExtras(v) {
+      /* never split a subhead from the paragraph it introduces: step back over any subheads */
+      function slot(el) { while (el && el.previousElementSibling && el.previousElementSibling.classList.contains('dv-h')) el = el.previousElementSibling; return el; }
+      var body = $('#devoBody'), ps = $$('#devoBody > p').filter(function (p) { return !p.classList.contains('dv-h') && !p.querySelector('strong, em') && p.textContent.length > 120; });
+      if (ps.length < 2) return;
+      var pool = [];
+      ps.forEach(function (p, i) {
+        if (i === 0) return;   // not from the opening paragraph, which sits right beside it
+        (p.textContent.match(/[^.!?\u201d]+[.!?]+\u201d?/g) || []).forEach(function (t) { t = t.trim(); if (t.length >= 50 && t.length <= 130 && !/^\W/.test(t.replace(/^\u201c/, 'x'))) pool.push({ t: t, p: p, i: i }); });
+      });
+      if (pool.length) {
+        var pick = pool[Math.floor(pool.length / 2)];
+        var q = document.createElement('blockquote'); q.className = 'dv-pull'; q.setAttribute('aria-hidden', 'true');
+        q.innerHTML = '\u201c' + lordSC(esc(pick.t.replace(/^\u201c|\u201d$/g, ''))) + '\u201d';
+        var after = ps[pick.i + 2] || ps[pick.i + 1];   // hang it a little after its source, so it echoes rather than repeats
+        body.insertBefore(q, slot(after || pick.p));
+      }
+      var ims = (v.images || []).slice(0, 4);
+      if (ims.length >= 2 && ps.length >= 3) {
+        var pair = document.createElement('div'); pair.className = 'dv-pair'; pair.setAttribute('role', 'group'); pair.setAttribute('aria-label', 'Verse images');
+        pair.style.setProperty('--n', ims.length);
+        pair.innerHTML = ims.map(function (im, k) { return '<span class="dv-img" style="background-image:url(&quot;' + esc(im.square) + '&quot;)"><button type="button" class="wall-dl dv-img-share" aria-label="Share verse image ' + (k + 1) + '"><svg class="ico"><use href="#i-share"/></svg></button></span>'; }).join('');
+        pair.addEventListener('click', function (e) { if (e.target.closest('.dv-img-share')) toast('Share sheet (prototype)'); });
+        var at = ps[Math.min(ps.length - 1, Math.max(2, Math.round(ps.length * 0.6)))];
+        body.insertBefore(pair, slot(at));
+      }
     }
     function setDevo(v) {
       var dv = v.devotional, devo = $('#devo');
       if (v.devoHTML) { $('#devoTitle').innerHTML = v.devoHTML.title; $('#devoBody').innerHTML = v.devoHTML.body; devo.hidden = false; }
       else if (dv && dv.blocks && dv.blocks.length) {
         $('#devoTitle').textContent = dv.blocks[0].header_text || dv.title || 'Devotional';
-        $('#devoBody').innerHTML = dv.blocks.map(function (b, i) { return (i && b.header_text ? '<p><strong>' + esc(b.header_text) + '</strong></p>' : '') + paras(b.body_text); }).join('');
+        $('#devoBody').innerHTML = dv.blocks.map(function (b, i) { return (i && b.header_text ? '<p class="dv-h"><strong>' + esc(b.header_text) + '</strong></p>' : '') + paras(b.body_text); }).join('');
+        storyExtras(v);
         devo.hidden = false;
       } else devo.hidden = true;
       var pl = v.plan;
@@ -1793,11 +1942,15 @@ html.tidy #pip .vid-controls .time, #pip .vid-controls .time { font-size: 12px; 
     });
 
     view = new Date(); view.setDate(1);
-    fetch('days.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (list) {
+    fetch('days.json', { cache: 'no-cache', credentials: 'same-origin' }).then(function (r) {
+      if (!r.ok) throw new Error('days.json HTTP ' + r.status);
+      if (!/json/.test(r.headers.get('content-type') || '')) throw new Error('days.json came back as ' + (r.headers.get('content-type') || 'unknown') + ' (signed out of Vercel?)');
+      return r.json();
+    }).then(function (list) {
       days = smarten(list); list.forEach(function (d) { byDate[d.date] = d; });
       var h = location.hash.slice(1);
       if (byDate[h]) { view = parse(h); view.setDate(1); select(h); } else render();
-    }).catch(function () { lbl.textContent = 'No days.json'; });
+    }).catch(function (err) { console.error('[votd] loading days failed:', err); lbl.textContent = 'Couldn\u2019t load days'; lbl.title = String(err && err.message || err); });
   })();
 })();
 
