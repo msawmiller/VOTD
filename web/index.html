@@ -634,11 +634,11 @@ html.layout-full .sp-content .cmt-body { min-height: 0; }
 html.layout-full .fw { order: -1; align-self: flex-start; display: flex; align-items: center; gap: 18px; margin-bottom: 26px; padding: 0; color: #fff; text-align: left; }
 html.layout-full .fw[hidden] { display: none; }
 .fw-thumb { position: relative; flex: none; width: 60px; height: 104px; border-radius: 8px; background: #000 center top / cover no-repeat; box-shadow: 0 6px 18px rgba(0,0,0,.4); transition: transform .15s; }
-/* play badge in the corner, off the speaker's face */
-.fw-thumb svg { position: absolute; right: -8px; bottom: -8px; width: 28px; height: 28px; padding: 7px 6px 7px 8px; border-radius: 50%; background: #fff; color: #121212; box-shadow: 0 3px 10px rgba(0,0,0,.4); }
+/* play glyph sits with the Watch label, keeping the thumb clean */
+.fw-label svg { flex: none; width: 10px; height: 10px; }
 .fw:hover .fw-thumb { transform: translateY(-2px); }
 .fw-text { display: flex; flex-direction: column; gap: 3px; text-shadow: 0 1px 8px rgba(0,0,0,.35); }
-.fw-label { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.fw-label { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
 .fw-by { font-size: 13px; font-weight: 500; color: rgba(255,255,255,.75); }
 /* while the video plays over the art, the overlay steps aside */
 html.layout-full .sp-left { transition: opacity .3s ease; }
@@ -792,6 +792,12 @@ html.pip-on #pip { display: block; animation: pipIn .35s cubic-bezier(.2, .8, .2
 @keyframes pipIn { from { opacity: 0; transform: translateY(18px) scale(.96); } }
 html.pip-on #pip #videoCard { --vh: min(380px, 55vh); border-radius: 18px; box-shadow: 0 24px 60px rgba(0,0,0,.5), 0 0 0 1px rgba(255,255,255,.08); }
 #pip .creator, #pip .vmenu-wrap { display: none; }
+/* compact controls pinned to the bottom, since the partner row is hidden here */
+#pip .vid-controls { left: 12px; right: 10px; bottom: 12px; gap: 8px; }
+html.tidy #pip .vid-controls .time, #pip .vid-controls .time { font-size: 12px; min-width: 28px; }
+#pip .pp, #pip .pp .pp-icon { width: 28px; height: 28px; }
+#pip .video-card .shade { background: linear-gradient(180deg, rgba(0,0,0,0) 60%, rgba(0,0,0,.65) 100%); }
+#pip .captions { bottom: 52px; }
 .pip-bar { position: absolute; top: 10px; right: 10px; z-index: 6; display: flex; gap: 6px; opacity: 0; transition: opacity .2s ease; }
 #pip:hover .pip-bar, #pip:focus-within .pip-bar { opacity: 1; }
 @media (hover: none) { .pip-bar { opacity: 1; } }
@@ -895,7 +901,7 @@ html.pip-on #pip #videoCard { --vh: min(380px, 55vh); border-radius: 18px; box-s
 
   <section class="split" id="split" aria-label="Verse of the Day"><div class="gal-bg" id="galBg" aria-hidden="true"><i></i></div>
     <div class="sp-left">
-      <div class="sp-content" id="spContent"><button class="fw" id="fullWatch" type="button" aria-label="Watch the teaching video"><span class="fw-thumb" id="fwThumb" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 2.2v11.6c0 .6.7 1 1.2.6l9-5.8c.5-.3.5-.9 0-1.2l-9-5.8c-.5-.4-1.2 0-1.2.6z" fill="currentColor"/></svg></span><span class="fw-text"><span class="fw-label">Watch</span><span class="fw-lock"><span class="fw-logo" id="fwLogo" aria-hidden="true"></span><span class="fw-by" id="fwBy"></span></span></span></button></div>
+      <div class="sp-content" id="spContent"><button class="fw" id="fullWatch" type="button" aria-label="Watch the teaching video"><span class="fw-thumb" id="fwThumb" aria-hidden="true"></span><span class="fw-text"><span class="fw-label"><svg viewBox="0 0 16 16"><path d="M3.5 2.2v11.6c0 .6.7 1 1.2.6l9-5.8c.5-.3.5-.9 0-1.2l-9-5.8c-.5-.4-1.2 0-1.2.6z" fill="currentColor"/></svg>Watch</span><span class="fw-lock"><span class="fw-logo" id="fwLogo" aria-hidden="true"></span><span class="fw-by" id="fwBy"></span></span></span></button></div>
       <div class="sp-bar">
         <button class="sp-watch" id="spWatch" type="button"><span class="sp-thumb" id="spThumb" aria-hidden="true"></span><span class="sp-watch-text"><span class="sp-label">Watch</span><span class="sp-by" id="spBy">Alpha</span></span><span class="sp-play" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 2.2v11.6c0 .6.7 1 1.2.6l9-5.8c.5-.3.5-.9 0-1.2l-9-5.8c-.5-.4-1.2 0-1.2.6z" fill="currentColor"/></svg></span></button>
         <a class="sp-read js-toast" id="spRead" href="#" data-toast="Opens John 10 (prototype)"><svg class="icon" viewBox="0 0 24 24"><path d="M12 6c-2-1.5-5-2-8-1.5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-13C17 4 14 4.500 12 6zM12 6v13"/></svg><span class="sp-label" id="spReadLbl">Read John 10</span></a>
