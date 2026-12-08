@@ -732,6 +732,20 @@ html.theme-light.layout-gallery .fw { color: var(--sp-ink); }
 html.theme-light.layout-gallery .fw-by { color: var(--sp-ink2); }
 html.theme-light.layout-gallery .sp-right { box-shadow: 0 18px 50px rgba(0,0,0,.14); }
 
+/* ================= Gallery band texture: the day's art turned abstract behind the band ================= */
+.gal-bg { display: none; }
+html.layout-gallery .split { isolation: isolate; }
+html.layout-gallery:not([data-band="solid"]) .gal-bg { display: block; position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.gal-bg::before, .gal-bg::after { content: ''; position: absolute; }
+/* Strata: one thin vertical slice of the art stretched across the band, so sky, ridge, trees and grass become color bands on the art's own horizon */
+html[data-band="strata"] .gal-bg::before { inset: -40px; background-image: var(--gal-img); background-repeat: no-repeat; background-size: 4000% 100%; background-position: 50% 50%; filter: blur(18px) saturate(1.15); }
+/* Haze: the art blown up and melted into a glow */
+html[data-band="haze"] .gal-bg::before { inset: -15%; background-image: var(--gal-img); background-size: cover; background-position: center 45%; filter: blur(70px) saturate(1.35); transform: scale(1.15); }
+/* the band color washes over it: heavier behind the words, lighter behind the art */
+.gal-bg::after { inset: 0; background: linear-gradient(90deg, color-mix(in srgb, var(--sp-panel) 86%, transparent) 0%, color-mix(in srgb, var(--sp-panel) 72%, transparent) 42%, color-mix(in srgb, var(--sp-panel) 48%, transparent) 100%); }
+/* film grain, so the gradient reads as a print rather than a blur */
+.gal-bg i { position: absolute; inset: 0; z-index: 1; opacity: .22; mix-blend-mode: overlay; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1.4 -.2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+
 /* day picker: layout + panel switches */
 .dp-opt { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; font-size: 12px; color: var(--text-secondary); }
 .dp-opt[hidden] { display: none; }
@@ -815,6 +829,7 @@ html.theme-light.layout-gallery .sp-right { box-shadow: 0 18px 50px rgba(0,0,0,.
         <div class="dp-grid" id="dpGrid"></div>
         <div class="dp-foot"><span class="ref" id="dpRef"></span><button class="dp-link" id="dpToday" type="button">Today</button><button class="dp-link" id="dpOrig" type="button">Original</button></div>
         <div class="dp-opt"><span>Layout</span><div class="seg" id="segLayout"><button type="button" data-v="full">Full</button><button type="button" data-v="gallery">Gallery</button><button type="button" data-v="stack">Stacked</button></div></div>
+        <div class="dp-opt" id="optBand"><span>Band</span><div class="seg" id="segBand"><button type="button" data-v="solid">Solid</button><button type="button" data-v="strata">Strata</button><button type="button" data-v="haze">Haze</button></div></div>
         <div class="dp-opt" id="optPanel"><span>Theme</span><div class="seg" id="segPanel"><button type="button" data-v="dark">Dark</button><button type="button" data-v="light">Light</button></div></div>
         <p class="dp-hint"><kbd>&larr;</kbd> <kbd>&rarr;</kbd> step through days</p>
       </div>
@@ -823,7 +838,7 @@ html.theme-light.layout-gallery .sp-right { box-shadow: 0 18px 50px rgba(0,0,0,.
   </header>
 
 
-  <section class="split" id="split" aria-label="Verse of the Day">
+  <section class="split" id="split" aria-label="Verse of the Day"><div class="gal-bg" id="galBg" aria-hidden="true"><i></i></div>
     <div class="sp-left">
       <div class="sp-content" id="spContent"><button class="fw" id="fullWatch" type="button" aria-label="Watch the teaching video"><span class="fw-thumb" id="fwThumb" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.5 2.2v11.6c0 .6.7 1 1.2.6l9-5.8c.5-.3.5-.9 0-1.2l-9-5.8c-.5-.4-1.2 0-1.2.6z" fill="currentColor"/></svg></span><span class="fw-text"><span class="fw-label">Watch</span><span class="fw-by" id="fwBy"></span></span></button></div>
       <div class="sp-bar">
@@ -1360,7 +1375,7 @@ html.theme-light.layout-gallery .sp-right { box-shadow: 0 18px 50px rgba(0,0,0,.
       if (overArt) { movable.forEach(function (e) { spContent.appendChild(e); }); spVideo.appendChild(card); }
       else { movable.forEach(function (e) { heroLeft.appendChild(e); }); heroSec.appendChild(card); }
       try { localStorage.setItem('votd-layout', mode); } catch (e) {}
-      segs(); if (window.fitVerseRef) window.fitVerseRef();
+      segs(); if (window.setBandVis) window.setBandVis(); if (window.fitVerseRef) window.fitVerseRef();
     }
     /* page theme: dark (default) or light; in Gallery the band follows it (darkest vs lightest color of the art) */
     var theme = 'dark';
@@ -1376,9 +1391,21 @@ html.theme-light.layout-gallery .sp-right { box-shadow: 0 18px 50px rgba(0,0,0,.
       try { localStorage.setItem('votd-theme', theme); localStorage.removeItem('votd-panel-gallery'); } catch (e) {}
       applyPanel(); segs();
     }
+    /* Gallery band texture: solid color, strata (stretched slice of the art) or haze (melted art) */
+    var band = 'strata';
+    try { band = localStorage.getItem('votd-band') || 'strata'; } catch (e) {}
+    if (['solid', 'strata', 'haze'].indexOf(band) < 0) band = 'strata';
+    function setBand(b) {
+      band = b; html.setAttribute('data-band', b);
+      try { localStorage.setItem('votd-band', b); } catch (e) {}
+      $$('#segBand button').forEach(function (x) { x.classList.toggle('on', x.getAttribute('data-v') === band); });
+      $('#optBand').hidden = layout !== 'gallery';
+    }
+    $('#segBand').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) setBand(b.getAttribute('data-v')); });
     $('#segLayout').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) setLayout(b.getAttribute('data-v')); });
     $('#segPanel').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) setPanel(b.getAttribute('data-v')); });
-    setSplit(orig); setLayout(layout);
+    window.setBandVis = function () { $('#optBand').hidden = layout !== 'gallery'; };
+    setBand(band); setSplit(orig); setLayout(layout);
 
     /* devotional, its plan, Share Your Faith and Prayer; sections the day doesn't have are hidden */
     function paras(t) {
@@ -1421,7 +1448,7 @@ html.theme-light.layout-gallery .sp-right { box-shadow: 0 18px 50px rgba(0,0,0,.
       var art = $('#spArt');
       if (!url) { bgEl.style.backgroundImage = ''; art.style.backgroundImage = ''; return; }
       var im = new Image();
-      im.onload = function () { if (bgWant === url) { bgEl.style.backgroundImage = 'url("' + url + '")'; art.style.backgroundImage = 'url("' + url + '")'; } };
+      im.onload = function () { if (bgWant === url) { bgEl.style.backgroundImage = 'url("' + url + '")'; art.style.backgroundImage = 'url("' + url + '")'; $('#galBg').style.setProperty('--gal-img', 'url("' + url + '")'); } };
       im.onerror = function () { if (bgWant === url) { bgEl.style.backgroundImage = 'none'; art.style.backgroundImage = 'none'; } };
       im.src = url;
     }
