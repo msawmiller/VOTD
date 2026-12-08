@@ -803,6 +803,7 @@ html.layout-gallery .col { padding-top: 72px; }
 /* the publisher logo is often the speaker's own headshot, doubling the video thumb beside it: name only */
 .fw-logo, .fw-logo[hidden] { display: none; }
 html.layout-gallery .fw-text { gap: 8px; }
+html.layout-gallery .fw-thumb { width: 72px; height: 128px; border-radius: 8px; }   /* 9:16, a little larger than the 60x104 default; stays on the 4px grid */
 html.layout-gallery .fw-by { font-size: 14px; font-weight: 600; color: var(--sp-ink); }
 
 /* ================= Gallery: 4px baseline grid =================
@@ -958,6 +959,10 @@ html.layout-editorial .sp-content .cmt-card { grid-column: text-start / text-end
 /* the page below: the devotional set as the story's body, in the same text column */
 html.layout-editorial .col { width: min(var(--ed-w), calc(100vw - var(--side) - 48px)) !important; padding-top: 24px; }
 html.layout-editorial .col > .sec, html.layout-editorial .col > .qr-strip { width: 100%; }
+/* room to breathe between the story's end and the app promo */
+html.layout-editorial .col > .qr-strip { margin-top: 72px; padding-top: 120px; border-top: 1px solid var(--ed-line); }
+html.layout-editorial .col > .replay-row { margin-top: 40px; margin-bottom: 120px; }
+@media (max-width: 900px) { html.layout-editorial .col > .qr-strip { margin-top: 40px; padding-top: 72px; } }
 html.layout-editorial .sec.devo { position: relative; padding-left: calc(var(--ed-meta) + var(--ed-gap)); container-type: normal; }
 html.layout-editorial .devo-head { margin-bottom: 28px; }
 html.layout-editorial .dv-eyebrow { font-size: 11px; font-weight: 500; line-height: 16px; color: var(--ed-ink2); margin-bottom: 8px; }
