@@ -716,6 +716,10 @@ html.theme-light :focus-visible { outline-color: #121212; }
 html.theme-light .nav-item:hover, html.theme-light .recent:hover { background: rgba(18,18,18,.05); }
 html.theme-light .composer textarea:focus { border-color: #121212; }
 html.theme-light #bg::after { background: linear-gradient(to bottom, rgba(255,255,255,0) 35%, rgba(255,255,255,.55) 70%, #fff 100%); }
+/* stacked, light: wash the art into a pale tint so dark text reads */
+html.theme-light #bg::after { background: linear-gradient(to bottom, rgba(255,255,255,.5) 0%, rgba(255,255,255,.66) 40%, rgba(255,255,255,.92) 72%, #fff 100%); }
+html.theme-light #videoCard .time, html.theme-light #videoCard .creator, html.theme-light #videoCard .creator * { color: #fff; }
+html.theme-light #scrim { background: rgba(255,255,255,var(--scrim)); }
 html.theme-light .btn-stroked-m { border-color: currentColor; }
 html.theme-light .btn-stroked-m.on { background: var(--btn-contrast-fill); }
 html.theme-light .xcard, html.theme-light .qs-card { background: var(--surface-primary); }
@@ -911,7 +915,7 @@ html.layout-editorial #videoCard { --vh: min(620px, calc(100vh - 220px)); }
 /* metadata column: tiny Inter labels over serif values */
 html.layout-editorial .sp-content .verse-info .ref,
 html.layout-editorial .fw, html.layout-editorial .sp-content .cta-block { grid-column: meta-start / meta-end; align-self: start; margin: 0 0 20px; }
-html.layout-editorial .sp-content .verse-info .ref { grid-row: 3; width: auto; white-space: normal; font-family: var(--font-serif); font-size: 16px !important; font-weight: 400; line-height: 22px; letter-spacing: 0; text-transform: none; color: var(--ed-ink); top: 0; }
+html.layout-editorial .sp-content .verse-info .ref { grid-row: 3; width: auto; white-space: normal; font-family: Inter, sans-serif; font-size: 15px !important; font-weight: 500; line-height: 22px; letter-spacing: -.005em; text-transform: none; color: var(--ed-ink); top: 0; }
 html.layout-editorial .sp-content .verse-info .ref::before, html.layout-editorial .fw-label { display: block; font-family: Inter, sans-serif; font-size: 11px; font-weight: 500; line-height: 16px; letter-spacing: 0; color: var(--ed-ink2); }
 html.layout-editorial .sp-content .verse-info .ref::before { content: 'Reference'; }
 html.layout-editorial .sp-content .verse-info .ref::after { content: ' \00b7  NIV'; color: var(--ed-ink2); }
@@ -922,7 +926,7 @@ html.layout-editorial .fw-text { gap: 0; padding: 0; text-shadow: none; }
 html.layout-editorial .fw-label { top: 0; gap: 5px; display: inline-flex; align-items: center; }
 html.layout-editorial .fw-label svg { width: 7px; height: 7px; }
 html.layout-editorial .fw-lock { height: auto; }
-html.layout-editorial .fw-by { font-family: var(--font-serif); font-size: 16px; font-weight: 400; line-height: 22px; color: var(--ed-ink); top: 0; }
+html.layout-editorial .fw-by { font-family: Inter, sans-serif; font-size: 15px; font-weight: 500; line-height: 22px; letter-spacing: -.005em; color: var(--ed-ink); top: 0; }
 html.layout-editorial .sp-content .cta-block { grid-row: 5; margin-top: 4px; }
 html.layout-editorial .sp-content .cta-block .cta { gap: 8px; height: auto; }
 html.layout-editorial .sp-content .cta-block .cta button { width: 34px; height: 34px; justify-content: center; gap: 0; border: 1px solid var(--ed-line); border-radius: 50%; color: var(--ed-ink); }
@@ -938,11 +942,11 @@ html.layout-editorial .sp-content .cmt-card { grid-column: text-start / text-end
 /* the page below: the devotional set as the story's body, in the same text column */
 html.layout-editorial .col { width: min(var(--ed-w), calc(100vw - var(--side) - 48px)) !important; padding-top: 24px; }
 html.layout-editorial .col > .sec, html.layout-editorial .col > .qr-strip { width: 100%; }
-html.layout-editorial .sec.devo { padding-left: calc(var(--ed-meta) + var(--ed-gap)); container-type: normal; }
+html.layout-editorial .sec.devo { position: relative; padding-left: calc(var(--ed-meta) + var(--ed-gap)); container-type: normal; }
 html.layout-editorial .devo-head { margin-bottom: 28px; }
 html.layout-editorial .dv-eyebrow { font-size: 11px; font-weight: 500; line-height: 16px; color: var(--ed-ink2); margin-bottom: 8px; }
-html.layout-editorial .devo-head h2 { font-family: var(--font-serif); font-size: clamp(30px, 2.6vw, 38px); font-weight: 400; line-height: 1.12; letter-spacing: -.02em; color: var(--ed-ink); }
-html.layout-editorial .dv-body { max-width: none; font-family: var(--font-serif); font-size: 18px; line-height: 26px; letter-spacing: -.003em; color: var(--ed-ink); }
+html.layout-editorial .devo-head h2 { font-family: Inter, sans-serif; font-size: clamp(28px, 2.4vw, 36px); font-weight: 600; line-height: 1.12; letter-spacing: -.028em; color: var(--ed-ink); }
+html.layout-editorial .dv-body { max-width: none; font-family: Inter, sans-serif; font-size: 17px; line-height: 26px; letter-spacing: -.006em; color: var(--ed-ink); }
 html.layout-editorial .dv-body p { margin: 0 0 14px; }
 html.layout-editorial .dv-body strong { font-weight: 600; }
 /* subheads: small Inter labels that sit tight on the paragraph they introduce */
@@ -951,14 +955,17 @@ html.layout-editorial .dv-body p.dv-h:first-child { margin-top: 0; }
 html.layout-editorial .dv-body p.dv-h strong { font-weight: inherit; }
 html.layout-editorial .dv-body p.dv-h + p.dv-h { margin-top: 20px; }
 /* scripture inside the devotional: reference as a label, the passage as an indented serif block */
-html.layout-editorial .dv-body p.dv-scr { margin: 0 0 18px; padding-left: 20px; border-left: 1px solid var(--ed-line); }
+html.layout-editorial .dv-body p.dv-scr { margin: 0 0 18px; padding-left: 20px; border-left: 1px solid var(--ed-line); font-family: var(--font-serif); font-size: 18px; letter-spacing: -.003em; }   /* scripture keeps the serif */
 html.layout-editorial .dv-scr-ref { display: block; margin-bottom: 4px; font-family: Inter, sans-serif; font-size: 12px; font-weight: 500; line-height: 16px; color: var(--ed-ink2); font-variant-numeric: tabular-nums; }
 html.layout-editorial .dv-plan { max-width: none; }
 .dv-pull, .dv-pair { display: none; }
 /* scripture cited inside a devotional, every layout: the reference as a small label over the passage */
 .dv-scr-ref { display: block; margin-bottom: 2px; font-size: .7em; font-weight: 500; line-height: 1.4; color: var(--text-secondary); font-variant-numeric: tabular-nums; }
-html.layout-editorial .dv-pull { display: block; float: left; clear: left; width: var(--ed-meta); margin: 4px 0 24px calc(-1 * (var(--ed-meta) + var(--ed-gap)));
-  font-family: var(--font-serif); font-size: 24px; line-height: 30px; letter-spacing: -.01em; text-indent: -.42em; color: var(--ed-ink); text-wrap: pretty; }
+html.layout-editorial .dv-pull.clash { visibility: hidden; }   /* a short devotional: no room under the images */
+.dv-body a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+/* the pull quote stands on the devotional's last line (the plan card's bottom edge) and rises from there */
+html.layout-editorial .dv-pull { display: block; position: absolute; left: 0; bottom: 0; width: var(--ed-meta); margin: 0;
+  font-family: Inter, sans-serif; font-size: 22px; font-weight: 500; line-height: 28px; letter-spacing: -.02em; text-indent: -.4em; color: var(--ed-ink); text-wrap: pretty; }
 html.layout-editorial .dv-pair { display: grid; grid-template-columns: repeat(var(--n, 2), minmax(0, 1fr)); gap: 16px; clear: both; margin: 40px 0 40px calc(-1 * (var(--ed-meta) + var(--ed-gap))); }
 html.layout-editorial .dv-img { position: relative; aspect-ratio: 1; background: center / cover no-repeat; }
 html.layout-editorial .dv-img-share { width: 36px; height: 36px; right: 8px; bottom: 8px; opacity: 0; transition: opacity .2s; }
@@ -974,7 +981,7 @@ html.layout-editorial .col > .sec:has(#cardText) { display: none; }
 html.layout-editorial .xcard { display: grid; grid-template-columns: var(--ed-meta) minmax(0, 1fr); column-gap: var(--ed-gap); align-items: baseline;
   padding: 32px 0 0; border: 0; border-top: 1px solid var(--ed-line); border-radius: 0; background: none; backdrop-filter: none; -webkit-backdrop-filter: none; }
 html.layout-editorial .xcard .eb { font-size: 11px; font-weight: 500; line-height: 16px; color: var(--ed-ink2); margin: 0; }
-html.layout-editorial .xcard .bold, html.layout-editorial .xcard .serif { font-family: var(--font-serif); font-size: 24px; font-weight: 400; line-height: 32px; letter-spacing: -.01em; color: var(--ed-ink); }
+html.layout-editorial .xcard .bold, html.layout-editorial .xcard .serif { font-family: Inter, sans-serif; font-size: 22px; font-weight: 500; line-height: 30px; letter-spacing: -.018em; color: var(--ed-ink); }
 html.layout-editorial .wall { border: 0; border-top: 1px solid var(--ed-line); border-radius: 0; background: none; padding-left: 0; padding-right: 0; }
 html.layout-editorial .wall-label { font-size: 11px; font-weight: 500; line-height: 16px; color: var(--ed-ink2); }
 @media (max-width: 900px) {
@@ -990,7 +997,7 @@ html.layout-editorial .wall-label { font-size: 11px; font-weight: 500; line-heig
   html.layout-editorial .sp-content .verse-text { order: 3; margin-top: 0; margin-bottom: 24px; } html.layout-editorial .sp-content .verse-info .ref { order: 4; }
   html.layout-editorial .fw { order: 5; } html.layout-editorial .sp-content .cta-block { order: 6; } html.layout-editorial .sp-content .cmt-card { order: 7; }
   html.layout-editorial .sec.devo { padding-left: 0; }
-  html.layout-editorial .dv-pull { float: none; width: auto; margin: 32px 0; font-size: 26px; line-height: 32px; }
+  html.layout-editorial .dv-pull { position: static; width: auto; margin: 32px 0; font-size: 24px; line-height: 30px; }
   html.layout-editorial .dv-pair { margin-left: 0; grid-template-columns: 1fr 1fr; }
 }
 </style>
@@ -1692,7 +1699,7 @@ html.layout-editorial .wall-label { font-size: 11px; font-weight: 500; line-heig
       if (overArt) { movable.forEach(function (e) { spContent.appendChild(e); }); spVideo.appendChild(card); }
       else { movable.forEach(function (e) { heroLeft.appendChild(e); }); heroSec.appendChild(card); }
       try { localStorage.setItem('votd-layout', mode); } catch (e) {}
-      segs(); if (window.setBandVis) window.setBandVis(); if (window.fitVerseRef) window.fitVerseRef();
+      segs(); if (window.setBandVis) window.setBandVis(); if (window.fitVerseRef) window.fitVerseRef(); if (window.votdPullClash) requestAnimationFrame(window.votdPullClash);
     }
     /* page theme: dark (default) or light; in Gallery the band follows it (darkest vs lightest color of the art) */
     var theme = 'dark';
@@ -1771,6 +1778,8 @@ html.layout-editorial .wall-label { font-size: 11px; font-weight: 500; line-heig
 
     /* devotional, its plan, Share Your Faith and Prayer; sections the day doesn't have are hidden */
     var SCRIPTURE_CITE = /^((?:[1-3] ?)?[A-Z][a-z]+(?: (?:of )?[A-Z][a-z]+)? \d+:\d+(?:[-\u2013]\d+(?::\d+)?)?)\s*(?:\(([A-Z]{2,6})\))?\s*[-\u2013\u2014:]\s*([\s\S]+)$/;
+    /* markdown links as written in plan content: "[ Label ](https://…)" (already escaped) */
+    function mdLinks(h) { return h.replace(/\[\s*([^\]]+?)\s*\]\s*\((https?:\/\/[^\s)]+)\)/g, function (m, t, u) { return '<a href="' + u.replace(/"/g, '&quot;') + '" target="_blank" rel="noopener">' + t + '</a>'; }); }
     function paras(t) {
       return String(t || '').replace(/\u00a0/g, ' ').split(/\n\s*\n/).map(function (p) { return p.trim(); }).filter(Boolean)
         .map(function (p) {
@@ -1779,10 +1788,17 @@ html.layout-editorial .wall-label { font-size: 11px; font-weight: 500; line-heig
           if (p.length <= 40 && /:$/.test(p) && p.indexOf('\n') < 0) return '<p class="dv-h"><strong>' + esc(p.replace(/:$/, '')) + '</strong></p>';   // "Scriptures:", "Reflection:"
           var c = SCRIPTURE_CITE.exec(p);   // "Isaiah 43:18–19 (NIV)– “Forget the former things…”"
           if (c) return '<p class="dv-scr"><span class="dv-scr-ref">' + esc(c[1].replace(/[-\u2013](?=\d)/g, '\u2013') + (c[2] ? ' ' + c[2] : '')) + '</span>' + lordSC(esc(c[3].trim())) + '</p>';
-          return '<p>' + lordSC(esc(p)).replace(/\s*\n\s*/g, '<br>') + '</p>';
+          return '<p>' + mdLinks(lordSC(esc(p))).replace(/\s*\n\s*/g, '<br>') + '</p>';
         }).join('');
     }
     /* Editorial extras: a pull quote hung in the margin and a pair of the day's verse images inside the story */
+    function pullClash() {
+      var q = $('#devoBody .dv-pull'), pair = $('#devoBody .dv-pair');
+      if (!q) return;
+      q.classList.remove('clash');
+      if (pair && getComputedStyle(q).position === 'absolute' && q.getBoundingClientRect().top < pair.getBoundingClientRect().bottom + 40) q.classList.add('clash');
+    }
+    window.addEventListener('resize', pullClash); window.votdPullClash = pullClash;
     function storyExtras(v) {
       /* never split a subhead from the paragraph it introduces: step back over any subheads */
       function slot(el) { while (el && el.previousElementSibling && el.previousElementSibling.classList.contains('dv-h')) el = el.previousElementSibling; return el; }
@@ -1799,6 +1815,7 @@ html.layout-editorial .wall-label { font-size: 11px; font-weight: 500; line-heig
         q.innerHTML = '\u201c' + lordSC(esc(pick.t.replace(/^\u201c|\u201d$/g, ''))) + '\u201d';
         var after = ps[pick.i + 2] || ps[pick.i + 1];   // hang it a little after its source, so it echoes rather than repeats
         body.insertBefore(q, slot(after || pick.p));
+        requestAnimationFrame(pullClash);
       }
       var ims = (v.images || []).slice(0, 4);
       if (ims.length >= 2 && ps.length >= 3) {
