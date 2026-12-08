@@ -666,7 +666,8 @@ html.layout-gallery.panel-light .split { --sp-panel: var(--t-gallery-light, var(
 html.layout-gallery .sp-left { grid-row: 1 / span 2; position: static; background: none; }
 html.layout-gallery .sp-content { flex: none; padding: 4px 0 0; justify-content: flex-start; overflow: visible; }
 html.layout-gallery .sp-bar, html.layout-gallery .sp-shade, html.layout-gallery .sp-share { display: none; }
-html.layout-gallery .sp-content .verse-info .eb { margin-bottom: 18px; font-size: 11px; }
+html.layout-gallery .sp-content .verse-info .eb { margin-bottom: 18px; font-size: 13px; letter-spacing: 0; text-transform: none; }
+html.layout-gallery .eb-date { font-size: 13px; font-weight: 600; letter-spacing: 0; }
 html.layout-gallery .sp-content .verse-text { font-size: clamp(18px, calc(1.55vw * var(--vs, 1)), calc(23px * var(--vs, 1))); line-height: 1.42; letter-spacing: 0; text-wrap: pretty; }
 html.layout-gallery .sp-content .verse-info .ref { margin-top: 20px; font-size: 15px !important; letter-spacing: 0; text-transform: none; }
 html.layout-gallery .sp-content .verse-info .ref::before { content: '– '; }
@@ -678,7 +679,6 @@ html.layout-gallery .sp-right { position: relative; height: auto; aspect-ratio: 
 html.layout-gallery .sp-art { animation: none; background-position: center 40%; }
 html.layout-gallery #videoCard { --vh: min(620px, 60vw); }
 html.layout-gallery .gal-cap { grid-column: 2; display: flex; justify-content: flex-end; gap: 6px; margin: 0; font-size: 13px; color: var(--sp-ink2); }
-html.layout-gallery .gal-cap span::after { content: ' ·'; }
 html.layout-gallery .gal-cap button { padding: 0; color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 html.layout-gallery .gal-cap button:hover { color: var(--sp-ink); }
 /* the teaching video sits on the band's bottom edge, half in, half out, left edge on the column */
@@ -745,6 +745,31 @@ html[data-band="haze"] .gal-bg::before { inset: -15%; background-image: var(--ga
 .gal-bg::after { inset: 0; background: linear-gradient(90deg, color-mix(in srgb, var(--sp-panel) 86%, transparent) 0%, color-mix(in srgb, var(--sp-panel) 72%, transparent) 42%, color-mix(in srgb, var(--sp-panel) 48%, transparent) 100%); }
 /* film grain, so the gradient reads as a print rather than a blur */
 .gal-bg i { position: absolute; inset: 0; z-index: 1; opacity: .22; mix-blend-mode: overlay; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1.4 -.2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+
+/* ================= Gallery art strip: thumbs under the frame swap the art; the active one draws a ring around its edge, then moves on ================= */
+.gal-thumbs, .sp-slide { display: none; }
+html.layout-gallery .gal-thumbs { display: flex; align-items: center; gap: 10px; margin-right: auto; padding: 4px; }
+html.layout-gallery .gal-thumbs[hidden] { display: none; }
+html.layout-gallery .gal-cap { align-items: center; }
+html.layout-gallery .gal-cap #galCapRef::after { content: ' ·'; }
+html.layout-gallery .gal-cap span.gal-thumbs::after { content: none; }
+.gth { position: relative; flex: none; width: 34px; height: 34px; padding: 0; border-radius: 5px; background: center / cover no-repeat; opacity: .5; transition: opacity .25s ease, transform .2s ease; }
+.gth:hover { opacity: .85; }
+.gth.on { opacity: 1; }
+.gth svg { position: absolute; left: -4px; top: -4px; width: 42px; height: 42px; overflow: visible; pointer-events: none; }
+.gth rect { fill: none; stroke-width: 2; }
+.gth .trk { stroke: var(--sp-line); opacity: 0; transition: opacity .25s ease; }
+.gth .ring { stroke: var(--sp-ink); stroke-dasharray: 100; stroke-dashoffset: 0; opacity: 0; }
+.gth.on .trk, .gth.on .ring { opacity: 1; }
+.gal-thumbs.run .gth.on .ring { animation: gthRing var(--gal-dur, 7s) linear forwards; }
+.gal-thumbs.paused .gth.on .ring, html.layout-gallery .split:has(.sp-right.watching) .gth.on .ring { animation-play-state: paused; }
+@keyframes gthRing { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+/* verse images are square with words on them: shown whole, over a blurred fill of themselves */
+html.layout-gallery .sp-slide { display: block; position: absolute; inset: 0; background-position: center, center; background-size: contain, cover; background-repeat: no-repeat; opacity: 0; transition: opacity .7s ease; }
+html.layout-gallery .sp-slide.on { opacity: 1; }
+html.layout-gallery .sp-right.watching .sp-slide { opacity: 0; }
+/* the strata band follows whichever art is showing */
+.gal-bg::before { transition: background-image .9s ease; }
 
 /* day picker: layout + panel switches */
 .dp-opt { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; font-size: 12px; color: var(--text-secondary); }
@@ -853,7 +878,7 @@ html[data-band="haze"] .gal-bg::before { inset: -15%; background-image: var(--ga
       <div class="sp-video" id="spVideo"></div>
       <button class="sp-close" id="spClose" type="button" aria-label="Close video"><svg class="ico"><use href="#i-x"/></svg></button>
     </div>
-    <p class="gal-cap"><span id="galCapRef">Verse art</span><button type="button" id="galShare">Share this art</button></p>
+    <p class="gal-cap"><span class="gal-thumbs" id="galThumbs" role="tablist" aria-label="Verse art"></span><span id="galCapRef">Verse art</span><button type="button" id="galShare">Share this art</button></p>
   </section>
 
   <div class="stage">
@@ -1329,11 +1354,57 @@ html[data-band="haze"] .gal-bg::before { inset: -15%; background-image: var(--ga
     var movable = [$('.verse-info'), $('#heroText'), $('.cta-block'), $('#cmtCard')];
     var TV = { panelDark: '--t-panel-dark', accentDark: '--t-accent-dark', panelLight: '--t-panel-light', inkLight: '--t-ink-light', accentLight: '--t-accent-light', barDark: '--t-bar-dark', barAccent: '--t-bar-accent', galleryDark: '--t-gallery-dark', galleryAccentDark: '--t-gallery-accent-dark', galleryLight: '--t-gallery-light', galleryInk: '--t-gallery-ink', galleryAccent: '--t-gallery-accent' };
     function verseScale(t) { var n = (t || '').length; return n < 80 ? 1.15 : n < 140 ? 1 : n < 200 ? .86 : n < 280 ? .75 : .64; }
+    /* Gallery art strip: the textless art first, then the day's verse images; auto-advances as the ring draws */
+    var galThumbs = $('#galThumbs'), artList = [], artIdx = 0;
+    function artThumbs() { return $$('#galThumbs .gth'); }
+    function showArt(i, restart) {
+      if (!artList.length) return;
+      artIdx = (i + artList.length) % artList.length;
+      $$('#spRight .sp-slide').forEach(function (el, k) { el.classList.toggle('on', k === artIdx - 1); });
+      artThumbs().forEach(function (b, k) {
+        var on = k === artIdx;
+        b.classList.toggle('on', on); b.setAttribute('aria-selected', on ? 'true' : 'false');
+        if (on && restart) { var r = b.querySelector('.ring'); r.style.animation = 'none'; void r.getBoundingClientRect(); r.style.animation = ''; }
+      });
+      var it = artList[artIdx];
+      if (it.strata) $('#galBg').style.setProperty('--gal-img', 'url("' + it.strata + '")');
+    }
+    function setArtSet(v) {
+      artList = [];
+      if (v.bg) artList.push({ thumb: v.bg, strata: v.bg });
+      (v.images || []).forEach(function (im) { artList.push({ thumb: im.tile, square: im.square, blur: im.blur, strata: im.square }); });
+      $$('#spRight .sp-slide').forEach(function (el) { el.remove(); });
+      galThumbs.innerHTML = '';
+      var shade = $('#spRight .sp-shade');
+      artList.forEach(function (it, i) {
+        if (i > 0) {
+          var sl = document.createElement('div'); sl.className = 'sp-slide'; sl.setAttribute('aria-hidden', 'true');
+          sl.style.backgroundImage = 'url("' + it.square + '"), url("' + (it.blur || it.square) + '")';
+          spRight.insertBefore(sl, shade);
+        }
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'gth'; b.setAttribute('role', 'tab');
+        b.setAttribute('aria-label', i === 0 ? 'Verse art' : 'Verse image ' + i);
+        b.style.backgroundImage = 'url("' + it.thumb + '")';
+        b.innerHTML = '<svg viewBox="0 0 42 42" aria-hidden="true"><rect class="trk" x="1" y="1" width="40" height="40" rx="8"/><rect class="ring" x="1" y="1" width="40" height="40" rx="8" pathLength="100"/></svg>';
+        b.addEventListener('click', function () { showArt(i, true); });
+        galThumbs.appendChild(b);
+      });
+      galThumbs.hidden = artList.length < 2;
+      galThumbs.classList.toggle('run', artList.length > 1 && !reduceMotion);
+      showArt(0, true);
+    }
+    galThumbs.addEventListener('animationend', function (e) { if (e.target.classList.contains('ring')) showArt(artIdx + 1, true); });
+    [spRight, galThumbs].forEach(function (el) {
+      el.addEventListener('mouseenter', function () { galThumbs.classList.add('paused'); });
+      el.addEventListener('mouseleave', function () { galThumbs.classList.remove('paused'); });
+    });
+
     function setSplit(v) {
       var th = v.theme || {};
       Object.keys(TV).forEach(function (k) { if (th[k]) splitEl.style.setProperty(TV[k], th[k]); else splitEl.style.removeProperty(TV[k]); });
       $('#heroText').style.setProperty('--vs', verseScale(v.text));
-      $('#ebDate').textContent = v.date ? short(v.date).toUpperCase() : '';
+      $('#ebDate').textContent = v.date ? short(v.date) : '';
       var vd = v.video, sp = (vd && vd.speaker) || {};
       $('#spWatch').hidden = !vd;
       $('#spThumb').style.backgroundImage = vd && vd.poster ? 'url("' + vd.poster + '")' : '';
@@ -1342,6 +1413,7 @@ html[data-band="haze"] .gal-bg::before { inset: -15%; background-image: var(--ga
       $('#fwThumb').style.backgroundImage = vd && vd.poster ? 'url("' + vd.poster + '")' : '';
       $('#fwBy').textContent = sp.name || '';
       $('#galCapRef').textContent = 'Verse art for ' + (v.ref || $('#heroRef').textContent);
+      setArtSet(v);
       $('#spReadLbl').textContent = 'Read ' + v.chapter;
       $('#spRead').setAttribute('data-toast', 'Opens ' + v.chapter + ' (prototype)');
       $('#spShareImg').style.backgroundImage = v.images && v.images[0] ? 'url("' + v.images[0].tile + '")' : '';
