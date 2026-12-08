@@ -666,8 +666,12 @@ html.layout-full .cmt-open span { font-size: 13px; letter-spacing: 0; text-trans
 /* ================= Gallery (inspired by Dense Discovery's masthead): a band in the day's color, a quote column
    beside the framed art, a caption under it, and the teaching video straddling the band's edge ================= */
 .gal-cap { display: none; }
-html.layout-gallery .split { --g-edge: max(var(--sp-pad), calc((100% - var(--wrap)) / 2));
-  display: grid; grid-template-columns: minmax(0, 300fr) minmax(0, 516fr); grid-template-rows: auto auto; column-gap: 64px; row-gap: 14px; align-items: start;
+/* Gallery width: the art is sized to the window's height, so a wide window gives its extra width to the
+   verse column instead of to empty margins. Side margins shrink to 48-96px. */
+html.layout-gallery { --g-wrap: clamp(880px, calc(100vw - var(--side) - 2 * clamp(48px, 5vw, 96px)), 1600px); }
+@media (min-width: 901px) { html.layout-gallery .col { width: min(var(--g-wrap), calc(100vw - var(--side) - 2 * var(--sp-pad))) !important; } }   /* the page below keeps the hero's left edge */
+html.layout-gallery .split { --g-edge: max(var(--sp-pad), calc((100% - var(--g-wrap)) / 2));
+  display: grid; grid-template-columns: minmax(0, 1fr) min(calc((100% - 64px) * .632), calc((100vh - 220px) * .75)); grid-template-rows: auto auto; column-gap: 64px; row-gap: 14px; align-items: start;
   height: auto; padding: 56px var(--g-edge) 76px; background: var(--sp-panel); color: var(--sp-ink); transition: background .5s ease; }
 /* band colors come from the art itself (tools/palette.mjs): dark = the image's darkest color, light = its lightest */
 html.layout-gallery .split { --sp-panel: var(--t-gallery-dark, var(--t-panel-dark, #2a2622)); --sp-accent: var(--t-gallery-accent-dark, var(--t-accent-dark, #f0a050)); }
@@ -677,12 +681,14 @@ html.layout-gallery .sp-content { flex: none; padding: 4px 0 0; justify-content:
 html.layout-gallery .sp-bar, html.layout-gallery .sp-shade, html.layout-gallery .sp-share { display: none; }
 html.layout-gallery .sp-content .verse-info .eb { margin-bottom: 18px; font-size: 13px; letter-spacing: 0; text-transform: none; }
 html.layout-gallery .eb-date { padding: 2px 6px 1px; border-radius: 3px; font-size: 11px; font-weight: 500; letter-spacing: 0; background: color-mix(in oklab, var(--sp-accent) 10%, transparent); }
-html.layout-gallery .sp-content .verse-text { font-size: clamp(18px, calc(1.55vw * var(--vs, 1)), calc(26px * var(--vs, 1))); line-height: 1.26; letter-spacing: -.012em; text-wrap: pretty; }
+html.layout-gallery .sp-content .verse-text { font-size: clamp(18px, calc(1.75vw * var(--vs, 1)), calc(30px * var(--vs, 1))); line-height: 1.26; letter-spacing: -.012em; text-wrap: pretty; }
 html.layout-gallery .sp-content .verse-info .ref { margin-top: 16px; font-size: 15px !important; letter-spacing: 0; text-transform: none; }
 html.layout-gallery .sp-content .verse-info .ref::before { content: '– '; }
 html.layout-gallery .sp-content .cta-block { margin-top: 32px; }
 html.layout-gallery .sp-content .cta-block .cta { gap: 20px; }
-html.layout-gallery .sp-content .cmt-card { margin-top: 28px; max-width: none; }
+html.layout-gallery .sp-content .cmt-card { margin-top: 28px; max-width: 620px; }
+/* the wider verse column keeps a display measure: about 45-50 characters a line */
+html.layout-gallery .sp-content .verse-text { max-width: 24em; }
 html.layout-gallery .cmt-open span { font-size: 13px; letter-spacing: 0; text-transform: none; font-weight: 500; }
 html.layout-gallery .sp-right { position: relative; height: auto; aspect-ratio: 3 / 4; border-radius: 2px; box-shadow: 0 18px 50px rgba(0,0,0,.22); }
 html.layout-gallery .sp-art { animation: none; background-position: center 40%; }
@@ -832,7 +838,7 @@ html.layout-gallery .fw-by { line-height: 24px; }
 /* The art's height is snapped down to the grid (its width is the 516fr column), so the caption and
    the bottom-anchored Watch lockup stay on it too. */
 html.layout-gallery .split { container-type: inline-size; row-gap: 16px; }
-html.layout-gallery .sp-right { aspect-ratio: auto; height: round(down, calc((100cqi - 64px) * 516 / 816 * 4 / 3), var(--bl)); }
+html.layout-gallery .sp-right { aspect-ratio: auto; height: round(down, calc(min((100cqi - 64px) * .632, (100vh - 220px) * .75) * 4 / 3), var(--bl)); }
 @media (max-width: 900px) {
   html.layout-gallery .sp-right { height: round(down, calc(100cqi * 4 / 3), var(--bl)); }
   html.layout-gallery .gal-cap { margin-top: -12px; }
@@ -934,6 +940,9 @@ html.layout-editorial .fw-by { font-family: Inter, sans-serif; font-size: 15px; 
   html.layout-editorial .split .sp-content .cta-block { grid-row: 4; align-self: start; margin: 4px 0 40px; }
   html.layout-editorial .split .sp-content .verse-text { grid-row: 3 / 5; }
   html.layout-editorial .split .sp-content .cmt-card { grid-row: 5 / 7; align-self: start; margin-top: 0; }
+  /* the poster hangs from row 5 without growing the hero, so the devotional rises beside it */
+  html.layout-editorial .split { position: relative; padding-bottom: 40px; }
+  html.layout-editorial .fw { position: absolute; top: 0; left: 0; z-index: 2; }
   html.layout-editorial .fw { grid-row: 5 / 7; flex-direction: column; align-items: stretch; gap: 14px; width: 100%; cursor: pointer; }
   html.layout-editorial .fw-thumb { width: 100%; height: auto; aspect-ratio: 9 / 16; max-height: 62vh; border-radius: 10px; overflow: hidden; }
   html.layout-editorial .fw-thumb::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 55%, rgba(0,0,0,.35) 100%); }
