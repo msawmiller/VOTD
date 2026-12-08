@@ -440,7 +440,7 @@ html.tidy3 .dv-plan-text strong { font-size: clamp(17px, 1.6vw, 22px); letter-sp
 html.tidy3 .dv-by { font-size: 14px; }
 
 html.tidy3 .xcard { gap: 20px; }
-html.tidy3 .xcard .serif { line-height: 1.22; letter-spacing: -.005em; }
+html.tidy3 .xcard .serif { line-height: 1.1; letter-spacing: -.01em; }
 html.tidy3 .xcard .bold { font-size: clamp(30px, 3.4vw, 48px); font-weight: 700; }
 html.tidy3 .xcard .ref { font-size: 14px; letter-spacing: .02em; }
 
@@ -527,7 +527,16 @@ html { --colmax: clamp(900px, 72vw, 1400px); }
 .col > .sec, .col > .qr-strip { width: min(var(--colmax), calc(100% - 2 * clamp(0px, calc((1100px - 100cqi) * .2), 48px))); }
 @media (max-width: 600px) { .col > .sec, .col > .qr-strip { width: 100%; } }
 @media (min-width: 1101px) { .hero-left { width: auto; flex: 1 1 400px; max-width: 680px; } }
-.dv-body, .dv-plan { max-width: 44em; }   /* keep devotional lines a comfortable reading length */
+.dv-body, .dv-plan { max-width: 36em; }   /* ~70 characters a line: the column widens on big screens, the reading measure doesn't */
+/* One content width for the hero and the page below it: 880px, growing with the window up to 1200px.
+   Capped by height too, so the 3:4 art (about .84 x the width) still fits on screen with the header and caption. */
+/* ================= Typographic finish ================= */
+.sc { font-variant-caps: small-caps; letter-spacing: .03em; }                       /* LORD */
+.cta button, .cmt-counts, .eb-date, .gal-cap, .react span { font-variant-numeric: tabular-nums; }   /* counts don't shimmy as they change */
+html.tidy3 .devo-head h2, html.tidy3 .xcard .bold { letter-spacing: -.028em; }      /* Inter is spaced for text; pull it in at display sizes */
+.devo-head h2, .xcard .bold, .dv-plan-text strong, .dv-body p.dv-h, .wall-label { text-wrap: balance; }
+.dv-body p, .xcard .serif, #prayerText, #shareText, .cmt-text, .verse-text { text-wrap: pretty; }
+html { --wrap: clamp(880px, min(58vw, calc((100vh - 220px) * 1.186 + 64px)), 1200px); }
 
 /* ================= Split hero (from the votd project): verse on a panel colored from the day's art, art in its own frame ================= */
 .split { display: none; }
@@ -549,7 +558,7 @@ html.layout-split.panel-light .split {
   --text-everwhite: var(--sp-ink); --text-primary: var(--sp-ink); --text-secondary: var(--sp-ink2); --text-tertiary: var(--sp-ink3); --border-subtle: var(--sp-line); --active-selected: var(--sp-line); }
 .layout-split { --sp-pad: clamp(32px, 4.5vw, 80px); }   /* one left edge for the panel text, the Watch button and the page below */
 /* below the split hero, a narrower centered column, like a gallery wall under the hero piece */
-html.layout-split .col { width: min(880px, calc(100vw - var(--side) - 2 * var(--sp-pad))) !important; padding-top: 120px; }
+html.layout-split .col { width: min(var(--wrap), calc(100vw - var(--side) - 2 * var(--sp-pad))) !important; padding-top: 120px; }
 @media (max-width: 900px) { html.layout-split .col { width: calc(100vw - 2 * var(--sp-pad)) !important; } }
 html.layout-split .col > .sec, html.layout-split .col > .qr-strip { width: 100%; }
 .sp-content { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; padding: 40px var(--sp-pad); overflow: hidden; }
@@ -618,7 +627,7 @@ html.layout-full .sp-shade { background: linear-gradient(to top, rgba(0,0,0,.62)
 html.layout-full .sp-left { position: absolute; inset: 0; z-index: 2; background: none; pointer-events: none;
   --sp-ink: #fff; --sp-ink2: rgba(255,255,255,.72); --sp-ink3: rgba(255,255,255,.5); --sp-line: rgba(255,255,255,.2); }
 html.layout-full .sp-bar { display: none; }
-html.layout-full .sp-content { --full-pad: max(var(--sp-pad), calc((100% - 880px) / 2));   /* % padding = of the hero width, so it lines up with the column */
+html.layout-full .sp-content { --full-pad: max(var(--sp-pad), calc((100% - var(--wrap)) / 2));   /* % padding = of the hero width, so it lines up with the column */
   justify-content: flex-end; padding: 40px var(--full-pad) 58px; overflow: visible; }
 html.layout-full .sp-content > * { pointer-events: auto; }
 html.layout-full .sp-content .verse-info .eb { margin-bottom: 14px; font-size: 11px; text-shadow: 0 1px 8px rgba(0,0,0,.35); }
@@ -657,7 +666,7 @@ html.layout-full .cmt-open span { font-size: 13px; letter-spacing: 0; text-trans
 /* ================= Gallery (inspired by Dense Discovery's masthead): a band in the day's color, a quote column
    beside the framed art, a caption under it, and the teaching video straddling the band's edge ================= */
 .gal-cap { display: none; }
-html.layout-gallery .split { --g-edge: max(var(--sp-pad), calc((100% - 880px) / 2));
+html.layout-gallery .split { --g-edge: max(var(--sp-pad), calc((100% - var(--wrap)) / 2));
   display: grid; grid-template-columns: minmax(0, 300fr) minmax(0, 516fr); grid-template-rows: auto auto; column-gap: 64px; row-gap: 14px; align-items: start;
   height: auto; padding: 56px var(--g-edge) 76px; background: var(--sp-panel); color: var(--sp-ink); transition: background .5s ease; }
 /* band colors come from the art itself (tools/palette.mjs): dark = the image's darkest color, light = its lightest */
@@ -668,7 +677,7 @@ html.layout-gallery .sp-content { flex: none; padding: 4px 0 0; justify-content:
 html.layout-gallery .sp-bar, html.layout-gallery .sp-shade, html.layout-gallery .sp-share { display: none; }
 html.layout-gallery .sp-content .verse-info .eb { margin-bottom: 18px; font-size: 13px; letter-spacing: 0; text-transform: none; }
 html.layout-gallery .eb-date { padding: 2px 6px 1px; border-radius: 3px; font-size: 11px; font-weight: 500; letter-spacing: 0; background: color-mix(in oklab, var(--sp-accent) 10%, transparent); }
-html.layout-gallery .sp-content .verse-text { font-size: clamp(18px, calc(1.55vw * var(--vs, 1)), calc(23px * var(--vs, 1))); line-height: 1.26; letter-spacing: -.012em; text-wrap: pretty; }
+html.layout-gallery .sp-content .verse-text { font-size: clamp(18px, calc(1.55vw * var(--vs, 1)), calc(26px * var(--vs, 1))); line-height: 1.26; letter-spacing: -.012em; text-wrap: pretty; }
 html.layout-gallery .sp-content .verse-info .ref { margin-top: 16px; font-size: 15px !important; letter-spacing: 0; text-transform: none; }
 html.layout-gallery .sp-content .verse-info .ref::before { content: '– '; }
 html.layout-gallery .sp-content .cta-block { margin-top: 32px; }
@@ -1418,13 +1427,38 @@ html.tidy #pip .vid-controls .time, #pip .vid-controls .time { font-size: 12px; 
     /* keep the last two words together so a single word never sits alone on the last line */
     function noWidow(t) { return t.replace(/ (\S+)$/, ' $1'); }
 
+    /* Typesetting pass over the day data as it loads: curly quotes and apostrophes, real ellipses,
+       en dashes for spaced title separators, em dashes for double hyphens. URLs, ids and colors are left alone. */
+    var RAW_KEYS = { date: 1, usfm: 1, imageId: 1, id: 1, color: 1, bg: 1, logo: 1, poster: 1, cover: 1, src: 1, url: 1 };
+    function smartQuotes(t) {
+      return t
+        .replace(/\.\.\./g, '\u2026')
+        .replace(/ -- /g, '\u2014').replace(/(\w)--(\w)/g, '$1\u2014$2')
+        .replace(/ - /g, ' \u2013 ')
+        .replace(/(^|[\s(\[{\u2014\u2013"\u201c])'/g, '$1\u2018')   // opening single quote
+        .replace(/'/g, '\u2019')                                         // apostrophes and closing single quotes
+        .replace(/(^|[\s(\[{\u2014\u2013\u2018])"/g, '$1\u201c')      // opening double quote
+        .replace(/"/g, '\u201d');
+    }
+    function smarten(o) {
+      if (Array.isArray(o)) { for (var i = 0; i < o.length; i++) o[i] = typeof o[i] === 'string' ? smartQuotes(o[i]) : smarten(o[i]); return o; }
+      if (o && typeof o === 'object') for (var k in o) {
+        var val = o[k];
+        if (typeof val === 'string') { if (!RAW_KEYS[k] && !/^(https?:|data:|#|\/)/.test(val)) o[k] = smartQuotes(val); }
+        else smarten(val);
+      }
+      return o;
+    }
+    /* LORD (the divine name) in small caps, as printed Bibles set it. Takes escaped HTML. */
+    function lordSC(h) { return h.replace(/\bLORD\b/g, '<span class="sc">Lord</span>'); }
+
     function apply(v) {
       var els = $$('.day-swap');
       els.forEach(function (e) { e.classList.add('out'); });
       setTimeout(function () {
         $('#heroRef').textContent = v.ref;
-        $('#heroText').textContent = noWidow(v.text);
-        $('#cardText').textContent = noWidow(v.text);
+        $('#heroText').innerHTML = lordSC(esc(noWidow(v.text)));
+        $('#cardText').innerHTML = lordSC(esc(noWidow(v.text)));
         $('#cardRef').textContent = v.ref + ' NIV';
         $('#readLbl').textContent = 'Read ' + v.chapter;
         $('#readLink').setAttribute('data-toast', 'Opens ' + v.chapter + ' (prototype)');
@@ -1625,7 +1659,7 @@ html.tidy #pip .vid-controls .time, #pip .vid-controls .time { font-size: 12px; 
         .map(function (p) {
           var h = /^#{1,6}\s+(.*)$/.exec(p);   // plan devotionals use markdown headings
           if (h) return '<p class="dv-h"><strong>' + esc(h[1].trim()) + '</strong></p>';
-          return '<p>' + esc(p).replace(/\s*\n\s*/g, '<br>') + '</p>';
+          return '<p>' + lordSC(esc(p)).replace(/\s*\n\s*/g, '<br>') + '</p>';
         }).join('');
     }
     function setDevo(v) {
@@ -1649,8 +1683,8 @@ html.tidy #pip .vid-controls .time, #pip .vid-controls .time { font-size: 12px; 
         $('#planAv').setAttribute('aria-label', pub.name || '');
         $('#planAv').hidden = !pub.name;
       }
-      $('#shareSec').hidden = !v.share; if (v.share) $('#shareText').textContent = v.share;
-      $('#prayerSec').hidden = !v.prayer; if (v.prayer) $('#prayerText').textContent = v.prayer;
+      $('#shareSec').hidden = !v.share; if (v.share) $('#shareText').innerHTML = lordSC(esc(v.share));
+      $('#prayerSec').hidden = !v.prayer; if (v.prayer) $('#prayerText').innerHTML = lordSC(esc(v.prayer));
     }
 
     /* page background: the day's textless verse art (preloaded so it swaps without a blank frame) */
@@ -1760,7 +1794,7 @@ html.tidy #pip .vid-controls .time, #pip .vid-controls .time { font-size: 12px; 
 
     view = new Date(); view.setDate(1);
     fetch('days.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (list) {
-      days = list; list.forEach(function (d) { byDate[d.date] = d; });
+      days = smarten(list); list.forEach(function (d) { byDate[d.date] = d; });
       var h = location.hash.slice(1);
       if (byDate[h]) { view = parse(h); view.setDate(1); select(h); } else render();
     }).catch(function () { lbl.textContent = 'No days.json'; });
