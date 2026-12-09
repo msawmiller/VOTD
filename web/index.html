@@ -886,6 +886,10 @@ html.tidy #pip .vid-controls .time, #pip .vid-controls .time { font-size: 12px; 
 /* day picker: layout + panel switches */
 .dp-opt { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; font-size: 12px; color: var(--text-secondary); }
 .dp-opt[hidden] { display: none; }
+/* four layouts need a little more room than the sheet's default width */
+#dayPop.day-pop { width: min(324px, calc(100vw - 24px)); }
+#segLayout { flex-shrink: 0; }
+#segLayout button { padding: 4px 9px; white-space: nowrap; }
 .seg { display: flex; padding: 2px; border-radius: 14px; background: var(--surface-secondary); }
 .seg button { padding: 4px 12px; border-radius: 12px; font-size: 12px; font-weight: 600; color: var(--text-secondary); }
 .seg button.on { background: #fff; color: #121212; }
@@ -1055,7 +1059,7 @@ html.layout-gallery .dv-prayer-text { margin: 0; font-size: clamp(18px, 1.35vw, 
 }
 
 /* ── Gallery: editorial ideas in the story — in-text images, subheads, scripture, flat sections ── */
-html.layout-gallery .col > .sec:has(.wall) { display: none; }      /* images now live in the story */
+html.layout-gallery .col:has(#devoBody .dv-pair) > .sec:has(.wall) { display: none; }      /* when the images live in the story; otherwise the share wall stays */
 html.layout-gallery .dv-pair { display: grid; grid-template-columns: repeat(var(--n, 2), minmax(0, 1fr)); gap: 12px; margin: 40px 0; }
 html.layout-gallery .dv-img { position: relative; aspect-ratio: 1; border-radius: 12px; overflow: hidden; background: #111 center / cover no-repeat; box-shadow: 0 0 0 1px var(--border-subtle); }
 html.layout-gallery .dv-img-share { width: 36px; height: 36px; right: 8px; bottom: 8px; opacity: 0; transition: opacity .2s, background .15s; }
@@ -1091,6 +1095,7 @@ html.layout-gallery.gal-over .sp-over .cta-block { margin-top: 24px; }
 html.layout-gallery.gal-over .sp-over .cmt-card { margin-top: 20px; max-width: none; }
 html.layout-gallery.gal-over .sp-right.watching .sp-over { opacity: 0; visibility: hidden; }
 html.layout-gallery.gal-over .sp-right:has(.sp-slide.on) .sp-over { opacity: 0; visibility: hidden; transition: opacity .4s, visibility 0s .4s; }   /* the other slides carry the verse in the art; the lockup rides only on the first, textless one */
+
 </style>
 </head>
 <body>
