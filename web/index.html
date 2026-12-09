@@ -947,7 +947,7 @@ html.layout-editorial .fw-by { font-family: Inter, sans-serif; font-size: 15px; 
   html.layout-editorial .fw-thumb { width: 100%; height: auto; aspect-ratio: 9 / 16; max-height: 62vh; border-radius: 10px; overflow: hidden; }
   html.layout-editorial .fw-thumb::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 55%, rgba(0,0,0,.35) 100%); }
   html.layout-editorial .fw-thumb::after { content: ""; position: absolute; left: 14px; bottom: 14px; width: 44px; height: 44px; border-radius: 50%;
-    background: rgba(255,255,255,.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M5 3.2v9.6c0 .5.6.8 1 .5l7.4-4.8c.4-.3.4-.8 0-1L6 2.7c-.4-.3-1 0-1 .5z' fill='%23121212'/%3E%3C/svg%3E") 55% 50% / 18px no-repeat;
+    background: rgba(255,255,255,.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M5 3.2v9.6c0 .5.6.8 1 .5l7.4-4.8c.4-.3.4-.8 0-1L6 2.7c-.4-.3-1 0-1 .5z' fill='%23121212'/%3E%3C/svg%3E") calc(50% - .5px) 50% / 18px no-repeat;
     box-shadow: 0 4px 14px rgba(0,0,0,.25); transition: transform .2s; }
   html.layout-editorial .fw:hover .fw-thumb { transform: none; }
   html.layout-editorial .fw:hover .fw-thumb::after { transform: scale(1.08); }
@@ -1030,6 +1030,67 @@ html.layout-editorial .wall-label { font-size: 11px; font-weight: 500; line-heig
   html.layout-editorial .dv-pull { position: static; width: auto; margin: 32px 0; font-size: 24px; line-height: 30px; }
   html.layout-editorial .dv-pair { margin-left: 0; grid-template-columns: 1fr 1fr; }
 }
+
+/* ================= Gallery: the day's verse as a pull quote beside the devotional =================
+   Replaces the Scripture card. On a wide column it sits in the empty space right of the ~70-character body,
+   standing on the devotional's last line (like Editorial's pull quote); on narrower ones it follows the body. */
+.dv-verse, .dv-prayer { display: none; }
+html.layout-gallery .col > .sec:has(#cardText), html.layout-gallery #prayerSec { display: none; }
+html.layout-gallery .sec.devo { position: relative; }
+html.layout-gallery .dv-verse { display: block; margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--border-subtle); max-width: 36em; }
+html.layout-gallery .dv-verse-text { margin: 0; font-family: var(--font-serif); font-size: clamp(24px, 2vw, 30px); line-height: 1.25; letter-spacing: -.012em; color: var(--text-everwhite, #fff); text-wrap: pretty; }
+html.layout-gallery .dv-verse-ref { margin: 12px 0 0; font-size: 13px; font-weight: 500; line-height: 16px; color: var(--text-secondary); }
+html.layout-gallery .dv-prayer:not([hidden]) { display: block; margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--border-subtle); max-width: 36em; }
+html.layout-gallery .dv-prayer-label { margin: 0 0 10px; font-size: 13px; font-weight: 500; line-height: 16px; color: var(--text-secondary); }
+html.layout-gallery .dv-prayer-text { margin: 0; font-size: clamp(18px, 1.35vw, 22px); font-weight: 600; line-height: 1.4; letter-spacing: -.012em; color: var(--text-everwhite, #fff); text-wrap: pretty; }
+@container (min-width: 1120px) {
+  /* right column: prayer at the top, scripture grounded at the bottom; flex keeps them from ever meeting */
+  html.layout-gallery .dv-side { position: absolute; top: 0; bottom: 0; left: calc(36 * clamp(18px, 1.5vw, 22px) + 72px);
+    width: calc(100cqi - 36 * clamp(18px, 1.5vw, 22px) - 72px); max-width: 420px;
+    display: flex; flex-direction: column; justify-content: space-between; gap: 48px; }
+  html.layout-gallery .dv-verse, html.layout-gallery .dv-prayer:not([hidden]) { margin: 0; padding: 0; border: 0; }
+  html.layout-gallery .dv-prayer { order: -1; }   /* prayer hangs at the top, scripture is grounded at the bottom */
+  html.layout-gallery .dv-side:has(.dv-prayer[hidden]) { justify-content: flex-end; }
+  html.layout-gallery .devo-head { max-width: calc(36 * clamp(18px, 1.5vw, 22px)); }   /* keep the title out of the side column */
+}
+
+/* ── Gallery: editorial ideas in the story — in-text images, subheads, scripture, flat sections ── */
+html.layout-gallery .col > .sec:has(.wall) { display: none; }      /* images now live in the story */
+html.layout-gallery .dv-pair { display: grid; grid-template-columns: repeat(var(--n, 2), minmax(0, 1fr)); gap: 12px; margin: 40px 0; }
+html.layout-gallery .dv-img { position: relative; aspect-ratio: 1; border-radius: 12px; overflow: hidden; background: #111 center / cover no-repeat; box-shadow: 0 0 0 1px var(--border-subtle); }
+html.layout-gallery .dv-img-share { width: 36px; height: 36px; right: 8px; bottom: 8px; opacity: 0; transition: opacity .2s, background .15s; }
+html.layout-gallery .dv-img-share .ico { width: 20px; height: 20px; }
+html.layout-gallery .dv-img:hover .dv-img-share, html.layout-gallery .dv-img-share:focus-visible { opacity: 1; }
+@media (hover: none) { html.layout-gallery .dv-img-share { opacity: 1; } }
+@media (max-width: 600px) { html.layout-gallery .dv-pair { grid-template-columns: 1fr 1fr; gap: 8px; margin: 32px 0; } }
+
+html.layout-gallery .dv-body p.dv-h { margin: 40px 0 8px; font-family: Inter, sans-serif; font-size: .82em; font-weight: 600; line-height: 1.4; letter-spacing: -.005em; color: var(--text-everwhite, #fff); text-wrap: balance; }
+html.layout-gallery .dv-body p.dv-h:first-child { margin-top: 0; }
+html.layout-gallery .dv-body p.dv-scr { margin: 28px 0; padding-left: 20px; border-left: 1px solid var(--border-default, rgba(255,255,255,.24)); font-family: var(--font-serif); font-size: 1.05em; line-height: 1.5; letter-spacing: -.004em; color: var(--text-everwhite, #fff); }
+html.layout-gallery .dv-body p.dv-scr .dv-scr-ref { margin-bottom: 6px; font-family: Inter, sans-serif; font-size: 13px; line-height: 16px; letter-spacing: 0; }
+
+html.layout-gallery .xcard { background: none; border: 0; border-top: 1px solid var(--border-subtle); border-radius: 0; padding: 32px 0 0; gap: 16px; backdrop-filter: none; -webkit-backdrop-filter: none; }
+html.layout-gallery .xcard .eb { font-size: 13px; line-height: 16px; color: var(--text-secondary); }
+html.layout-gallery .col > .qr-strip { margin-top: clamp(96px, 10vw, 200px); }   /* the app ask waits a beat after the story */
+@media (max-width: 900px) { html.layout-gallery .col > .qr-strip { margin-top: 72px; } }
+html.layout-gallery .xcard .bold { font-size: clamp(26px, 2.3vw, 40px); line-height: 1.15; max-width: 22em; text-wrap: pretty; }
+html.layout-gallery .xcard .serif { font-size: clamp(28px, 2.6vw, 44px); max-width: 20em; text-wrap: pretty; }
+
+/* ── Gallery · verse on art: same two-column Gallery; the lockup sits inside the art frame, bottom-left ── */
+html:not(.gal-over) .sp-over, html:not(.layout-gallery) .sp-over { display: none !important; }
+html.layout-gallery.gal-over .sp-over { display: flex; flex-direction: column; justify-content: flex-end; position: absolute; inset: 0; z-index: 2;
+  flex: none; overflow: hidden; padding: clamp(24px, 3cqi, 44px); pointer-events: none;
+  background: linear-gradient(to top, rgba(0,0,0,.8) 0%, rgba(0,0,0,.56) 34%, rgba(0,0,0,.14) 66%, rgba(0,0,0,0) 86%);
+  color: #fff; --sp-ink: #fff; --sp-ink2: rgba(255,255,255,.72); --text-primary: #fff; --text-everwhite: #fff; --text-everlight: #fff;
+  --text-secondary: rgba(255,255,255,.72); --text-tertiary: rgba(255,255,255,.56); --border-subtle: rgba(255,255,255,.2); --border-default: rgba(255,255,255,.32);
+  text-shadow: 0 1px 20px rgba(0,0,0,.25); transition: opacity .4s; }
+html.layout-gallery.gal-over .sp-over > * { pointer-events: auto; }
+html.layout-gallery.gal-over .sp-over .verse-text { color: rgba(255,255,255,.96); font-size: clamp(18px, calc(1.5vw * var(--vs, 1)), calc(28px * var(--vs, 1))); max-width: none; }
+html.layout-gallery.gal-over .sp-over .eb-date { background: rgba(255,255,255,.16); color: #fff; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+html.layout-gallery.gal-over .sp-over .cta-block { margin-top: 24px; }
+html.layout-gallery.gal-over .sp-over .cmt-card { margin-top: 20px; max-width: none; }
+html.layout-gallery.gal-over .sp-right.watching .sp-over { opacity: 0; visibility: hidden; }
+html.layout-gallery.gal-over .sp-right:has(.sp-slide.on) .sp-over { opacity: 0; visibility: hidden; transition: opacity .4s, visibility 0s .4s; }   /* the other slides carry the verse in the art; the lockup rides only on the first, textless one */
 </style>
 </head>
 <body>
@@ -1106,6 +1167,7 @@ html.layout-editorial .wall-label { font-size: 11px; font-weight: 500; line-heig
         <div class="dp-grid" id="dpGrid"></div>
         <div class="dp-foot"><span class="ref" id="dpRef"></span><button class="dp-link" id="dpToday" type="button">Today</button><button class="dp-link" id="dpOrig" type="button">Original</button></div>
         <div class="dp-opt"><span>Layout</span><div class="seg" id="segLayout"><button type="button" data-v="full">Full</button><button type="button" data-v="gallery">Gallery</button><button type="button" data-v="stack">Stacked</button><button type="button" data-v="editorial">Editorial</button></div></div>
+        <div class="dp-opt" id="optText"><span>Verse</span><div class="seg" id="segText"><button type="button" data-v="beside">Beside</button><button type="button" data-v="over">On art</button></div></div>
         <div class="dp-opt" id="optBand"><span>Band</span><div class="seg" id="segBand"><button type="button" data-v="solid">Solid</button><button type="button" data-v="strata">Strata</button><button type="button" data-v="haze">Haze</button></div></div>
         <div class="dp-opt" id="optPanel"><span>Theme</span><div class="seg" id="segPanel"><button type="button" data-v="dark">Dark</button><button type="button" data-v="light">Light</button></div></div>
         <p class="dp-hint"><kbd>&larr;</kbd> <kbd>&rarr;</kbd> step through days</p>
@@ -1126,6 +1188,7 @@ html.layout-editorial .wall-label { font-size: 11px; font-weight: 500; line-heig
     <div class="sp-right" id="spRight">
       <div class="sp-art" id="spArt" aria-hidden="true"></div>
       <div class="sp-shade" aria-hidden="true"></div>
+      <div class="sp-content sp-over" id="spOver"></div>
       <button class="sp-share" id="spShare" type="button" aria-label="Share a verse image"><span class="sp-share-img" id="spShareImg"></span><span><svg class="ico"><use href="#i-share"/></svg>Share</span></button>
       <div class="sp-video" id="spVideo"></div>
       <button class="sp-close" id="spClose" type="button" aria-label="Close video"><svg class="ico"><use href="#i-x"/></svg></button>
@@ -1198,6 +1261,7 @@ html.layout-editorial .wall-label { font-size: 11px; font-weight: 500; line-heig
             <span class="dv-plan-text"><strong id="planName">Forgotten Purpose Syndrome</strong><span class="dv-by"><span class="dv-av" id="planAv" role="img" aria-label="Mavuno Church"></span><span id="planBy">Mavuno Church</span></span></span>
           </a>
         </div>
+        <div class="dv-side"><aside class="dv-verse" aria-hidden="true"><p class="dv-verse-text day-swap" id="dvVerseText"></p><p class="dv-verse-ref" id="dvVerseRef"></p></aside><aside class="dv-prayer" id="dvPrayer" aria-hidden="true"><p class="dv-prayer-label">Prayer</p><p class="dv-prayer-text day-swap" id="dvPrayerText"></p></aside></div>
       </article>
 
       <section class="sec"><div class="xcard"><p class="eb">Scripture</p><p class="serif day-swap" id="cardText">The thief comes only to steal and kill and destroy; I have come that they may have life, and have it to the full.</p><p class="ref day-swap" id="cardRef">John 10:10 NIV</p></div></section>
@@ -1570,6 +1634,9 @@ html.layout-editorial .wall-label { font-size: 11px; font-weight: 500; line-heig
     var orig = { ref: $('#heroRef').textContent, text: $('#heroText').textContent, chapter: 'John 10', bg: null, images: null,
       devoHTML: { title: $('#devoTitle').innerHTML, body: $('#devoBody').innerHTML }, share: $('#shareText').textContent, prayer: $('#prayerText').textContent,
       plan: { day: 1, name: $('#planName').textContent, cover: null, publisher: { name: $('#planBy').textContent, logo: null } } };
+    /* the first day is static markup, not apply(): seed the Gallery side column from it */
+    $('#dvVerseText').innerHTML = $('#cardText').innerHTML; $('#dvVerseRef').textContent = $('#cardRef').textContent;
+    $('#dvPrayerText').innerHTML = $('#prayerText').innerHTML; $('#dvPrayer').hidden = !orig.prayer.trim();
     var MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
     function iso(d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
     function parse(s) { var p = s.split('-'); return new Date(+p[0], p[1] - 1, +p[2]); }
@@ -1611,6 +1678,8 @@ html.layout-editorial .wall-label { font-size: 11px; font-weight: 500; line-heig
         $('#heroText').innerHTML = lordSC(esc(noWidow(v.text)));
         $('#cardText').innerHTML = lordSC(esc(noWidow(v.text)));
         $('#cardRef').textContent = v.ref + ' NIV';
+        $('#dvVerseText').innerHTML = lordSC(esc(noWidow(v.text)));
+        $('#dvVerseRef').textContent = v.ref + ' NIV';
         $('#readLbl').textContent = 'Read ' + v.chapter;
         $('#readLink').setAttribute('data-toast', 'Opens ' + v.chapter + ' (prototype)');
         setDevo(v);
@@ -1729,6 +1798,7 @@ html.layout-editorial .wall-label { font-size: 11px; font-weight: 500; line-heig
       if (overArt) { movable.forEach(function (e) { spContent.appendChild(e); }); spVideo.appendChild(card); }
       else { movable.forEach(function (e) { heroLeft.appendChild(e); }); heroSec.appendChild(card); }
       try { localStorage.setItem('votd-layout', mode); } catch (e) {}
+      if (window.votdPlaceLockup) window.votdPlaceLockup();
       segs(); if (window.setBandVis) window.setBandVis(); if (window.fitVerseRef) window.fitVerseRef(); if (window.votdPullClash) requestAnimationFrame(window.votdPullClash);
     }
     /* page theme: dark (default) or light; in Gallery the band follows it (darkest vs lightest color of the art) */
@@ -1798,12 +1868,31 @@ html.layout-editorial .wall-label { font-size: 11px; font-weight: 500; line-heig
       band = b; html.setAttribute('data-band', b);
       try { localStorage.setItem('votd-band-v2', b); } catch (e) {}
       $$('#segBand button').forEach(function (x) { x.classList.toggle('on', x.getAttribute('data-v') === band); });
-      $('#optBand').hidden = layout !== 'gallery';
+      $('#optBand').hidden = $('#optText').hidden = layout !== 'gallery';
     }
     $('#segBand').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) setBand(b.getAttribute('data-v')); });
     $('#segLayout').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) setLayout(b.getAttribute('data-v')); });
     $('#segPanel').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) setPanel(b.getAttribute('data-v')); });
-    window.setBandVis = function () { $('#optBand').hidden = layout !== 'gallery'; };
+    /* Gallery verse lockup: beside the art (default) or laid over it */
+    var galText = 'beside';
+    try { galText = localStorage.getItem('votd-galtext') === 'over' ? 'over' : 'beside'; } catch (e) {}
+    /* On art: the lockup moves into the art frame; the Watch block stays in the left column */
+    window.votdPlaceLockup = function () {
+      var over = galText === 'over' && layout === 'gallery', slot = $('#spOver');
+      if (over) movable.forEach(function (e) { slot.appendChild(e); });
+      else if (layout === 'gallery') movable.forEach(function (e) { if (e.parentNode === slot) spContent.appendChild(e); });   // other layouts place the lockup themselves
+      if (window.fitVerseRef) window.fitVerseRef();
+    };
+    function setGalText(t) {
+      galText = t; html.classList.toggle('gal-over', t === 'over');
+      if (layout === 'gallery') window.votdPlaceLockup();
+      try { localStorage.setItem('votd-galtext', t); } catch (e) {}
+      $$('#segText button').forEach(function (x) { x.classList.toggle('on', x.getAttribute('data-v') === galText); });
+      if (window.fitVerseRef) window.fitVerseRef();
+    }
+    $('#segText').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) setGalText(b.getAttribute('data-v')); });
+    window.setBandVis = function () { $('#optBand').hidden = $('#optText').hidden = layout !== 'gallery'; };
+    setGalText(galText);
     setBand(band); setSplit(orig); setLayout(layout);
 
     /* devotional, its plan, Share Your Faith and Prayer; sections the day doesn't have are hidden */
@@ -1857,6 +1946,19 @@ html.layout-editorial .wall-label { font-size: 11px; font-weight: 500; line-heig
         body.insertBefore(pair, slot(at));
       }
     }
+    /* the prayer a devotional writes into its own text: "Prayer: …", or a "Prayer" heading and the paragraph after it */
+    function devoPrayer(dv) {
+      if (!dv || !dv.blocks) return '';
+      var t = dv.blocks.map(function (b) { return b.body_text || ''; }).join('\n\n').replace(/\r/g, '');
+      var m = t.match(/(?:^|\n)[ \t]*(?:#+[ \t]*)?\**(?:Prayer|Pause to Pray|Let'?s Pray)\**[ \t]*(?::|\.[ .]*)?\**[ \t]*([^\n]*)\n?([\s\S]*)/i);
+      if (!m) return '';
+      var out = m[1].trim(), rest = m[2].split(/\n[ \t]*\n/).map(function (x) { return x.trim(); }).filter(Boolean);
+      if (!out) out = rest.shift() || '';
+      if (out && !/amen\W*$/i.test(out) && rest[0] && /amen\W*$/i.test(rest[0]) && !/^#|^\*/.test(rest[0])) out += ' ' + rest[0];   // a prayer that runs on to its "Amen."
+      out = out.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/[*_#]+/g, '').replace(/\s+/g, ' ').trim();
+      if (!/amen\W*$/i.test(out) && !/^(?:(?:dear|heavenly|holy|gracious|almighty|loving|o)\s+)*(?:god|lord|father|jesus|abba)\b/i.test(out)) return '';   // a lead-in, not the prayer itself
+      return out.length >= 30 && out.length <= 700 ? out : '';
+    }
     function setDevo(v) {
       var dv = v.devotional, devo = $('#devo');
       if (v.devoHTML) { $('#devoTitle').innerHTML = v.devoHTML.title; $('#devoBody').innerHTML = v.devoHTML.body; devo.hidden = false; }
@@ -1881,6 +1983,8 @@ html.layout-editorial .wall-label { font-size: 11px; font-weight: 500; line-heig
       }
       $('#shareSec').hidden = !v.share; if (v.share) $('#shareText').innerHTML = lordSC(esc(v.share));
       $('#prayerSec').hidden = !v.prayer; if (v.prayer) $('#prayerText').innerHTML = lordSC(esc(v.prayer));
+      var pr = v.prayer || devoPrayer(v.devotional);   // no separate prayer: use the one written into the devotional, if any
+      $('#dvPrayer').hidden = !pr; if (pr) $('#dvPrayerText').innerHTML = lordSC(esc(smartQuotes(pr)));
     }
 
     /* page background: the day's textless verse art (preloaded so it swaps without a blank frame) */
