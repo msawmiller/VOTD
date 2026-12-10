@@ -1141,6 +1141,11 @@ html.pip-on.pip-docked #pip { animation: none; }
 #theater .th-share { right: 14px; bottom: 14px; }
 .dv-img { cursor: zoom-in; }
 @media (prefers-reduced-motion: reduce) { #theater .th-bg, #theater .th-btn { transition: none; } }
+
+/* ── Light mode is plain white: no tan panels, no art-tinted band; ink goes neutral ── */
+html.theme-light { --ed-paper: #ffffff; }
+html.layout-split.panel-light .split, html.layout-gallery.panel-light .split { --sp-panel: #ffffff; --sp-ink: #121212; }
+html.theme-light .gal-bg { display: none !important; }
 </style>
 </head>
 <body>
