@@ -917,6 +917,10 @@ html.layout-editorial .sp-content .verse-info .eb { grid-column: meta-start / te
   margin: 0 0 56px; text-align: center; font-size: clamp(32px, 3.4vw, 48px); font-weight: 400; line-height: 1.2; letter-spacing: -.03em; color: var(--ed-ink); top: 0; }
 html.layout-editorial .eb-date { display: block; padding: 0; background: none; border-radius: 0; color: var(--ed-ink2); font-size: 0; font-weight: 400; letter-spacing: inherit; }
 html.layout-editorial .eb-date::after { content: attr(data-long); font-size: clamp(32px, 3.4vw, 48px); }
+/* masthead: the title in Untitled Serif, the date a quiet Inter line beneath */
+html.layout-editorial .sp-content .verse-info .eb { font-family: var(--font-serif); letter-spacing: -.015em; }
+html.layout-editorial .eb-date { margin-top: 10px; font-family: Inter, sans-serif; letter-spacing: -.005em; }
+html.layout-editorial .eb-date::after { font-size: clamp(14px, 1.1vw, 17px); line-height: 1.4; font-variant-numeric: tabular-nums; }
 
 /* cover: the textless art, edge to edge with a 12px margin */
 html.layout-editorial .sp-right { grid-column: wide-start / wide-end; grid-row: 2; height: auto; aspect-ratio: auto; justify-self: stretch; height: clamp(360px, 40vw, 64vh); margin-bottom: 72px; border-radius: 0; background: #000; }
@@ -1096,6 +1100,44 @@ html.layout-gallery.gal-over .sp-over .cmt-card { margin-top: 20px; max-width: n
 html.layout-gallery.gal-over .sp-right.watching .sp-over { opacity: 0; visibility: hidden; }
 html.layout-gallery.gal-over .sp-right:has(.sp-slide.on) .sp-over { opacity: 0; visibility: hidden; transition: opacity .4s, visibility 0s .4s; }   /* the other slides carry the verse in the art; the lockup rides only on the first, textless one */
 
+
+/* ── Editorial: the speaker poster breaks the hero's bottom edge and hangs into the story; reference and actions follow beneath it ── */
+@media (min-width: 901px) {
+  html.layout-editorial .fw { position: relative; top: auto; left: auto; z-index: 3; grid-row: 3; align-self: start;
+    margin: calc(-72px - var(--ed-hang, 160px)) 0 28px; }
+  html.layout-editorial .fw-thumb { box-shadow: 0 18px 40px rgba(0,0,0,.35); }
+  html.layout-editorial .sp-content .verse-info .ref { grid-row: 4; align-self: start; }
+  html.layout-editorial .split .sp-content .cta-block { grid-row: 5; }
+  html.layout-editorial .split .sp-content .verse-text { grid-row: 3 / 6; }
+  html.layout-editorial .split .sp-content .cmt-card { grid-row: 6 / 8; }
+  /* while the video plays in the hero, the poster steps out (its space is kept so nothing jumps) */
+  html.layout-editorial .fw { transition: opacity .3s, visibility 0s; }
+  html.layout-editorial .split:has(.sp-right.watching) .fw { opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .3s, visibility 0s .3s; }
+}
+
+/* ── Theater: big player and image lightbox ── */
+#theater { position: fixed; inset: 0; z-index: 120; display: grid; place-items: center; }
+#theater[hidden] { display: none; }
+#theater .th-bg { position: absolute; inset: 0; background: rgba(8,8,8,.88); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); opacity: 0; transition: opacity .35s ease; }
+#theater.open .th-bg { opacity: 1; }
+#theater .th-stage { position: relative; z-index: 1; display: grid; place-items: center; width: 100%; height: 100%; pointer-events: none; }
+#theater .th-stage > * { pointer-events: auto; }
+html #theater #videoCard { --vh: min(calc(100vh - 48px), calc(92vw * 16 / 9)); }   /* outranks each layout's own card size */
+html.pip-on.pip-docked #pip { animation: none; }
+#theater .th-img { position: relative; width: min(84vh, 88vw); aspect-ratio: 1; border-radius: 4px; background: #111 center / cover no-repeat; box-shadow: 0 40px 90px rgba(0,0,0,.55); }
+#theater .th-btn { position: absolute; z-index: 2; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; color: #fff; background: rgba(255,255,255,.12); opacity: 0; transition: opacity .3s ease, background .15s; }
+#theater .th-btn:hover { background: rgba(255,255,255,.22); }
+#theater .th-btn svg { width: 18px; height: 18px; }
+#theater.open .th-btn { opacity: 1; }
+#theater .th-close { top: 20px; right: 20px; }
+#theater .th-nav { top: 50%; margin-top: -24px; width: 48px; height: 48px; }
+#theater .th-prev { left: 24px; } #theater .th-next { right: 24px; }
+#theater .th-nav[hidden], #theater.is-video .th-nav { display: none; }
+#theater .th-count { position: absolute; z-index: 2; left: 0; right: 0; bottom: 20px; margin: 0; text-align: center; font-size: 13px; font-weight: 500; color: rgba(255,255,255,.7); font-variant-numeric: tabular-nums; opacity: 0; transition: opacity .3s; }
+#theater.open.is-image .th-count { opacity: 1; }
+#theater .th-share { right: 14px; bottom: 14px; }
+.dv-img { cursor: zoom-in; }
+@media (prefers-reduced-motion: reduce) { #theater .th-bg, #theater .th-btn { transition: none; } }
 </style>
 </head>
 <body>
@@ -1774,8 +1816,126 @@ html.layout-gallery.gal-over .sp-right:has(.sp-slide.on) .sp-over { opacity: 0; 
       $('#spShareImg').style.backgroundImage = v.images && v.images[0] ? 'url("' + v.images[0].tile + '")' : '';
       stopWatching();
     }
-    function stopWatching() { if (playing) setPlaying(false); spRight.classList.remove('watching'); }
-    $('#fullWatch').addEventListener('click', function () { spRight.classList.add('watching'); if (!playing) togglePlay(); });
+    function stopWatching() { if (window.votdTheaterClose) window.votdTheaterClose(true); if (playing) setPlaying(false); spRight.classList.remove('watching'); }
+    $('#fullWatch').addEventListener('click', function () {
+      if (layout === 'editorial' && innerWidth > 900 && window.votdTheaterVideo) { window.votdTheaterVideo(); return; }   // the poster grows into a big player
+      spRight.classList.add('watching'); if (!playing) togglePlay();
+    });
+
+    /* ---------- Theater: the speaker poster grows into a large player; verse images open the same way as a lightbox ---------- */
+    (function () {
+      var th = document.createElement('div');
+      th.id = 'theater'; th.hidden = true; th.setAttribute('role', 'dialog'); th.setAttribute('aria-modal', 'true');
+      var chev = function (d) { return '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="' + d + '"/></svg>'; };
+      th.innerHTML = '<div class="th-bg"></div><div class="th-stage"></div>'
+        + '<button type="button" class="th-btn th-close" aria-label="Close">' + chev('M4 4l8 8M12 4l-8 8') + '</button>'
+        + '<button type="button" class="th-btn th-nav th-prev" aria-label="Previous image">' + chev('M10 3 5 8l5 5') + '</button>'
+        + '<button type="button" class="th-btn th-nav th-next" aria-label="Next image">' + chev('M6 3l5 5-5 5') + '</button>'
+        + '<p class="th-count" aria-live="polite"></p>';
+      document.body.appendChild(th);
+      var stage = th.querySelector('.th-stage'), mode = null, from = null, el = null, set = [], idx = 0, busy = false, lastFocus = null;
+      var EASE = 'cubic-bezier(.2, .8, .2, 1)';
+      function flip(node, a, b, reverse, done) {   // animate node (laid out at rect b) from rect a, or back to it
+        if (reduceMotion || !node.animate) { if (done) done(); return; }
+        var t = 'translate(' + (a.left - b.left) + 'px,' + (a.top - b.top) + 'px) scale(' + (a.width / b.width) + ',' + (a.height / b.height) + ')';
+        var k = [{ transform: t }, { transform: 'none' }];
+        node.style.transformOrigin = '0 0';
+        var an = node.animate(reverse ? k.reverse() : k, { duration: reverse ? 380 : 520, easing: EASE, fill: 'both' });
+        busy = true;
+        an.onfinish = function () { busy = false; an.cancel(); if (done) done(); };
+      }
+      function show() {
+        lastFocus = document.activeElement;
+        th.hidden = false; html.classList.add('theater-on');
+        requestAnimationFrame(function () { th.classList.add('open'); th.querySelector('.th-close').focus({ preventScroll: true }); });
+      }
+      function hide() {
+        th.classList.remove('open'); th.classList.remove('is-video', 'is-image');
+        setTimeout(function () { if (!th.classList.contains('open')) { th.hidden = true; html.classList.remove('theater-on'); } }, 360);
+        if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+      }
+      var y0 = 0;
+      window.votdTheaterVideo = function (startRect) {
+        if (busy || mode) return;
+        from = $('#fwThumb'); var a = startRect || from.getBoundingClientRect();
+        mode = 'video'; th.classList.add('is-video'); y0 = scrollY;
+        stage.appendChild(card); card.hidden = false;
+        show();
+        from.style.visibility = 'hidden';
+        flip(card, a, card.getBoundingClientRect(), false);
+        if (!playing) togglePlay();
+      };
+      function openImage(tile) {
+        if (busy || mode) return;
+        set = $$('.dv-img', tile.parentNode); idx = set.indexOf(tile); from = tile;
+        mode = 'image'; th.classList.add('is-image');
+        el = document.createElement('div'); el.className = 'th-img';
+        el.innerHTML = '<button type="button" class="wall-dl th-share" aria-label="Share this image"><svg class="ico"><use href="#i-share"/></svg></button>';
+        paint(); stage.appendChild(el); show(); y0 = scrollY;
+        tile.style.visibility = 'hidden';
+        flip(el, tile.getBoundingClientRect(), el.getBoundingClientRect(), false);
+      }
+      function paint() {
+        el.style.backgroundImage = from.style.backgroundImage;
+        th.querySelector('.th-count').textContent = set.length > 1 ? (idx + 1) + ' / ' + set.length : '';
+        th.querySelector('.th-prev').hidden = th.querySelector('.th-next').hidden = set.length < 2;
+      }
+      function step(d) {
+        if (mode !== 'image' || set.length < 2 || busy) return;
+        from.style.visibility = ''; idx = (idx + d + set.length) % set.length; from = set[idx]; from.style.visibility = 'hidden';
+        if (!reduceMotion && el.animate) el.animate([{ opacity: .35, transform: 'translateX(' + (d * 24) + 'px)' }, { opacity: 1, transform: 'none' }], { duration: 260, easing: EASE });
+        paint();
+      }
+      function close(now) {
+        if (!mode) return;
+        var m = mode, f = from, node = m === 'video' ? card : el;
+        mode = null;
+        if (m === 'video' && playing) setPlaying(false);
+        var finish = function () {
+          if (m === 'video') spVideo.appendChild(card); else node.remove();
+          f.style.visibility = '';
+        };
+        hide();
+        if (now || !f.getClientRects().length) finish();
+        else flip(node, f.getBoundingClientRect(), node.getBoundingClientRect(), true, finish);
+      }
+      window.votdTheaterClose = function (now) { if (mode) close(now); };
+      /* the page still scrolls: scrolling away docks the playing video in the corner (picture in picture), or closes an image */
+      function dock() {
+        var a = card.getBoundingClientRect(), f = from;
+        mode = null; hide(); f.style.visibility = '';
+        pipSlot = { parent: spVideo, next: null }; window.votdPipPinned = true;
+        pip.insertBefore(card, pip.firstChild); html.classList.add('pip-on', 'pip-docked');
+        flip(card, a, card.getBoundingClientRect(), false);
+      }
+      window.addEventListener('scroll', function () {
+        if (!mode || busy || Math.abs(scrollY - y0) < 24) return;
+        if (mode === 'video' && playing) dock(); else close();
+      }, { passive: true });
+      window.votdTheaterFromPip = function () {   // the corner player's expand button: back to the big player
+        var a = card.getBoundingClientRect();
+        window.votdPipPinned = false; pipSlot = null; html.classList.remove('pip-on', 'pip-docked');
+        window.votdTheaterVideo(a);
+      };
+      th.addEventListener('click', function (e) {
+        if (e.target.closest('.th-close') || e.target.classList.contains('th-bg') || e.target === stage) close();
+        else if (e.target.closest('.th-prev')) step(-1);
+        else if (e.target.closest('.th-next')) step(1);
+        else if (e.target.closest('.th-share')) toast('Share sheet (prototype)');
+      });
+      window.addEventListener('keydown', function (e) {   // capture: while open, arrows page images instead of stepping days
+        if (!mode) return;
+        if (e.key === 'Escape') { close(); e.preventDefault(); }
+        else if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { step(e.key === 'ArrowLeft' ? -1 : 1); e.preventDefault(); }
+        else return;
+        e.stopImmediatePropagation();
+      }, true);
+      document.addEventListener('click', function (e) {
+        var tile = e.target.closest('.dv-img');
+        if (tile && !e.target.closest('.dv-img-share')) openImage(tile);
+      });
+      vid.addEventListener('ended', function () { if (mode === 'video') setTimeout(function () { close(); }, 400); });
+    })();
     $('#spWatch').addEventListener('click', function () {
       spRight.classList.add('watching');
       if (!playing) togglePlay();
@@ -1846,10 +2006,11 @@ html.layout-gallery.gal-over .sp-right:has(.sp-slide.on) .sp-over { opacity: 0; 
       if (!pipSlot) return;
       pipSlot.parent.insertBefore(card, pipPh || pipSlot.next);
       if (pipPh) { pipPh.remove(); pipPh = null; }
-      pipSlot = null; html.classList.remove('pip-on');
+      pipSlot = null; html.classList.remove('pip-on', 'pip-docked'); window.votdPipPinned = false;
     }
     window.votdExitPip = exitPip;
     function pipCheck() {
+      if (window.votdPipPinned) return;   // docked from the theater: stays until closed or expanded
       var shown = (pipVis.get(pipHome()) || 0) >= 0.3;
       if (shown) exitPip();
       else if (pipWanted()) enterPip();
@@ -1862,7 +2023,7 @@ html.layout-gallery.gal-over .sp-right:has(.sp-slide.on) .sp-over { opacity: 0; 
       pipIO.observe(spRight); pipIO.observe(heroSec);
     }
     vid.addEventListener('play', pipCheck);
-    $('#pipBack').addEventListener('click', function () { pipHome().scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' }); });
+    $('#pipBack').addEventListener('click', function () { if (window.votdPipPinned && window.votdTheaterFromPip) { window.votdTheaterFromPip(); return; } pipHome().scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' }); });
     $('#pipClose').addEventListener('click', function () { setPlaying(false); exitPip(); if (overArtNow()) stopWatching(); });
 
     /* Gallery band texture: solid color, strata (stretched slice of the art) or haze (melted art) */
