@@ -1130,6 +1130,8 @@ html.layout-editorial .xdv-plan:hover strong { text-decoration: underline; text-
   html.layout-editorial .sp-right { height: auto; aspect-ratio: 3 / 2; max-height: 52vh; margin-bottom: 40px; }   /* short hero: verse shows sooner */
   html.layout-editorial .sp-content .verse-info .eb { order: 1; margin-bottom: 32px; } html.layout-editorial .sp-right { order: 2; }
   html.layout-editorial .sp-content .verse-text { order: 3; margin-top: 0; margin-bottom: 24px; } html.layout-editorial .sp-content .verse-info .ref { order: 4; }
+  /* the verse is the hero on a phone: full measure (no balancing, which pulled every line in) and a size that grows with the screen */
+  html.layout-editorial .sp-content .verse-text { text-wrap: pretty; font-size: max(24px, calc(clamp(26px, 6.6vw, 34px) * var(--vs, 1))); line-height: 1.24; letter-spacing: -.015em; }
   html.layout-editorial .fw { gap: 16px; } html.layout-editorial .fw-thumb { width: 72px; height: 128px; border-radius: 8px; }   /* the speaker poster reads at phone size */
   html.layout-editorial .fw-by { font-size: 17px; line-height: 24px; }
   html.layout-editorial .fw { order: 5; } html.layout-editorial .sp-content .cta-block { order: 6; } html.layout-editorial .sp-content .cmt-card { order: 7; }
@@ -1816,25 +1818,24 @@ html.layout-editorial .sp-right { grid-column: 1 / -1; }
         timers.push(setTimeout(function () { strip.classList.add('pop'); }, 350 + 4 * t.step + t.pop));
       });
     }
-    document.addEventListener('votd-replay', function () { clear(); played = true; setTimeout(play, 0); });   /* after the QR badge has restarted */
-    new IntersectionObserver(function (entries) {
+    /* plays once per page load: once the stars have filled they stay filled */
+    var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
-        if (e.isIntersecting && e.intersectionRatio >= 0.6) { if (!played) { played = true; play(); } }
-        else if (e.intersectionRatio === 0) { played = false; clear(); }
+        if (!played && e.isIntersecting && e.intersectionRatio >= 0.6) { played = true; io.disconnect(); play(); }
       });
-    }, { threshold: [0, 0.6] }).observe(strip);
+    }, { threshold: [0, 0.6] });
+    io.observe(strip);
   })();
 
   /* Get the App QR badge: marks itself seen (the rating stars wait for it) */
   (function () {
     var wrap = $('#qrWrap'); if (!wrap || !window.IntersectionObserver) return;
-    new IntersectionObserver(function (entries) {
+    var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
-        if (e.isIntersecting && e.intersectionRatio >= 0.5) wrap.classList.add('shine');
-        else if (e.intersectionRatio === 0) wrap.classList.remove('shine');
+        if (e.isIntersecting && e.intersectionRatio >= 0.5) { wrap.classList.add('shine'); io.disconnect(); }
       });
-    }, { threshold: [0, 0.5] }).observe(wrap);
-    document.addEventListener('votd-replay', function () { wrap.classList.remove('shine'); void wrap.offsetWidth; wrap.classList.add('shine'); });
+    }, { threshold: [0, 0.5] });
+    io.observe(wrap);
   })();
 
 

@@ -157,7 +157,7 @@ The hero, verse and metadata sit on one CSS grid with named lines:
 The grid becomes one column, in this order:
 1. Masthead (32px bottom margin).
 2. Cover: **3:2, max-height 52vh**, full bleed, 40px below.
-3. Verse (24px below).
+3. Verse (24px below): full column width with `text-wrap: pretty` (not balance), Source Serif 4 at `max(24px, clamp(26px, 6.6vw, 34px) × s)`, line-height 1.24, −.015em.
 4. Reference.
 5. Speaker poster: no longer overlapping. 72×128px, radius 8px, 16px gap; the name is 17/24.
 6. Actions.
@@ -337,6 +337,7 @@ This is Editorial on desktop.
 - Layout transitions: `.5s cubic-bezier(.3,.7,.2,1)`.
 - Hovers: .15–.2s.
 - The mini player enters over .35s with `cubic-bezier(.2,.8,.2,1)`.
+- App Store rating stars: they fill one by one the first time the rating is at least 60% in view, then stay filled. They play once per page load and do not replay when scrolled back into view.
 - Respect `prefers-reduced-motion`: no animations or transitions.
 
 ---
