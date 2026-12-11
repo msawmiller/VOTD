@@ -441,9 +441,12 @@ const PICKS_PATH = 'votd-web/bg-picks.json';
 const PICKS_FILE = join(__dirname, 'bg-picks.local.json');
 async function readPicks() {
   if (process.env.BLOB_READ_WRITE_TOKEN) {
-    const { head } = await import('@vercel/blob');
-    try { const h = await head(PICKS_PATH); const r = await fetch(h.url + '?v=' + Date.now(), { cache: 'no-store' }); return r.ok ? await r.json() : {}; }
-    catch (e) { if (/not.?found/i.test(e?.name + e?.message)) return {}; throw e; }
+    const { head, BlobNotFoundError } = await import('@vercel/blob');
+    let h;
+    try { h = await head(PICKS_PATH); }
+    catch (e) { if (e instanceof BlobNotFoundError || /not.?found|does not exist/i.test(String(e?.name) + ' ' + e?.message)) return {}; throw e; }   // nothing saved yet
+    const r = await fetch(h.url + '?v=' + Date.now(), { cache: 'no-store' });
+    return r.ok ? await r.json() : {};
   }
   const fs = await import('fs');
   try { return JSON.parse(fs.readFileSync(PICKS_FILE, 'utf8')); } catch { return {}; }
