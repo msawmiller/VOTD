@@ -81,7 +81,63 @@
    "galleryAccent": "hsl(196 30% 32%)",
    "barDark": "hsl(259 10% 8%)",
    "barAccent": "hsl(359 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/83134/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(259 10% 13%)",
+     "accentDark": "hsl(359 55% 61%)",
+     "panelLight": "hsl(196 25% 80%)",
+     "inkLight": "hsl(259 10% 13%)",
+     "accentLight": "hsl(359 50% 42%)",
+     "galleryDark": "hsl(347 15% 20%)",
+     "galleryAccentDark": "hsl(347 30% 68%)",
+     "galleryLight": "hsl(196 13% 78%)",
+     "galleryInk": "hsl(196 13% 13%)",
+     "galleryAccent": "hsl(196 30% 32%)",
+     "barDark": "hsl(259 10% 8%)",
+     "barAccent": "hsl(359 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 113676,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/113676/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(320 14% 13%)",
+     "accentDark": "hsl(353 60% 60%)",
+     "panelLight": "hsl(352 25% 80%)",
+     "inkLight": "hsl(320 14% 13%)",
+     "accentLight": "hsl(353 60% 42%)",
+     "galleryDark": "hsl(342 21% 20%)",
+     "galleryAccentDark": "hsl(342 36% 68%)",
+     "galleryLight": "hsl(355 48% 78%)",
+     "galleryInk": "hsl(355 30% 13%)",
+     "galleryAccent": "hsl(355 63% 32%)",
+     "barDark": "hsl(320 14% 8%)",
+     "barAccent": "hsl(353 60% 40%)"
+    }
+   },
+   {
+    "id": 77525,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/77525/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(330 6% 13%)",
+     "accentDark": "hsl(20 76% 60%)",
+     "panelLight": "hsl(326 3% 80%)",
+     "inkLight": "hsl(330 6% 13%)",
+     "accentLight": "hsl(20 76% 42%)",
+     "galleryDark": "hsl(254 7% 14%)",
+     "galleryAccentDark": "hsl(254 30% 68%)",
+     "galleryLight": "hsl(328 3% 78%)",
+     "galleryInk": "hsl(328 3% 13%)",
+     "galleryAccent": "hsl(328 30% 32%)",
+     "barDark": "hsl(330 6% 8%)",
+     "barAccent": "hsl(20 76% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-11-08",
@@ -146,7 +202,27 @@
    "galleryAccent": "hsl(190 30% 32%)",
    "barDark": "hsl(51 25% 8%)",
    "barAccent": "hsl(54 55% 32%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/98420/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(51 28% 13%)",
+     "accentDark": "hsl(54 55% 60%)",
+     "panelLight": "hsl(200 13% 80%)",
+     "inkLight": "hsl(51 15% 13%)",
+     "accentLight": "hsl(54 50% 32%)",
+     "galleryDark": "hsl(90 46% 12%)",
+     "galleryAccentDark": "hsl(90 61% 68%)",
+     "galleryLight": "hsl(190 2% 78%)",
+     "galleryInk": "hsl(190 2% 13%)",
+     "galleryAccent": "hsl(190 30% 32%)",
+     "barDark": "hsl(51 25% 8%)",
+     "barAccent": "hsl(54 55% 32%)"
+    },
+    "official": true
+   }
+  ]
  },
  {
   "date": "2026-11-09",
@@ -225,7 +301,135 @@
    "galleryAccent": "hsl(0 30% 32%)",
    "barDark": "hsl(0 0% 8%)",
    "barAccent": "hsl(0 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/69570/720x1280.jpg",
+    "theme": {
+     "panelDark": "hsl(0 0% 13%)",
+     "accentDark": "hsl(0 55% 60%)",
+     "panelLight": "hsl(0 0% 80%)",
+     "inkLight": "hsl(0 0% 13%)",
+     "accentLight": "hsl(0 50% 42%)",
+     "galleryDark": "hsl(0 0% 16%)",
+     "galleryAccentDark": "hsl(0 30% 68%)",
+     "galleryLight": "hsl(0 0% 78%)",
+     "galleryInk": "hsl(0 0% 13%)",
+     "galleryAccent": "hsl(0 30% 32%)",
+     "barDark": "hsl(0 0% 8%)",
+     "barAccent": "hsl(0 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 78262,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/78262/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(314 22% 13%)",
+     "accentDark": "hsl(24 91% 60%)",
+     "panelLight": "hsl(191 21% 80%)",
+     "inkLight": "hsl(314 15% 13%)",
+     "accentLight": "hsl(24 91% 42%)",
+     "galleryDark": "hsl(330 1% 14%)",
+     "galleryAccentDark": "hsl(330 30% 68%)",
+     "galleryLight": "hsl(25 55% 86%)",
+     "galleryInk": "hsl(25 30% 13%)",
+     "galleryAccent": "hsl(25 70% 32%)",
+     "barDark": "hsl(314 22% 8%)",
+     "barAccent": "hsl(24 91% 40%)"
+    }
+   },
+   {
+    "id": 77142,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/77142/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(161 27% 13%)",
+     "accentDark": "hsl(165 55% 60%)",
+     "panelLight": "hsl(86 9% 80%)",
+     "inkLight": "hsl(161 15% 13%)",
+     "accentLight": "hsl(165 50% 42%)",
+     "galleryDark": "hsl(172 21% 7%)",
+     "galleryAccentDark": "hsl(172 36% 68%)",
+     "galleryLight": "hsl(160 15% 78%)",
+     "galleryInk": "hsl(160 15% 13%)",
+     "galleryAccent": "hsl(160 30% 32%)",
+     "barDark": "hsl(161 25% 8%)",
+     "barAccent": "hsl(165 55% 40%)"
+    }
+   },
+   {
+    "id": 77017,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/77017/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(315 21% 13%)",
+     "accentDark": "hsl(351 94% 65%)",
+     "panelLight": "hsl(313 23% 80%)",
+     "inkLight": "hsl(315 15% 13%)",
+     "accentLight": "hsl(351 94% 42%)",
+     "galleryDark": "hsl(307 0% 11%)",
+     "galleryAccentDark": "hsl(307 30% 68%)",
+     "galleryLight": "hsl(341 39% 78%)",
+     "galleryInk": "hsl(341 30% 13%)",
+     "galleryAccent": "hsl(341 54% 32%)",
+     "barDark": "hsl(315 21% 8%)",
+     "barAccent": "hsl(351 94% 40%)"
+    }
+   },
+   {
+    "id": 76307,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/76307/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(1 30% 13%)",
+     "accentDark": "hsl(211 94% 62%)",
+     "panelLight": "hsl(335 25% 80%)",
+     "inkLight": "hsl(1 15% 13%)",
+     "accentLight": "hsl(211 94% 42%)",
+     "galleryDark": "hsl(182 6% 15%)",
+     "galleryAccentDark": "hsl(182 30% 68%)",
+     "galleryLight": "hsl(226 47% 78%)",
+     "galleryInk": "hsl(226 30% 13%)",
+     "galleryAccent": "hsl(226 62% 32%)",
+     "barDark": "hsl(1 25% 8%)",
+     "barAccent": "hsl(211 94% 40%)"
+    }
+   },
+   {
+    "id": 73839,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/73839/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(236 30% 13%)",
+     "accentDark": "hsl(3 94% 60%)",
+     "panelLight": "hsl(239 25% 80%)",
+     "inkLight": "hsl(236 15% 13%)",
+     "accentLight": "hsl(3 94% 42%)",
+     "galleryDark": "hsl(339 50% 9%)",
+     "galleryAccentDark": "hsl(339 70% 68%)",
+     "galleryLight": "hsl(351 40% 78%)",
+     "galleryInk": "hsl(351 30% 13%)",
+     "galleryAccent": "hsl(351 55% 32%)",
+     "barDark": "hsl(236 25% 8%)",
+     "barAccent": "hsl(3 94% 40%)"
+    }
+   },
+   {
+    "id": 72925,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/72925/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(260 21% 13%)",
+     "accentDark": "hsl(3 91% 60%)",
+     "panelLight": "hsl(237 25% 80%)",
+     "inkLight": "hsl(260 15% 13%)",
+     "accentLight": "hsl(3 91% 42%)",
+     "galleryDark": "hsl(340 50% 10%)",
+     "galleryAccentDark": "hsl(340 70% 68%)",
+     "galleryLight": "hsl(350 39% 78%)",
+     "galleryInk": "hsl(350 30% 13%)",
+     "galleryAccent": "hsl(350 54% 32%)",
+     "barDark": "hsl(260 21% 8%)",
+     "barAccent": "hsl(3 91% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-11-10",
@@ -316,7 +520,135 @@
    "galleryAccent": "hsl(34 34% 32%)",
    "barDark": "hsl(211 24% 8%)",
    "barAccent": "hsl(34 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/101970/1200x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(211 24% 13%)",
+     "accentDark": "hsl(34 55% 69%)",
+     "panelLight": "hsl(27 17% 80%)",
+     "inkLight": "hsl(211 15% 13%)",
+     "accentLight": "hsl(34 50% 42%)",
+     "galleryDark": "hsl(210 8% 7%)",
+     "galleryAccentDark": "hsl(210 30% 68%)",
+     "galleryLight": "hsl(34 19% 78%)",
+     "galleryInk": "hsl(34 19% 13%)",
+     "galleryAccent": "hsl(34 34% 32%)",
+     "barDark": "hsl(211 24% 8%)",
+     "barAccent": "hsl(34 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 105484,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105484/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(84 30% 13%)",
+     "accentDark": "hsl(84 55% 60%)",
+     "panelLight": "hsl(81 25% 80%)",
+     "inkLight": "hsl(84 15% 13%)",
+     "accentLight": "hsl(84 50% 42%)",
+     "galleryDark": "hsl(83 36% 20%)",
+     "galleryAccentDark": "hsl(83 51% 68%)",
+     "galleryLight": "hsl(134 11% 90%)",
+     "galleryInk": "hsl(134 11% 13%)",
+     "galleryAccent": "hsl(134 30% 32%)",
+     "barDark": "hsl(84 25% 8%)",
+     "barAccent": "hsl(84 55% 40%)"
+    }
+   },
+   {
+    "id": 105451,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105451/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(84 30% 13%)",
+     "accentDark": "hsl(84 55% 60%)",
+     "panelLight": "hsl(81 25% 80%)",
+     "inkLight": "hsl(84 15% 13%)",
+     "accentLight": "hsl(84 50% 42%)",
+     "galleryDark": "hsl(83 36% 20%)",
+     "galleryAccentDark": "hsl(83 51% 68%)",
+     "galleryLight": "hsl(134 11% 90%)",
+     "galleryInk": "hsl(134 11% 13%)",
+     "galleryAccent": "hsl(134 30% 32%)",
+     "barDark": "hsl(84 25% 8%)",
+     "barAccent": "hsl(84 55% 40%)"
+    }
+   },
+   {
+    "id": 94275,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/94275/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(30 30% 13%)",
+     "accentDark": "hsl(30 73% 60%)",
+     "panelLight": "hsl(60 3% 80%)",
+     "inkLight": "hsl(30 15% 13%)",
+     "accentLight": "hsl(30 73% 42%)",
+     "galleryDark": "hsl(56 4% 20%)",
+     "galleryAccentDark": "hsl(56 30% 68%)",
+     "galleryLight": "hsl(36 31% 90%)",
+     "galleryInk": "hsl(36 30% 13%)",
+     "galleryAccent": "hsl(36 46% 32%)",
+     "barDark": "hsl(30 25% 8%)",
+     "barAccent": "hsl(30 73% 40%)"
+    }
+   },
+   {
+    "id": 70446,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/70446/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(186 22% 13%)",
+     "accentDark": "hsl(164 75% 60%)",
+     "panelLight": "hsl(350 25% 80%)",
+     "inkLight": "hsl(186 15% 13%)",
+     "accentLight": "hsl(164 75% 42%)",
+     "galleryDark": "hsl(168 2% 7%)",
+     "galleryAccentDark": "hsl(168 30% 68%)",
+     "galleryLight": "hsl(60 23% 90%)",
+     "galleryInk": "hsl(60 23% 13%)",
+     "galleryAccent": "hsl(60 38% 32%)",
+     "barDark": "hsl(186 22% 8%)",
+     "barAccent": "hsl(164 75% 40%)"
+    }
+   },
+   {
+    "id": 59979,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/59979/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(36 30% 13%)",
+     "accentDark": "hsl(37 67% 60%)",
+     "panelLight": "hsl(53 25% 80%)",
+     "inkLight": "hsl(36 15% 13%)",
+     "accentLight": "hsl(37 67% 42%)",
+     "galleryDark": "hsl(37 50% 20%)",
+     "galleryAccentDark": "hsl(37 70% 68%)",
+     "galleryLight": "hsl(39 55% 78%)",
+     "galleryInk": "hsl(39 30% 13%)",
+     "galleryAccent": "hsl(39 70% 32%)",
+     "barDark": "hsl(36 25% 8%)",
+     "barAccent": "hsl(37 67% 40%)"
+    }
+   },
+   {
+    "id": 58970,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/58970/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(54 7% 13%)",
+     "accentDark": "hsl(176 55% 60%)",
+     "panelLight": "hsl(42 9% 80%)",
+     "inkLight": "hsl(54 7% 13%)",
+     "accentLight": "hsl(176 50% 42%)",
+     "galleryDark": "hsl(87 9% 13%)",
+     "galleryAccentDark": "hsl(87 30% 68%)",
+     "galleryLight": "hsl(178 12% 80%)",
+     "galleryInk": "hsl(178 12% 13%)",
+     "galleryAccent": "hsl(178 30% 32%)",
+     "barDark": "hsl(54 7% 8%)",
+     "barAccent": "hsl(176 55% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-11-11",
@@ -414,7 +746,81 @@
    "galleryAccent": "hsl(194 36% 32%)",
    "barDark": "hsl(196 20% 8%)",
    "barAccent": "hsl(191 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/97489/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(196 20% 13%)",
+     "accentDark": "hsl(191 55% 60%)",
+     "panelLight": "hsl(196 22% 80%)",
+     "inkLight": "hsl(196 15% 13%)",
+     "accentLight": "hsl(191 50% 42%)",
+     "galleryDark": "hsl(3 8% 13%)",
+     "galleryAccentDark": "hsl(3 30% 68%)",
+     "galleryLight": "hsl(194 21% 78%)",
+     "galleryInk": "hsl(194 21% 13%)",
+     "galleryAccent": "hsl(194 36% 32%)",
+     "barDark": "hsl(196 20% 8%)",
+     "barAccent": "hsl(191 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 91972,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/91972/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(0 0% 13%)",
+     "accentDark": "hsl(0 55% 60%)",
+     "panelLight": "hsl(0 0% 80%)",
+     "inkLight": "hsl(0 0% 13%)",
+     "accentLight": "hsl(0 50% 42%)",
+     "galleryDark": "hsl(0 0% 8%)",
+     "galleryAccentDark": "hsl(0 30% 68%)",
+     "galleryLight": "hsl(0 0% 78%)",
+     "galleryInk": "hsl(0 0% 13%)",
+     "galleryAccent": "hsl(0 30% 32%)",
+     "barDark": "hsl(0 0% 8%)",
+     "barAccent": "hsl(0 55% 40%)"
+    }
+   },
+   {
+    "id": 69498,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/69498/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(12 30% 13%)",
+     "accentDark": "hsl(12 98% 60%)",
+     "panelLight": "hsl(12 25% 80%)",
+     "inkLight": "hsl(12 15% 13%)",
+     "accentLight": "hsl(12 98% 42%)",
+     "galleryDark": "hsl(13 50% 20%)",
+     "galleryAccentDark": "hsl(13 70% 68%)",
+     "galleryLight": "hsl(13 55% 78%)",
+     "galleryInk": "hsl(13 30% 13%)",
+     "galleryAccent": "hsl(13 70% 32%)",
+     "barDark": "hsl(12 25% 8%)",
+     "barAccent": "hsl(12 98% 40%)"
+    }
+   },
+   {
+    "id": 69137,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/69137/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(30 30% 13%)",
+     "accentDark": "hsl(14 98% 60%)",
+     "panelLight": "hsl(32 25% 80%)",
+     "inkLight": "hsl(30 15% 13%)",
+     "accentLight": "hsl(14 98% 42%)",
+     "galleryDark": "hsl(14 50% 20%)",
+     "galleryAccentDark": "hsl(14 70% 68%)",
+     "galleryLight": "hsl(14 55% 78%)",
+     "galleryInk": "hsl(14 30% 13%)",
+     "galleryAccent": "hsl(14 70% 32%)",
+     "barDark": "hsl(30 25% 8%)",
+     "barAccent": "hsl(14 98% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-11-12",
@@ -491,7 +897,27 @@
    "galleryAccent": "hsl(197 70% 32%)",
    "barDark": "hsl(191 25% 8%)",
    "barAccent": "hsl(192 68% 39%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/88442/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(191 30% 13%)",
+     "accentDark": "hsl(192 68% 60%)",
+     "panelLight": "hsl(192 25% 80%)",
+     "inkLight": "hsl(191 15% 13%)",
+     "accentLight": "hsl(192 68% 39%)",
+     "galleryDark": "hsl(97 31% 11%)",
+     "galleryAccentDark": "hsl(97 46% 68%)",
+     "galleryLight": "hsl(197 55% 78%)",
+     "galleryInk": "hsl(197 30% 13%)",
+     "galleryAccent": "hsl(197 70% 32%)",
+     "barDark": "hsl(191 25% 8%)",
+     "barAccent": "hsl(192 68% 39%)"
+    },
+    "official": true
+   }
+  ]
  },
  {
   "date": "2026-11-13",
@@ -569,7 +995,45 @@
    "galleryAccent": "hsl(210 42% 32%)",
    "barDark": "hsl(225 24% 8%)",
    "barAccent": "hsl(206 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/88418/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(225 24% 13%)",
+     "accentDark": "hsl(206 55% 60%)",
+     "panelLight": "hsl(209 25% 80%)",
+     "inkLight": "hsl(225 15% 13%)",
+     "accentLight": "hsl(206 50% 42%)",
+     "galleryDark": "hsl(71 1% 11%)",
+     "galleryAccentDark": "hsl(71 30% 68%)",
+     "galleryLight": "hsl(210 27% 78%)",
+     "galleryInk": "hsl(210 27% 13%)",
+     "galleryAccent": "hsl(210 42% 32%)",
+     "barDark": "hsl(225 24% 8%)",
+     "barAccent": "hsl(206 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 88144,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/88144/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(4 30% 13%)",
+     "accentDark": "hsl(0 67% 60%)",
+     "panelLight": "hsl(16 12% 80%)",
+     "inkLight": "hsl(4 15% 13%)",
+     "accentLight": "hsl(0 67% 42%)",
+     "galleryDark": "hsl(66 4% 20%)",
+     "galleryAccentDark": "hsl(66 30% 68%)",
+     "galleryLight": "hsl(64 8% 81%)",
+     "galleryInk": "hsl(64 8% 13%)",
+     "galleryAccent": "hsl(64 30% 32%)",
+     "barDark": "hsl(4 25% 8%)",
+     "barAccent": "hsl(0 67% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-11-14",
@@ -675,7 +1139,81 @@
    "galleryAccent": "hsl(23 30% 32%)",
    "barDark": "hsl(23 25% 8%)",
    "barAccent": "hsl(22 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/58975/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(23 30% 13%)",
+     "accentDark": "hsl(22 55% 60%)",
+     "panelLight": "hsl(25 16% 80%)",
+     "inkLight": "hsl(23 15% 13%)",
+     "accentLight": "hsl(22 50% 42%)",
+     "galleryDark": "hsl(169 12% 7%)",
+     "galleryAccentDark": "hsl(169 30% 68%)",
+     "galleryLight": "hsl(23 15% 78%)",
+     "galleryInk": "hsl(23 15% 13%)",
+     "galleryAccent": "hsl(23 30% 32%)",
+     "barDark": "hsl(23 25% 8%)",
+     "barAccent": "hsl(22 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 114994,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/114994/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(279 19% 13%)",
+     "accentDark": "hsl(199 74% 60%)",
+     "panelLight": "hsl(241 24% 80%)",
+     "inkLight": "hsl(279 15% 13%)",
+     "accentLight": "hsl(199 74% 42%)",
+     "galleryDark": "hsl(231 50% 7%)",
+     "galleryAccentDark": "hsl(231 70% 68%)",
+     "galleryLight": "hsl(204 55% 78%)",
+     "galleryInk": "hsl(204 30% 13%)",
+     "galleryAccent": "hsl(204 70% 32%)",
+     "barDark": "hsl(279 19% 8%)",
+     "barAccent": "hsl(199 74% 40%)"
+    }
+   },
+   {
+    "id": 114402,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/114402/1090x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(212 29% 13%)",
+     "accentDark": "hsl(200 87% 60%)",
+     "panelLight": "hsl(235 7% 80%)",
+     "inkLight": "hsl(212 15% 13%)",
+     "accentLight": "hsl(200 87% 37%)",
+     "galleryDark": "hsl(234 50% 7%)",
+     "galleryAccentDark": "hsl(234 70% 68%)",
+     "galleryLight": "hsl(198 55% 78%)",
+     "galleryInk": "hsl(198 30% 13%)",
+     "galleryAccent": "hsl(198 70% 32%)",
+     "barDark": "hsl(212 25% 8%)",
+     "barAccent": "hsl(200 87% 37%)"
+    }
+   },
+   {
+    "id": 59991,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/59991/720x1280.jpg",
+    "theme": {
+     "panelDark": "hsl(2 21% 13%)",
+     "accentDark": "hsl(22 96% 60%)",
+     "panelLight": "hsl(30 25% 80%)",
+     "inkLight": "hsl(2 15% 13%)",
+     "accentLight": "hsl(22 96% 42%)",
+     "galleryDark": "hsl(276 5% 15%)",
+     "galleryAccentDark": "hsl(276 30% 68%)",
+     "galleryLight": "hsl(20 55% 78%)",
+     "galleryInk": "hsl(20 30% 13%)",
+     "galleryAccent": "hsl(20 70% 32%)",
+     "barDark": "hsl(2 21% 8%)",
+     "barAccent": "hsl(22 96% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-11-15",
@@ -765,7 +1303,153 @@
    "galleryAccent": "hsl(346 30% 32%)",
    "barDark": "hsl(202 25% 8%)",
    "barAccent": "hsl(202 55% 32%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/99773/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(202 30% 13%)",
+     "accentDark": "hsl(202 55% 60%)",
+     "panelLight": "hsl(210 11% 80%)",
+     "inkLight": "hsl(202 15% 13%)",
+     "accentLight": "hsl(202 55% 32%)",
+     "galleryDark": "hsl(202 50% 20%)",
+     "galleryAccentDark": "hsl(202 70% 68%)",
+     "galleryLight": "hsl(346 6% 78%)",
+     "galleryInk": "hsl(346 6% 13%)",
+     "galleryAccent": "hsl(346 30% 32%)",
+     "barDark": "hsl(202 25% 8%)",
+     "barAccent": "hsl(202 55% 32%)"
+    },
+    "official": true
+   },
+   {
+    "id": 118444,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/118444/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(45 30% 13%)",
+     "accentDark": "hsl(41 78% 60%)",
+     "panelLight": "hsl(58 25% 80%)",
+     "inkLight": "hsl(45 15% 13%)",
+     "accentLight": "hsl(41 78% 42%)",
+     "galleryDark": "hsl(39 50% 20%)",
+     "galleryAccentDark": "hsl(39 68% 68%)",
+     "galleryLight": "hsl(44 55% 82%)",
+     "galleryInk": "hsl(44 30% 13%)",
+     "galleryAccent": "hsl(44 70% 32%)",
+     "barDark": "hsl(45 25% 8%)",
+     "barAccent": "hsl(41 78% 40%)"
+    }
+   },
+   {
+    "id": 110462,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/110462/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(6 28% 13%)",
+     "accentDark": "hsl(28 55% 60%)",
+     "panelLight": "hsl(34 24% 80%)",
+     "inkLight": "hsl(6 15% 13%)",
+     "accentLight": "hsl(28 52% 42%)",
+     "galleryDark": "hsl(289 2% 20%)",
+     "galleryAccentDark": "hsl(289 30% 68%)",
+     "galleryLight": "hsl(171 43% 90%)",
+     "galleryInk": "hsl(171 30% 13%)",
+     "galleryAccent": "hsl(171 58% 32%)",
+     "barDark": "hsl(6 25% 8%)",
+     "barAccent": "hsl(28 55% 40%)"
+    }
+   },
+   {
+    "id": 107734,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/107734/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(33 30% 13%)",
+     "accentDark": "hsl(72 97% 60%)",
+     "panelLight": "hsl(68 25% 80%)",
+     "inkLight": "hsl(33 15% 13%)",
+     "accentLight": "hsl(72 97% 42%)",
+     "galleryDark": "hsl(212 13% 20%)",
+     "galleryAccentDark": "hsl(212 30% 68%)",
+     "galleryLight": "hsl(80 55% 80%)",
+     "galleryInk": "hsl(80 30% 13%)",
+     "galleryAccent": "hsl(80 70% 32%)",
+     "barDark": "hsl(33 25% 8%)",
+     "barAccent": "hsl(72 97% 40%)"
+    }
+   },
+   {
+    "id": 105109,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105109/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(114 8% 13%)",
+     "accentDark": "hsl(87 55% 69%)",
+     "panelLight": "hsl(86 22% 80%)",
+     "inkLight": "hsl(114 8% 13%)",
+     "accentLight": "hsl(87 50% 42%)",
+     "galleryDark": "hsl(88 50% 20%)",
+     "galleryAccentDark": "hsl(88 70% 68%)",
+     "galleryLight": "hsl(217 55% 90%)",
+     "galleryInk": "hsl(217 30% 13%)",
+     "galleryAccent": "hsl(217 70% 32%)",
+     "barDark": "hsl(114 8% 8%)",
+     "barAccent": "hsl(87 55% 40%)"
+    }
+   },
+   {
+    "id": 75412,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/75412/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(202 17% 13%)",
+     "accentDark": "hsl(348 91% 63%)",
+     "panelLight": "hsl(285 25% 80%)",
+     "inkLight": "hsl(202 15% 13%)",
+     "accentLight": "hsl(348 91% 42%)",
+     "galleryDark": "hsl(187 10% 20%)",
+     "galleryAccentDark": "hsl(187 30% 68%)",
+     "galleryLight": "hsl(206 41% 78%)",
+     "galleryInk": "hsl(206 30% 13%)",
+     "galleryAccent": "hsl(206 56% 32%)",
+     "barDark": "hsl(202 17% 8%)",
+     "barAccent": "hsl(348 91% 40%)"
+    }
+   },
+   {
+    "id": 72902,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/72902/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(154 30% 13%)",
+     "accentDark": "hsl(154 77% 67%)",
+     "panelLight": "hsl(154 25% 80%)",
+     "inkLight": "hsl(154 15% 13%)",
+     "accentLight": "hsl(154 77% 42%)",
+     "galleryDark": "hsl(152 50% 20%)",
+     "galleryAccentDark": "hsl(152 70% 68%)",
+     "galleryLight": "hsl(151 55% 78%)",
+     "galleryInk": "hsl(151 30% 13%)",
+     "galleryAccent": "hsl(151 70% 32%)",
+     "barDark": "hsl(154 25% 8%)",
+     "barAccent": "hsl(154 77% 40%)"
+    }
+   },
+   {
+    "id": 72429,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/72429/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(240 30% 13%)",
+     "accentDark": "hsl(240 55% 60%)",
+     "panelLight": "hsl(240 25% 80%)",
+     "inkLight": "hsl(240 15% 13%)",
+     "accentLight": "hsl(240 52% 42%)",
+     "galleryDark": "hsl(251 38% 20%)",
+     "galleryAccentDark": "hsl(251 53% 68%)",
+     "galleryLight": "hsl(251 41% 90%)",
+     "galleryInk": "hsl(251 30% 13%)",
+     "galleryAccent": "hsl(251 56% 32%)",
+     "barDark": "hsl(240 25% 8%)",
+     "barAccent": "hsl(240 55% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-11-16",
@@ -871,7 +1555,63 @@
    "galleryAccent": "hsl(52 43% 32%)",
    "barDark": "hsl(23 18% 8%)",
    "barAccent": "hsl(52 61% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/63841/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(23 18% 13%)",
+     "accentDark": "hsl(52 61% 60%)",
+     "panelLight": "hsl(43 25% 80%)",
+     "inkLight": "hsl(23 15% 13%)",
+     "accentLight": "hsl(52 61% 42%)",
+     "galleryDark": "hsl(69 11% 20%)",
+     "galleryAccentDark": "hsl(69 30% 68%)",
+     "galleryLight": "hsl(52 28% 80%)",
+     "galleryInk": "hsl(52 28% 13%)",
+     "galleryAccent": "hsl(52 43% 32%)",
+     "barDark": "hsl(23 18% 8%)",
+     "barAccent": "hsl(52 61% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 91317,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/91317/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(220 21% 13%)",
+     "accentDark": "hsl(206 55% 69%)",
+     "panelLight": "hsl(218 13% 80%)",
+     "inkLight": "hsl(220 15% 13%)",
+     "accentLight": "hsl(206 50% 42%)",
+     "galleryDark": "hsl(242 14% 15%)",
+     "galleryAccentDark": "hsl(242 30% 68%)",
+     "galleryLight": "hsl(205 49% 78%)",
+     "galleryInk": "hsl(205 30% 13%)",
+     "galleryAccent": "hsl(205 64% 32%)",
+     "barDark": "hsl(220 21% 8%)",
+     "barAccent": "hsl(206 55% 40%)"
+    }
+   },
+   {
+    "id": 74796,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/74796/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(255 3% 13%)",
+     "accentDark": "hsl(176 55% 60%)",
+     "panelLight": "hsl(203 3% 80%)",
+     "inkLight": "hsl(255 3% 13%)",
+     "accentLight": "hsl(176 50% 42%)",
+     "galleryDark": "hsl(207 3% 20%)",
+     "galleryAccentDark": "hsl(207 30% 68%)",
+     "galleryLight": "hsl(168 15% 81%)",
+     "galleryInk": "hsl(168 15% 13%)",
+     "galleryAccent": "hsl(168 30% 32%)",
+     "barDark": "hsl(255 3% 8%)",
+     "barAccent": "hsl(176 55% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-11-17",
@@ -956,7 +1696,81 @@
    "galleryAccent": "hsl(39 57% 32%)",
    "barDark": "hsl(36 25% 8%)",
    "barAccent": "hsl(31 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/69145/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(36 30% 13%)",
+     "accentDark": "hsl(31 55% 60%)",
+     "panelLight": "hsl(31 25% 80%)",
+     "inkLight": "hsl(36 15% 13%)",
+     "accentLight": "hsl(31 50% 42%)",
+     "galleryDark": "hsl(18 26% 15%)",
+     "galleryAccentDark": "hsl(18 41% 68%)",
+     "galleryLight": "hsl(39 42% 78%)",
+     "galleryInk": "hsl(39 30% 13%)",
+     "galleryAccent": "hsl(39 57% 32%)",
+     "barDark": "hsl(36 25% 8%)",
+     "barAccent": "hsl(31 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 113081,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/113081/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(173 17% 13%)",
+     "accentDark": "hsl(23 90% 60%)",
+     "panelLight": "hsl(142 25% 80%)",
+     "inkLight": "hsl(173 15% 13%)",
+     "accentLight": "hsl(23 90% 42%)",
+     "galleryDark": "hsl(194 20% 12%)",
+     "galleryAccentDark": "hsl(194 35% 68%)",
+     "galleryLight": "hsl(43 55% 90%)",
+     "galleryInk": "hsl(43 30% 13%)",
+     "galleryAccent": "hsl(43 70% 32%)",
+     "barDark": "hsl(173 17% 8%)",
+     "barAccent": "hsl(23 90% 40%)"
+    }
+   },
+   {
+    "id": 101677,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/101677/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(29 30% 13%)",
+     "accentDark": "hsl(18 55% 60%)",
+     "panelLight": "hsl(42 25% 80%)",
+     "inkLight": "hsl(29 15% 13%)",
+     "accentLight": "hsl(18 50% 42%)",
+     "galleryDark": "hsl(55 7% 7%)",
+     "galleryAccentDark": "hsl(55 30% 68%)",
+     "galleryLight": "hsl(79 55% 90%)",
+     "galleryInk": "hsl(79 30% 13%)",
+     "galleryAccent": "hsl(79 70% 32%)",
+     "barDark": "hsl(29 25% 8%)",
+     "barAccent": "hsl(18 55% 40%)"
+    }
+   },
+   {
+    "id": 63512,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/63512/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(350 25% 13%)",
+     "accentDark": "hsl(220 55% 60%)",
+     "panelLight": "hsl(232 25% 80%)",
+     "inkLight": "hsl(350 15% 13%)",
+     "accentLight": "hsl(220 54% 42%)",
+     "galleryDark": "hsl(347 26% 20%)",
+     "galleryAccentDark": "hsl(347 41% 68%)",
+     "galleryLight": "hsl(15 30% 78%)",
+     "galleryInk": "hsl(15 30% 13%)",
+     "galleryAccent": "hsl(15 45% 32%)",
+     "barDark": "hsl(350 25% 8%)",
+     "barAccent": "hsl(220 55% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-11-18",
@@ -1028,7 +1842,45 @@
    "galleryAccent": "hsl(208 33% 32%)",
    "barDark": "hsl(78 25% 8%)",
    "barAccent": "hsl(82 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/112529/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(78 30% 13%)",
+     "accentDark": "hsl(82 55% 60%)",
+     "panelLight": "hsl(80 25% 80%)",
+     "inkLight": "hsl(78 15% 13%)",
+     "accentLight": "hsl(82 50% 42%)",
+     "galleryDark": "hsl(86 24% 20%)",
+     "galleryAccentDark": "hsl(86 39% 68%)",
+     "galleryLight": "hsl(208 18% 85%)",
+     "galleryInk": "hsl(208 18% 13%)",
+     "galleryAccent": "hsl(208 33% 32%)",
+     "barDark": "hsl(78 25% 8%)",
+     "barAccent": "hsl(82 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 77007,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/77007/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(351 30% 13%)",
+     "accentDark": "hsl(351 96% 66%)",
+     "panelLight": "hsl(303 25% 80%)",
+     "inkLight": "hsl(351 15% 13%)",
+     "accentLight": "hsl(351 96% 42%)",
+     "galleryDark": "hsl(339 50% 20%)",
+     "galleryAccentDark": "hsl(339 70% 68%)",
+     "galleryLight": "hsl(0 0% 90%)",
+     "galleryInk": "hsl(0 0% 13%)",
+     "galleryAccent": "hsl(0 30% 32%)",
+     "barDark": "hsl(351 25% 8%)",
+     "barAccent": "hsl(351 96% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-11-19",
@@ -1121,7 +1973,153 @@
    "galleryAccent": "hsl(4 36% 32%)",
    "barDark": "hsl(20 25% 8%)",
    "barAccent": "hsl(16 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/71363/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(20 30% 13%)",
+     "accentDark": "hsl(16 55% 60%)",
+     "panelLight": "hsl(15 25% 80%)",
+     "inkLight": "hsl(20 15% 13%)",
+     "accentLight": "hsl(16 50% 42%)",
+     "galleryDark": "hsl(15 47% 20%)",
+     "galleryAccentDark": "hsl(15 62% 68%)",
+     "galleryLight": "hsl(4 21% 78%)",
+     "galleryInk": "hsl(4 21% 13%)",
+     "galleryAccent": "hsl(4 36% 32%)",
+     "barDark": "hsl(20 25% 8%)",
+     "barAccent": "hsl(16 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 103844,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/103844/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(27 30% 13%)",
+     "accentDark": "hsl(33 83% 60%)",
+     "panelLight": "hsl(30 25% 80%)",
+     "inkLight": "hsl(27 15% 13%)",
+     "accentLight": "hsl(33 83% 42%)",
+     "galleryDark": "hsl(27 50% 20%)",
+     "galleryAccentDark": "hsl(27 70% 68%)",
+     "galleryLight": "hsl(34 55% 78%)",
+     "galleryInk": "hsl(34 30% 13%)",
+     "galleryAccent": "hsl(34 70% 32%)",
+     "barDark": "hsl(27 25% 8%)",
+     "barAccent": "hsl(33 83% 40%)"
+    }
+   },
+   {
+    "id": 100165,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/100165/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(34 15% 13%)",
+     "accentDark": "hsl(22 55% 60%)",
+     "panelLight": "hsl(200 22% 80%)",
+     "inkLight": "hsl(34 15% 13%)",
+     "accentLight": "hsl(22 50% 37%)",
+     "galleryDark": "hsl(39 7% 15%)",
+     "galleryAccentDark": "hsl(39 30% 68%)",
+     "galleryLight": "hsl(168 11% 79%)",
+     "galleryInk": "hsl(168 11% 13%)",
+     "galleryAccent": "hsl(168 30% 32%)",
+     "barDark": "hsl(34 15% 8%)",
+     "barAccent": "hsl(22 55% 37%)"
+    }
+   },
+   {
+    "id": 100160,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/100160/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(30 2% 13%)",
+     "accentDark": "hsl(200 55% 60%)",
+     "panelLight": "hsl(198 25% 80%)",
+     "inkLight": "hsl(30 2% 13%)",
+     "accentLight": "hsl(200 50% 42%)",
+     "galleryDark": "hsl(200 19% 20%)",
+     "galleryAccentDark": "hsl(200 34% 68%)",
+     "galleryLight": "hsl(197 31% 79%)",
+     "galleryInk": "hsl(197 30% 13%)",
+     "galleryAccent": "hsl(197 46% 32%)",
+     "barDark": "hsl(30 2% 8%)",
+     "barAccent": "hsl(200 55% 40%)"
+    }
+   },
+   {
+    "id": 100159,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/100159/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(240 6% 13%)",
+     "accentDark": "hsl(30 56% 60%)",
+     "panelLight": "hsl(39 9% 80%)",
+     "inkLight": "hsl(240 6% 13%)",
+     "accentLight": "hsl(30 56% 42%)",
+     "galleryDark": "hsl(235 7% 20%)",
+     "galleryAccentDark": "hsl(235 30% 68%)",
+     "galleryLight": "hsl(36 55% 83%)",
+     "galleryInk": "hsl(36 30% 13%)",
+     "galleryAccent": "hsl(36 70% 32%)",
+     "barDark": "hsl(240 6% 8%)",
+     "barAccent": "hsl(30 56% 40%)"
+    }
+   },
+   {
+    "id": 93081,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/93081/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(136 30% 13%)",
+     "accentDark": "hsl(38 96% 60%)",
+     "panelLight": "hsl(154 25% 80%)",
+     "inkLight": "hsl(136 15% 13%)",
+     "accentLight": "hsl(38 96% 42%)",
+     "galleryDark": "hsl(31 23% 20%)",
+     "galleryAccentDark": "hsl(31 38% 68%)",
+     "galleryLight": "hsl(0 0% 90%)",
+     "galleryInk": "hsl(0 0% 13%)",
+     "galleryAccent": "hsl(0 30% 32%)",
+     "barDark": "hsl(136 25% 8%)",
+     "barAccent": "hsl(38 96% 40%)"
+    }
+   },
+   {
+    "id": 77298,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/77298/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(210 11% 13%)",
+     "accentDark": "hsl(217 76% 60%)",
+     "panelLight": "hsl(270 20% 80%)",
+     "inkLight": "hsl(210 11% 13%)",
+     "accentLight": "hsl(217 76% 42%)",
+     "galleryDark": "hsl(210 12% 20%)",
+     "galleryAccentDark": "hsl(210 30% 68%)",
+     "galleryLight": "hsl(301 55% 78%)",
+     "galleryInk": "hsl(301 30% 13%)",
+     "galleryAccent": "hsl(301 70% 32%)",
+     "barDark": "hsl(210 11% 8%)",
+     "barAccent": "hsl(217 76% 40%)"
+    }
+   },
+   {
+    "id": 77272,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/77272/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(16 24% 13%)",
+     "accentDark": "hsl(0 55% 60%)",
+     "panelLight": "hsl(20 20% 80%)",
+     "inkLight": "hsl(16 15% 13%)",
+     "accentLight": "hsl(0 50% 42%)",
+     "galleryDark": "hsl(20 17% 20%)",
+     "galleryAccentDark": "hsl(20 32% 68%)",
+     "galleryLight": "hsl(22 0% 78%)",
+     "galleryInk": "hsl(22 0% 13%)",
+     "galleryAccent": "hsl(22 30% 32%)",
+     "barDark": "hsl(16 24% 8%)",
+     "barAccent": "hsl(0 55% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-11-20",
@@ -1198,7 +2196,81 @@
    "galleryAccent": "hsl(197 49% 32%)",
    "barDark": "hsl(348 25% 8%)",
    "barAccent": "hsl(197 73% 32%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/88450/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(348 29% 13%)",
+     "accentDark": "hsl(197 73% 60%)",
+     "panelLight": "hsl(4 25% 80%)",
+     "inkLight": "hsl(348 15% 13%)",
+     "accentLight": "hsl(197 73% 32%)",
+     "galleryDark": "hsl(201 45% 20%)",
+     "galleryAccentDark": "hsl(201 60% 68%)",
+     "galleryLight": "hsl(197 34% 78%)",
+     "galleryInk": "hsl(197 30% 13%)",
+     "galleryAccent": "hsl(197 49% 32%)",
+     "barDark": "hsl(348 25% 8%)",
+     "barAccent": "hsl(197 73% 32%)"
+    },
+    "official": true
+   },
+   {
+    "id": 110450,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/110450/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(19 20% 13%)",
+     "accentDark": "hsl(189 55% 64%)",
+     "panelLight": "hsl(189 25% 80%)",
+     "inkLight": "hsl(19 15% 13%)",
+     "accentLight": "hsl(189 50% 42%)",
+     "galleryDark": "hsl(21 13% 13%)",
+     "galleryAccentDark": "hsl(21 30% 68%)",
+     "galleryLight": "hsl(155 4% 78%)",
+     "galleryInk": "hsl(155 4% 13%)",
+     "galleryAccent": "hsl(155 30% 32%)",
+     "barDark": "hsl(19 20% 8%)",
+     "barAccent": "hsl(189 55% 40%)"
+    }
+   },
+   {
+    "id": 110437,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/110437/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(60 1% 13%)",
+     "accentDark": "hsl(60 55% 60%)",
+     "panelLight": "hsl(60 0% 80%)",
+     "inkLight": "hsl(60 1% 13%)",
+     "accentLight": "hsl(60 50% 42%)",
+     "galleryDark": "hsl(60 0% 7%)",
+     "galleryAccentDark": "hsl(60 30% 68%)",
+     "galleryLight": "hsl(60 0% 78%)",
+     "galleryInk": "hsl(60 0% 13%)",
+     "galleryAccent": "hsl(60 30% 32%)",
+     "barDark": "hsl(60 1% 8%)",
+     "barAccent": "hsl(60 55% 40%)"
+    }
+   },
+   {
+    "id": 78453,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/78453/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(33 8% 13%)",
+     "accentDark": "hsl(334 55% 60%)",
+     "panelLight": "hsl(333 25% 80%)",
+     "inkLight": "hsl(33 8% 13%)",
+     "accentLight": "hsl(334 54% 42%)",
+     "galleryDark": "hsl(348 20% 20%)",
+     "galleryAccentDark": "hsl(348 35% 68%)",
+     "galleryLight": "hsl(330 13% 78%)",
+     "galleryInk": "hsl(330 13% 13%)",
+     "galleryAccent": "hsl(330 30% 32%)",
+     "barDark": "hsl(33 8% 8%)",
+     "barAccent": "hsl(334 55% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-11-21",
@@ -1283,7 +2355,45 @@
    "galleryAccent": "hsl(204 30% 32%)",
    "barDark": "hsl(18 25% 8%)",
    "barAccent": "hsl(13 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/54690/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(18 30% 13%)",
+     "accentDark": "hsl(13 55% 60%)",
+     "panelLight": "hsl(23 13% 80%)",
+     "inkLight": "hsl(18 15% 13%)",
+     "accentLight": "hsl(13 50% 41%)",
+     "galleryDark": "hsl(12 50% 18%)",
+     "galleryAccentDark": "hsl(12 67% 68%)",
+     "galleryLight": "hsl(204 11% 82%)",
+     "galleryInk": "hsl(204 11% 13%)",
+     "galleryAccent": "hsl(204 30% 32%)",
+     "barDark": "hsl(18 25% 8%)",
+     "barAccent": "hsl(13 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 81742,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/81742/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(214 27% 13%)",
+     "accentDark": "hsl(353 89% 65%)",
+     "panelLight": "hsl(2 25% 80%)",
+     "inkLight": "hsl(214 15% 13%)",
+     "accentLight": "hsl(353 89% 42%)",
+     "galleryDark": "hsl(293 11% 20%)",
+     "galleryAccentDark": "hsl(293 30% 68%)",
+     "galleryLight": "hsl(40 35% 82%)",
+     "galleryInk": "hsl(40 30% 13%)",
+     "galleryAccent": "hsl(40 50% 32%)",
+     "barDark": "hsl(214 25% 8%)",
+     "barAccent": "hsl(353 89% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-11-22",
@@ -1375,7 +2485,45 @@
    "galleryAccent": "hsl(3 46% 32%)",
    "barDark": "hsl(188 25% 8%)",
    "barAccent": "hsl(188 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/63836/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(188 26% 13%)",
+     "accentDark": "hsl(188 55% 60%)",
+     "panelLight": "hsl(192 2% 80%)",
+     "inkLight": "hsl(188 15% 13%)",
+     "accentLight": "hsl(188 50% 42%)",
+     "galleryDark": "hsl(188 32% 19%)",
+     "galleryAccentDark": "hsl(188 47% 68%)",
+     "galleryLight": "hsl(3 31% 78%)",
+     "galleryInk": "hsl(3 30% 13%)",
+     "galleryAccent": "hsl(3 46% 32%)",
+     "barDark": "hsl(188 25% 8%)",
+     "barAccent": "hsl(188 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 100162,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/100162/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(7 14% 13%)",
+     "accentDark": "hsl(41 75% 60%)",
+     "panelLight": "hsl(27 25% 80%)",
+     "inkLight": "hsl(7 14% 13%)",
+     "accentLight": "hsl(41 75% 42%)",
+     "galleryDark": "hsl(16 36% 20%)",
+     "galleryAccentDark": "hsl(16 51% 68%)",
+     "galleryLight": "hsl(52 20% 82%)",
+     "galleryInk": "hsl(52 20% 13%)",
+     "galleryAccent": "hsl(52 35% 32%)",
+     "barDark": "hsl(7 14% 8%)",
+     "barAccent": "hsl(41 75% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-11-23",
@@ -1460,7 +2608,27 @@
    "galleryAccent": "hsl(195 70% 32%)",
    "barDark": "hsl(189 25% 8%)",
    "barAccent": "hsl(189 90% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/67840/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(189 30% 13%)",
+     "accentDark": "hsl(189 90% 60%)",
+     "panelLight": "hsl(189 25% 80%)",
+     "inkLight": "hsl(189 15% 13%)",
+     "accentLight": "hsl(189 90% 42%)",
+     "galleryDark": "hsl(195 50% 20%)",
+     "galleryAccentDark": "hsl(195 70% 68%)",
+     "galleryLight": "hsl(195 55% 88%)",
+     "galleryInk": "hsl(195 30% 13%)",
+     "galleryAccent": "hsl(195 70% 32%)",
+     "barDark": "hsl(189 25% 8%)",
+     "barAccent": "hsl(189 90% 40%)"
+    },
+    "official": true
+   }
+  ]
  },
  {
   "date": "2026-11-24",
@@ -1545,7 +2713,81 @@
    "galleryAccent": "hsl(39 46% 32%)",
    "barDark": "hsl(32 25% 8%)",
    "barAccent": "hsl(37 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/94278/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(32 30% 13%)",
+     "accentDark": "hsl(37 55% 67%)",
+     "panelLight": "hsl(38 25% 80%)",
+     "inkLight": "hsl(32 15% 13%)",
+     "accentLight": "hsl(37 50% 42%)",
+     "galleryDark": "hsl(19 50% 7%)",
+     "galleryAccentDark": "hsl(19 70% 68%)",
+     "galleryLight": "hsl(39 31% 78%)",
+     "galleryInk": "hsl(39 30% 13%)",
+     "galleryAccent": "hsl(39 46% 32%)",
+     "barDark": "hsl(32 25% 8%)",
+     "barAccent": "hsl(37 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 107733,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/107733/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(19 30% 13%)",
+     "accentDark": "hsl(71 55% 60%)",
+     "panelLight": "hsl(16 25% 80%)",
+     "inkLight": "hsl(19 15% 13%)",
+     "accentLight": "hsl(71 52% 42%)",
+     "galleryDark": "hsl(19 38% 20%)",
+     "galleryAccentDark": "hsl(19 53% 68%)",
+     "galleryLight": "hsl(89 55% 78%)",
+     "galleryInk": "hsl(89 30% 13%)",
+     "galleryAccent": "hsl(89 70% 32%)",
+     "barDark": "hsl(19 25% 8%)",
+     "barAccent": "hsl(71 55% 40%)"
+    }
+   },
+   {
+    "id": 79505,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/79505/1622x2882.jpg",
+    "theme": {
+     "panelDark": "hsl(168 30% 13%)",
+     "accentDark": "hsl(51 70% 60%)",
+     "panelLight": "hsl(74 25% 80%)",
+     "inkLight": "hsl(168 15% 13%)",
+     "accentLight": "hsl(51 70% 42%)",
+     "galleryDark": "hsl(197 50% 20%)",
+     "galleryAccentDark": "hsl(197 70% 68%)",
+     "galleryLight": "hsl(54 55% 78%)",
+     "galleryInk": "hsl(54 30% 13%)",
+     "galleryAccent": "hsl(54 70% 32%)",
+     "barDark": "hsl(168 25% 8%)",
+     "barAccent": "hsl(51 70% 40%)"
+    }
+   },
+   {
+    "id": 59027,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/59027/720x1280.jpg",
+    "theme": {
+     "panelDark": "hsl(26 26% 13%)",
+     "accentDark": "hsl(6 64% 60%)",
+     "panelLight": "hsl(27 14% 80%)",
+     "inkLight": "hsl(26 15% 13%)",
+     "accentLight": "hsl(6 64% 33%)",
+     "galleryDark": "hsl(31 50% 7%)",
+     "galleryAccentDark": "hsl(31 70% 68%)",
+     "galleryLight": "hsl(29 12% 78%)",
+     "galleryInk": "hsl(29 12% 13%)",
+     "galleryAccent": "hsl(29 30% 32%)",
+     "barDark": "hsl(26 25% 8%)",
+     "barAccent": "hsl(6 64% 33%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-11-25",
@@ -1643,7 +2885,45 @@
    "galleryAccent": "hsl(359 44% 32%)",
    "barDark": "hsl(0 25% 8%)",
    "barAccent": "hsl(357 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/74325/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(0 30% 13%)",
+     "accentDark": "hsl(357 55% 60%)",
+     "panelLight": "hsl(357 25% 80%)",
+     "inkLight": "hsl(0 15% 13%)",
+     "accentLight": "hsl(357 50% 42%)",
+     "galleryDark": "hsl(0 30% 20%)",
+     "galleryAccentDark": "hsl(0 45% 68%)",
+     "galleryLight": "hsl(359 29% 78%)",
+     "galleryInk": "hsl(359 29% 13%)",
+     "galleryAccent": "hsl(359 44% 32%)",
+     "barDark": "hsl(0 25% 8%)",
+     "barAccent": "hsl(357 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 105618,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105618/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(60 16% 13%)",
+     "accentDark": "hsl(36 55% 64%)",
+     "panelLight": "hsl(40 21% 80%)",
+     "inkLight": "hsl(60 15% 13%)",
+     "accentLight": "hsl(36 50% 42%)",
+     "galleryDark": "hsl(155 28% 13%)",
+     "galleryAccentDark": "hsl(155 43% 68%)",
+     "galleryLight": "hsl(32 55% 78%)",
+     "galleryInk": "hsl(32 30% 13%)",
+     "galleryAccent": "hsl(32 70% 32%)",
+     "barDark": "hsl(60 16% 8%)",
+     "barAccent": "hsl(36 55% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-11-26",
@@ -1735,7 +3015,99 @@
    "galleryAccent": "hsl(35 64% 32%)",
    "barDark": "hsl(38 25% 8%)",
    "barAccent": "hsl(35 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/106618/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(38 30% 13%)",
+     "accentDark": "hsl(35 55% 60%)",
+     "panelLight": "hsl(35 25% 80%)",
+     "inkLight": "hsl(38 15% 13%)",
+     "accentLight": "hsl(35 50% 42%)",
+     "galleryDark": "hsl(36 50% 18%)",
+     "galleryAccentDark": "hsl(36 70% 68%)",
+     "galleryLight": "hsl(35 49% 78%)",
+     "galleryInk": "hsl(35 30% 13%)",
+     "galleryAccent": "hsl(35 64% 32%)",
+     "barDark": "hsl(38 25% 8%)",
+     "barAccent": "hsl(35 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 104687,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/104687/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(16 23% 13%)",
+     "accentDark": "hsl(3 77% 60%)",
+     "panelLight": "hsl(220 25% 80%)",
+     "inkLight": "hsl(16 15% 13%)",
+     "accentLight": "hsl(3 77% 42%)",
+     "galleryDark": "hsl(0 50% 20%)",
+     "galleryAccentDark": "hsl(0 70% 68%)",
+     "galleryLight": "hsl(341 33% 78%)",
+     "galleryInk": "hsl(341 30% 13%)",
+     "galleryAccent": "hsl(341 48% 32%)",
+     "barDark": "hsl(16 23% 8%)",
+     "barAccent": "hsl(3 77% 40%)"
+    }
+   },
+   {
+    "id": 84674,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/84674/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(337 30% 13%)",
+     "accentDark": "hsl(337 92% 60%)",
+     "panelLight": "hsl(337 25% 80%)",
+     "inkLight": "hsl(337 15% 13%)",
+     "accentLight": "hsl(337 92% 42%)",
+     "galleryDark": "hsl(322 50% 20%)",
+     "galleryAccentDark": "hsl(322 70% 68%)",
+     "galleryLight": "hsl(354 55% 85%)",
+     "galleryInk": "hsl(354 30% 13%)",
+     "galleryAccent": "hsl(354 70% 32%)",
+     "barDark": "hsl(337 25% 8%)",
+     "barAccent": "hsl(337 92% 40%)"
+    }
+   },
+   {
+    "id": 83905,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/83905/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(300 22% 13%)",
+     "accentDark": "hsl(191 91% 66%)",
+     "panelLight": "hsl(293 25% 80%)",
+     "inkLight": "hsl(300 15% 13%)",
+     "accentLight": "hsl(191 91% 42%)",
+     "galleryDark": "hsl(292 3% 16%)",
+     "galleryAccentDark": "hsl(292 30% 68%)",
+     "galleryLight": "hsl(153 49% 90%)",
+     "galleryInk": "hsl(153 30% 13%)",
+     "galleryAccent": "hsl(153 64% 32%)",
+     "barDark": "hsl(300 22% 8%)",
+     "barAccent": "hsl(191 91% 40%)"
+    }
+   },
+   {
+    "id": 66172,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/66172/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(51 30% 13%)",
+     "accentDark": "hsl(51 90% 60%)",
+     "panelLight": "hsl(51 25% 80%)",
+     "inkLight": "hsl(51 15% 13%)",
+     "accentLight": "hsl(51 90% 42%)",
+     "galleryDark": "hsl(50 50% 20%)",
+     "galleryAccentDark": "hsl(50 70% 68%)",
+     "galleryLight": "hsl(50 55% 88%)",
+     "galleryInk": "hsl(50 30% 13%)",
+     "galleryAccent": "hsl(50 70% 32%)",
+     "barDark": "hsl(51 25% 8%)",
+     "barAccent": "hsl(51 90% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-11-27",
@@ -1820,7 +3192,45 @@
    "galleryAccent": "hsl(24 70% 32%)",
    "barDark": "hsl(339 25% 8%)",
    "barAccent": "hsl(33 92% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/84677/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(339 30% 13%)",
+     "accentDark": "hsl(33 92% 60%)",
+     "panelLight": "hsl(1 25% 80%)",
+     "inkLight": "hsl(339 15% 13%)",
+     "accentLight": "hsl(33 92% 42%)",
+     "galleryDark": "hsl(336 30% 17%)",
+     "galleryAccentDark": "hsl(336 45% 68%)",
+     "galleryLight": "hsl(24 55% 78%)",
+     "galleryInk": "hsl(24 30% 13%)",
+     "galleryAccent": "hsl(24 70% 32%)",
+     "barDark": "hsl(339 25% 8%)",
+     "barAccent": "hsl(33 92% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 54681,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/54681/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(13 18% 13%)",
+     "accentDark": "hsl(356 67% 67%)",
+     "panelLight": "hsl(10 25% 80%)",
+     "inkLight": "hsl(13 15% 13%)",
+     "accentLight": "hsl(356 67% 42%)",
+     "galleryDark": "hsl(356 50% 20%)",
+     "galleryAccentDark": "hsl(356 69% 68%)",
+     "galleryLight": "hsl(205 6% 78%)",
+     "galleryInk": "hsl(205 6% 13%)",
+     "galleryAccent": "hsl(205 30% 32%)",
+     "barDark": "hsl(13 18% 8%)",
+     "barAccent": "hsl(356 67% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-11-28",
@@ -1912,7 +3322,27 @@
    "galleryAccent": "hsl(192 60% 32%)",
    "barDark": "hsl(191 18% 8%)",
    "barAccent": "hsl(194 62% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/77069/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(191 18% 13%)",
+     "accentDark": "hsl(194 62% 60%)",
+     "panelLight": "hsl(194 25% 80%)",
+     "inkLight": "hsl(191 15% 13%)",
+     "accentLight": "hsl(194 62% 42%)",
+     "galleryDark": "hsl(300 16% 7%)",
+     "galleryAccentDark": "hsl(300 31% 68%)",
+     "galleryLight": "hsl(192 45% 78%)",
+     "galleryInk": "hsl(192 30% 13%)",
+     "galleryAccent": "hsl(192 60% 32%)",
+     "barDark": "hsl(191 18% 8%)",
+     "barAccent": "hsl(194 62% 40%)"
+    },
+    "official": true
+   }
+  ]
  },
  {
   "date": "2026-11-29",
@@ -1984,7 +3414,45 @@
    "galleryAccent": "hsl(6 30% 32%)",
    "barDark": "hsl(9 13% 8%)",
    "barAccent": "hsl(18 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/84675/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(9 13% 13%)",
+     "accentDark": "hsl(18 55% 60%)",
+     "panelLight": "hsl(17 25% 80%)",
+     "inkLight": "hsl(9 13% 13%)",
+     "accentLight": "hsl(18 50% 42%)",
+     "galleryDark": "hsl(14 23% 20%)",
+     "galleryAccentDark": "hsl(14 38% 68%)",
+     "galleryLight": "hsl(6 11% 86%)",
+     "galleryInk": "hsl(6 11% 13%)",
+     "galleryAccent": "hsl(6 30% 32%)",
+     "barDark": "hsl(9 13% 8%)",
+     "barAccent": "hsl(18 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 107312,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/107312/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(18 27% 13%)",
+     "accentDark": "hsl(36 55% 60%)",
+     "panelLight": "hsl(31 20% 80%)",
+     "inkLight": "hsl(18 15% 13%)",
+     "accentLight": "hsl(36 50% 42%)",
+     "galleryDark": "hsl(34 31% 20%)",
+     "galleryAccentDark": "hsl(34 46% 68%)",
+     "galleryLight": "hsl(92 29% 90%)",
+     "galleryInk": "hsl(92 29% 13%)",
+     "galleryAccent": "hsl(92 44% 32%)",
+     "barDark": "hsl(18 25% 8%)",
+     "barAccent": "hsl(36 55% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-11-30",
@@ -2049,7 +3517,27 @@
    "galleryAccent": "hsl(39 40% 32%)",
    "barDark": "hsl(60 25% 8%)",
    "barAccent": "hsl(49 55% 32%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/106570/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(60 29% 13%)",
+     "accentDark": "hsl(49 55% 60%)",
+     "panelLight": "hsl(37 17% 80%)",
+     "inkLight": "hsl(60 15% 13%)",
+     "accentLight": "hsl(49 50% 32%)",
+     "galleryDark": "hsl(54 28% 18%)",
+     "galleryAccentDark": "hsl(54 43% 68%)",
+     "galleryLight": "hsl(39 25% 78%)",
+     "galleryInk": "hsl(39 25% 13%)",
+     "galleryAccent": "hsl(39 40% 32%)",
+     "barDark": "hsl(60 25% 8%)",
+     "barAccent": "hsl(49 55% 32%)"
+    },
+    "official": true
+   }
+  ]
  },
  {
   "date": "2026-12-01",
@@ -2113,7 +3601,81 @@
    "galleryAccent": "hsl(5 30% 32%)",
    "barDark": "hsl(36 23% 8%)",
    "barAccent": "hsl(36 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/97600/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(36 23% 13%)",
+     "accentDark": "hsl(36 55% 60%)",
+     "panelLight": "hsl(40 25% 80%)",
+     "inkLight": "hsl(36 15% 13%)",
+     "accentLight": "hsl(36 50% 42%)",
+     "galleryDark": "hsl(333 8% 12%)",
+     "galleryAccentDark": "hsl(333 30% 68%)",
+     "galleryLight": "hsl(5 7% 78%)",
+     "galleryInk": "hsl(5 7% 13%)",
+     "galleryAccent": "hsl(5 30% 32%)",
+     "barDark": "hsl(36 23% 8%)",
+     "barAccent": "hsl(36 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 111623,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/111623/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(0 30% 13%)",
+     "accentDark": "hsl(350 90% 68%)",
+     "panelLight": "hsl(351 25% 80%)",
+     "inkLight": "hsl(0 15% 13%)",
+     "accentLight": "hsl(350 90% 42%)",
+     "galleryDark": "hsl(352 27% 20%)",
+     "galleryAccentDark": "hsl(352 42% 68%)",
+     "galleryLight": "hsl(148 31% 80%)",
+     "galleryInk": "hsl(148 30% 13%)",
+     "galleryAccent": "hsl(148 46% 32%)",
+     "barDark": "hsl(0 25% 8%)",
+     "barAccent": "hsl(350 90% 40%)"
+    }
+   },
+   {
+    "id": 91344,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/91344/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(58 18% 13%)",
+     "accentDark": "hsl(59 69% 60%)",
+     "panelLight": "hsl(192 16% 80%)",
+     "inkLight": "hsl(58 15% 13%)",
+     "accentLight": "hsl(59 69% 42%)",
+     "galleryDark": "hsl(60 50% 18%)",
+     "galleryAccentDark": "hsl(60 70% 68%)",
+     "galleryLight": "hsl(187 6% 78%)",
+     "galleryInk": "hsl(187 6% 13%)",
+     "galleryAccent": "hsl(187 30% 32%)",
+     "barDark": "hsl(58 18% 8%)",
+     "barAccent": "hsl(59 69% 40%)"
+    }
+   },
+   {
+    "id": 70032,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/70032/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(135 24% 13%)",
+     "accentDark": "hsl(140 86% 60%)",
+     "panelLight": "hsl(140 9% 80%)",
+     "inkLight": "hsl(135 15% 13%)",
+     "accentLight": "hsl(140 86% 42%)",
+     "galleryDark": "hsl(138 50% 12%)",
+     "galleryAccentDark": "hsl(138 70% 68%)",
+     "galleryLight": "hsl(0 0% 90%)",
+     "galleryInk": "hsl(0 0% 13%)",
+     "galleryAccent": "hsl(0 30% 32%)",
+     "barDark": "hsl(135 24% 8%)",
+     "barAccent": "hsl(140 86% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-12-02",
@@ -2191,7 +3753,99 @@
    "galleryAccent": "hsl(270 30% 32%)",
    "barDark": "hsl(0 0% 8%)",
    "barAccent": "hsl(0 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/59987/720x1280.jpg",
+    "theme": {
+     "panelDark": "hsl(0 0% 13%)",
+     "accentDark": "hsl(0 55% 60%)",
+     "panelLight": "hsl(0 0% 80%)",
+     "inkLight": "hsl(0 0% 13%)",
+     "accentLight": "hsl(0 50% 42%)",
+     "galleryDark": "hsl(270 0% 7%)",
+     "galleryAccentDark": "hsl(270 30% 68%)",
+     "galleryLight": "hsl(270 0% 78%)",
+     "galleryInk": "hsl(270 0% 13%)",
+     "galleryAccent": "hsl(270 30% 32%)",
+     "barDark": "hsl(0 0% 8%)",
+     "barAccent": "hsl(0 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 101683,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/101683/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(19 30% 13%)",
+     "accentDark": "hsl(336 55% 60%)",
+     "panelLight": "hsl(337 25% 80%)",
+     "inkLight": "hsl(19 15% 13%)",
+     "accentLight": "hsl(336 50% 42%)",
+     "galleryDark": "hsl(326 50% 20%)",
+     "galleryAccentDark": "hsl(326 69% 68%)",
+     "galleryLight": "hsl(273 8% 78%)",
+     "galleryInk": "hsl(273 8% 13%)",
+     "galleryAccent": "hsl(273 30% 32%)",
+     "barDark": "hsl(19 25% 8%)",
+     "barAccent": "hsl(336 55% 40%)"
+    }
+   },
+   {
+    "id": 100999,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/100999/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(27 27% 13%)",
+     "accentDark": "hsl(20 68% 60%)",
+     "panelLight": "hsl(51 25% 80%)",
+     "inkLight": "hsl(27 15% 13%)",
+     "accentLight": "hsl(20 68% 35%)",
+     "galleryDark": "hsl(20 50% 20%)",
+     "galleryAccentDark": "hsl(20 70% 68%)",
+     "galleryLight": "hsl(186 25% 78%)",
+     "galleryInk": "hsl(186 25% 13%)",
+     "galleryAccent": "hsl(186 40% 32%)",
+     "barDark": "hsl(27 25% 8%)",
+     "barAccent": "hsl(20 68% 35%)"
+    }
+   },
+   {
+    "id": 73864,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/73864/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(267 11% 13%)",
+     "accentDark": "hsl(206 80% 63%)",
+     "panelLight": "hsl(256 20% 80%)",
+     "inkLight": "hsl(267 11% 13%)",
+     "accentLight": "hsl(206 80% 42%)",
+     "galleryDark": "hsl(216 45% 20%)",
+     "galleryAccentDark": "hsl(216 60% 68%)",
+     "galleryLight": "hsl(205 55% 90%)",
+     "galleryInk": "hsl(205 30% 13%)",
+     "galleryAccent": "hsl(205 70% 32%)",
+     "barDark": "hsl(267 11% 8%)",
+     "barAccent": "hsl(206 80% 40%)"
+    }
+   },
+   {
+    "id": 58990,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/58990/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(35 28% 13%)",
+     "accentDark": "hsl(300 55% 60%)",
+     "panelLight": "hsl(29 22% 80%)",
+     "inkLight": "hsl(35 15% 13%)",
+     "accentLight": "hsl(300 50% 42%)",
+     "galleryDark": "hsl(37 27% 18%)",
+     "galleryAccentDark": "hsl(37 42% 68%)",
+     "galleryLight": "hsl(295 4% 79%)",
+     "galleryInk": "hsl(295 4% 13%)",
+     "galleryAccent": "hsl(295 30% 32%)",
+     "barDark": "hsl(35 25% 8%)",
+     "barAccent": "hsl(300 55% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-12-03",
@@ -2256,7 +3910,27 @@
    "galleryAccent": "hsl(31 30% 32%)",
    "barDark": "hsl(195 24% 8%)",
    "barAccent": "hsl(0 96% 35%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/113680/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(195 24% 13%)",
+     "accentDark": "hsl(0 96% 60%)",
+     "panelLight": "hsl(192 25% 80%)",
+     "inkLight": "hsl(195 15% 13%)",
+     "accentLight": "hsl(0 96% 35%)",
+     "galleryDark": "hsl(360 50% 20%)",
+     "galleryAccentDark": "hsl(360 70% 68%)",
+     "galleryLight": "hsl(31 15% 78%)",
+     "galleryInk": "hsl(31 15% 13%)",
+     "galleryAccent": "hsl(31 30% 32%)",
+     "barDark": "hsl(195 24% 8%)",
+     "barAccent": "hsl(0 96% 35%)"
+    },
+    "official": true
+   }
+  ]
  },
  {
   "date": "2026-12-04",
@@ -2321,7 +3995,27 @@
    "galleryAccent": "hsl(0 30% 32%)",
    "barDark": "hsl(0 0% 8%)",
    "barAccent": "hsl(0 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/106616/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(0 0% 13%)",
+     "accentDark": "hsl(0 55% 60%)",
+     "panelLight": "hsl(0 0% 80%)",
+     "inkLight": "hsl(0 0% 13%)",
+     "accentLight": "hsl(0 50% 42%)",
+     "galleryDark": "hsl(0 0% 9%)",
+     "galleryAccentDark": "hsl(0 30% 68%)",
+     "galleryLight": "hsl(0 0% 78%)",
+     "galleryInk": "hsl(0 0% 13%)",
+     "galleryAccent": "hsl(0 30% 32%)",
+     "barDark": "hsl(0 0% 8%)",
+     "barAccent": "hsl(0 55% 40%)"
+    },
+    "official": true
+   }
+  ]
  },
  {
   "date": "2026-12-05",
@@ -2393,7 +4087,45 @@
    "galleryAccent": "hsl(169 70% 32%)",
    "barDark": "hsl(170 25% 8%)",
    "barAccent": "hsl(21 89% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/82495/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(170 30% 13%)",
+     "accentDark": "hsl(21 89% 60%)",
+     "panelLight": "hsl(164 25% 80%)",
+     "inkLight": "hsl(170 15% 13%)",
+     "accentLight": "hsl(21 89% 42%)",
+     "galleryDark": "hsl(169 50% 20%)",
+     "galleryAccentDark": "hsl(169 70% 68%)",
+     "galleryLight": "hsl(169 55% 78%)",
+     "galleryInk": "hsl(169 30% 13%)",
+     "galleryAccent": "hsl(169 70% 32%)",
+     "barDark": "hsl(170 25% 8%)",
+     "barAccent": "hsl(21 89% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 88443,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/88443/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(57 20% 13%)",
+     "accentDark": "hsl(60 55% 60%)",
+     "panelLight": "hsl(150 7% 80%)",
+     "inkLight": "hsl(57 15% 13%)",
+     "accentLight": "hsl(60 50% 42%)",
+     "galleryDark": "hsl(61 30% 9%)",
+     "galleryAccentDark": "hsl(61 45% 68%)",
+     "galleryLight": "hsl(53 19% 78%)",
+     "galleryInk": "hsl(53 19% 13%)",
+     "galleryAccent": "hsl(53 34% 32%)",
+     "barDark": "hsl(57 20% 8%)",
+     "barAccent": "hsl(60 55% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-12-06",
@@ -2499,7 +4231,153 @@
    "galleryAccent": "hsl(50 41% 32%)",
    "barDark": "hsl(37 25% 8%)",
    "barAccent": "hsl(44 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/85462/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(37 30% 13%)",
+     "accentDark": "hsl(44 55% 60%)",
+     "panelLight": "hsl(53 24% 80%)",
+     "inkLight": "hsl(37 15% 13%)",
+     "accentLight": "hsl(44 50% 42%)",
+     "galleryDark": "hsl(40 28% 9%)",
+     "galleryAccentDark": "hsl(40 43% 68%)",
+     "galleryLight": "hsl(50 26% 78%)",
+     "galleryInk": "hsl(50 26% 13%)",
+     "galleryAccent": "hsl(50 41% 32%)",
+     "barDark": "hsl(37 25% 8%)",
+     "barAccent": "hsl(44 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 105127,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105127/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(244 14% 13%)",
+     "accentDark": "hsl(244 55% 60%)",
+     "panelLight": "hsl(255 13% 80%)",
+     "inkLight": "hsl(244 14% 13%)",
+     "accentLight": "hsl(244 50% 42%)",
+     "galleryDark": "hsl(253 15% 20%)",
+     "galleryAccentDark": "hsl(253 30% 68%)",
+     "galleryLight": "hsl(253 13% 78%)",
+     "galleryInk": "hsl(253 13% 13%)",
+     "galleryAccent": "hsl(253 30% 32%)",
+     "barDark": "hsl(244 14% 8%)",
+     "barAccent": "hsl(244 55% 40%)"
+    }
+   },
+   {
+    "id": 105124,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105124/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(196 30% 13%)",
+     "accentDark": "hsl(197 55% 60%)",
+     "panelLight": "hsl(195 25% 80%)",
+     "inkLight": "hsl(196 15% 13%)",
+     "accentLight": "hsl(197 50% 42%)",
+     "galleryDark": "hsl(200 50% 20%)",
+     "galleryAccentDark": "hsl(200 69% 68%)",
+     "galleryLight": "hsl(197 55% 81%)",
+     "galleryInk": "hsl(197 30% 13%)",
+     "galleryAccent": "hsl(197 70% 32%)",
+     "barDark": "hsl(196 25% 8%)",
+     "barAccent": "hsl(197 55% 40%)"
+    }
+   },
+   {
+    "id": 105105,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105105/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(244 14% 13%)",
+     "accentDark": "hsl(244 55% 60%)",
+     "panelLight": "hsl(255 13% 80%)",
+     "inkLight": "hsl(244 14% 13%)",
+     "accentLight": "hsl(244 50% 42%)",
+     "galleryDark": "hsl(253 15% 20%)",
+     "galleryAccentDark": "hsl(253 30% 68%)",
+     "galleryLight": "hsl(253 13% 78%)",
+     "galleryInk": "hsl(253 13% 13%)",
+     "galleryAccent": "hsl(253 30% 32%)",
+     "barDark": "hsl(244 14% 8%)",
+     "barAccent": "hsl(244 55% 40%)"
+    }
+   },
+   {
+    "id": 105102,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105102/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(196 30% 13%)",
+     "accentDark": "hsl(197 55% 60%)",
+     "panelLight": "hsl(195 25% 80%)",
+     "inkLight": "hsl(196 15% 13%)",
+     "accentLight": "hsl(197 50% 42%)",
+     "galleryDark": "hsl(200 50% 20%)",
+     "galleryAccentDark": "hsl(200 69% 68%)",
+     "galleryLight": "hsl(197 55% 81%)",
+     "galleryInk": "hsl(197 30% 13%)",
+     "galleryAccent": "hsl(197 70% 32%)",
+     "barDark": "hsl(196 25% 8%)",
+     "barAccent": "hsl(197 55% 40%)"
+    }
+   },
+   {
+    "id": 93275,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/93275/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(168 30% 13%)",
+     "accentDark": "hsl(44 61% 60%)",
+     "panelLight": "hsl(103 12% 80%)",
+     "inkLight": "hsl(168 15% 13%)",
+     "accentLight": "hsl(44 61% 40%)",
+     "galleryDark": "hsl(173 49% 13%)",
+     "galleryAccentDark": "hsl(173 64% 68%)",
+     "galleryLight": "hsl(105 16% 78%)",
+     "galleryInk": "hsl(105 16% 13%)",
+     "galleryAccent": "hsl(105 31% 32%)",
+     "barDark": "hsl(168 25% 8%)",
+     "barAccent": "hsl(44 61% 40%)"
+    }
+   },
+   {
+    "id": 85469,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/85469/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(37 30% 13%)",
+     "accentDark": "hsl(44 55% 60%)",
+     "panelLight": "hsl(53 24% 80%)",
+     "inkLight": "hsl(37 15% 13%)",
+     "accentLight": "hsl(44 50% 42%)",
+     "galleryDark": "hsl(40 28% 9%)",
+     "galleryAccentDark": "hsl(40 43% 68%)",
+     "galleryLight": "hsl(50 26% 78%)",
+     "galleryInk": "hsl(50 26% 13%)",
+     "galleryAccent": "hsl(50 41% 32%)",
+     "barDark": "hsl(37 25% 8%)",
+     "barAccent": "hsl(44 55% 40%)"
+    }
+   },
+   {
+    "id": 85468,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/85468/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(37 30% 13%)",
+     "accentDark": "hsl(44 55% 60%)",
+     "panelLight": "hsl(53 24% 80%)",
+     "inkLight": "hsl(37 15% 13%)",
+     "accentLight": "hsl(44 50% 42%)",
+     "galleryDark": "hsl(40 28% 9%)",
+     "galleryAccentDark": "hsl(40 43% 68%)",
+     "galleryLight": "hsl(50 26% 78%)",
+     "galleryInk": "hsl(50 26% 13%)",
+     "galleryAccent": "hsl(50 41% 32%)",
+     "barDark": "hsl(37 25% 8%)",
+     "barAccent": "hsl(44 55% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-12-07",
@@ -2584,7 +4462,45 @@
    "galleryAccent": "hsl(171 36% 32%)",
    "barDark": "hsl(172 25% 8%)",
    "barAccent": "hsl(170 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/81951/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(172 27% 13%)",
+     "accentDark": "hsl(170 55% 60%)",
+     "panelLight": "hsl(170 25% 80%)",
+     "inkLight": "hsl(172 15% 13%)",
+     "accentLight": "hsl(170 55% 42%)",
+     "galleryDark": "hsl(308 1% 15%)",
+     "galleryAccentDark": "hsl(308 30% 68%)",
+     "galleryLight": "hsl(171 21% 78%)",
+     "galleryInk": "hsl(171 21% 13%)",
+     "galleryAccent": "hsl(171 36% 32%)",
+     "barDark": "hsl(172 25% 8%)",
+     "barAccent": "hsl(170 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 52830,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/52830/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(18 30% 13%)",
+     "accentDark": "hsl(26 55% 60%)",
+     "panelLight": "hsl(25 25% 80%)",
+     "inkLight": "hsl(18 15% 13%)",
+     "accentLight": "hsl(26 50% 42%)",
+     "galleryDark": "hsl(232 8% 12%)",
+     "galleryAccentDark": "hsl(232 30% 68%)",
+     "galleryLight": "hsl(25 28% 78%)",
+     "galleryInk": "hsl(25 28% 13%)",
+     "galleryAccent": "hsl(25 43% 32%)",
+     "barDark": "hsl(18 25% 8%)",
+     "barAccent": "hsl(26 55% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-12-08",
@@ -2649,7 +4565,45 @@
    "galleryAccent": "hsl(294 30% 32%)",
    "barDark": "hsl(326 18% 8%)",
    "barAccent": "hsl(352 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/92893/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(326 18% 13%)",
+     "accentDark": "hsl(352 55% 60%)",
+     "panelLight": "hsl(195 25% 80%)",
+     "inkLight": "hsl(326 15% 13%)",
+     "accentLight": "hsl(352 50% 42%)",
+     "galleryDark": "hsl(207 30% 7%)",
+     "galleryAccentDark": "hsl(207 45% 68%)",
+     "galleryLight": "hsl(294 8% 78%)",
+     "galleryInk": "hsl(294 8% 13%)",
+     "galleryAccent": "hsl(294 30% 32%)",
+     "barDark": "hsl(326 18% 8%)",
+     "barAccent": "hsl(352 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 75886,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/75886/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(300 30% 13%)",
+     "accentDark": "hsl(300 96% 65%)",
+     "panelLight": "hsl(8 25% 80%)",
+     "inkLight": "hsl(300 15% 13%)",
+     "accentLight": "hsl(300 96% 42%)",
+     "galleryDark": "hsl(333 50% 20%)",
+     "galleryAccentDark": "hsl(333 70% 68%)",
+     "galleryLight": "hsl(198 55% 84%)",
+     "galleryInk": "hsl(198 30% 13%)",
+     "galleryAccent": "hsl(198 70% 32%)",
+     "barDark": "hsl(300 25% 8%)",
+     "barAccent": "hsl(300 96% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-12-09",
@@ -2714,7 +4668,27 @@
    "galleryAccent": "hsl(360 70% 32%)",
    "barDark": "hsl(0 25% 8%)",
    "barAccent": "hsl(359 77% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/63814/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(0 30% 13%)",
+     "accentDark": "hsl(359 77% 60%)",
+     "panelLight": "hsl(359 25% 80%)",
+     "inkLight": "hsl(0 15% 13%)",
+     "accentLight": "hsl(359 77% 42%)",
+     "galleryDark": "hsl(360 50% 20%)",
+     "galleryAccentDark": "hsl(360 70% 68%)",
+     "galleryLight": "hsl(360 55% 78%)",
+     "galleryInk": "hsl(360 30% 13%)",
+     "galleryAccent": "hsl(360 70% 32%)",
+     "barDark": "hsl(0 25% 8%)",
+     "barAccent": "hsl(359 77% 40%)"
+    },
+    "official": true
+   }
+  ]
  },
  {
   "date": "2026-12-10",
@@ -2800,7 +4774,81 @@
    "galleryAccent": "hsl(38 70% 32%)",
    "barDark": "hsl(197 25% 8%)",
    "barAccent": "hsl(37 96% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/98429/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(197 30% 13%)",
+     "accentDark": "hsl(37 96% 61%)",
+     "panelLight": "hsl(49 8% 80%)",
+     "inkLight": "hsl(197 15% 13%)",
+     "accentLight": "hsl(37 96% 42%)",
+     "galleryDark": "hsl(199 34% 14%)",
+     "galleryAccentDark": "hsl(199 49% 68%)",
+     "galleryLight": "hsl(38 55% 78%)",
+     "galleryInk": "hsl(38 30% 13%)",
+     "galleryAccent": "hsl(38 70% 32%)",
+     "barDark": "hsl(197 25% 8%)",
+     "barAccent": "hsl(37 96% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 109892,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/109892/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(140 29% 13%)",
+     "accentDark": "hsl(3 72% 60%)",
+     "panelLight": "hsl(14 25% 80%)",
+     "inkLight": "hsl(140 15% 13%)",
+     "accentLight": "hsl(3 72% 42%)",
+     "galleryDark": "hsl(353 36% 20%)",
+     "galleryAccentDark": "hsl(353 51% 68%)",
+     "galleryLight": "hsl(350 55% 90%)",
+     "galleryInk": "hsl(350 30% 13%)",
+     "galleryAccent": "hsl(350 70% 32%)",
+     "barDark": "hsl(140 25% 8%)",
+     "barAccent": "hsl(3 72% 40%)"
+    }
+   },
+   {
+    "id": 77013,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/77013/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(205 30% 13%)",
+     "accentDark": "hsl(198 60% 60%)",
+     "panelLight": "hsl(200 25% 80%)",
+     "inkLight": "hsl(205 15% 13%)",
+     "accentLight": "hsl(198 60% 32%)",
+     "galleryDark": "hsl(200 43% 20%)",
+     "galleryAccentDark": "hsl(200 58% 68%)",
+     "galleryLight": "hsl(208 20% 78%)",
+     "galleryInk": "hsl(208 20% 13%)",
+     "galleryAccent": "hsl(208 35% 32%)",
+     "barDark": "hsl(205 25% 8%)",
+     "barAccent": "hsl(198 60% 32%)"
+    }
+   },
+   {
+    "id": 58978,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/58978/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(37 30% 13%)",
+     "accentDark": "hsl(35 55% 60%)",
+     "panelLight": "hsl(30 13% 80%)",
+     "inkLight": "hsl(37 15% 13%)",
+     "accentLight": "hsl(35 50% 42%)",
+     "galleryDark": "hsl(35 44% 20%)",
+     "galleryAccentDark": "hsl(35 59% 68%)",
+     "galleryLight": "hsl(30 26% 90%)",
+     "galleryInk": "hsl(30 26% 13%)",
+     "galleryAccent": "hsl(30 41% 32%)",
+     "barDark": "hsl(37 25% 8%)",
+     "barAccent": "hsl(35 55% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-12-11",
@@ -2879,7 +4927,81 @@
    "galleryAccent": "hsl(156 46% 32%)",
    "barDark": "hsl(160 25% 8%)",
    "barAccent": "hsl(2 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/63511/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(160 30% 13%)",
+     "accentDark": "hsl(2 55% 60%)",
+     "panelLight": "hsl(158 25% 80%)",
+     "inkLight": "hsl(160 15% 13%)",
+     "accentLight": "hsl(2 50% 42%)",
+     "galleryDark": "hsl(4 37% 17%)",
+     "galleryAccentDark": "hsl(4 52% 68%)",
+     "galleryLight": "hsl(156 31% 78%)",
+     "galleryInk": "hsl(156 30% 13%)",
+     "galleryAccent": "hsl(156 46% 32%)",
+     "barDark": "hsl(160 25% 8%)",
+     "barAccent": "hsl(2 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 91927,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/91927/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(0 30% 13%)",
+     "accentDark": "hsl(0 60% 60%)",
+     "panelLight": "hsl(0 25% 80%)",
+     "inkLight": "hsl(0 15% 13%)",
+     "accentLight": "hsl(0 60% 42%)",
+     "galleryDark": "hsl(34 20% 20%)",
+     "galleryAccentDark": "hsl(34 35% 68%)",
+     "galleryLight": "hsl(30 30% 90%)",
+     "galleryInk": "hsl(30 30% 13%)",
+     "galleryAccent": "hsl(30 45% 32%)",
+     "barDark": "hsl(0 25% 8%)",
+     "barAccent": "hsl(0 60% 40%)"
+    }
+   },
+   {
+    "id": 74680,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/74680/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(36 8% 13%)",
+     "accentDark": "hsl(37 98% 60%)",
+     "panelLight": "hsl(32 24% 80%)",
+     "inkLight": "hsl(36 8% 13%)",
+     "accentLight": "hsl(37 98% 42%)",
+     "galleryDark": "hsl(42 5% 18%)",
+     "galleryAccentDark": "hsl(42 30% 68%)",
+     "galleryLight": "hsl(198 47% 88%)",
+     "galleryInk": "hsl(198 30% 13%)",
+     "galleryAccent": "hsl(198 62% 32%)",
+     "barDark": "hsl(36 8% 8%)",
+     "barAccent": "hsl(37 98% 40%)"
+    }
+   },
+   {
+    "id": 72913,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/72913/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(240 30% 13%)",
+     "accentDark": "hsl(240 55% 60%)",
+     "panelLight": "hsl(253 25% 80%)",
+     "inkLight": "hsl(240 15% 13%)",
+     "accentLight": "hsl(240 50% 42%)",
+     "galleryDark": "hsl(239 50% 20%)",
+     "galleryAccentDark": "hsl(239 66% 68%)",
+     "galleryLight": "hsl(270 26% 78%)",
+     "galleryInk": "hsl(270 26% 13%)",
+     "galleryAccent": "hsl(270 41% 32%)",
+     "barDark": "hsl(240 25% 8%)",
+     "barAccent": "hsl(240 55% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-12-12",
@@ -2958,7 +5080,117 @@
    "galleryAccent": "hsl(0 30% 32%)",
    "barDark": "hsl(25 14% 8%)",
    "barAccent": "hsl(28 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/94067/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(25 14% 13%)",
+     "accentDark": "hsl(28 55% 60%)",
+     "panelLight": "hsl(27 21% 80%)",
+     "inkLight": "hsl(25 14% 13%)",
+     "accentLight": "hsl(28 50% 42%)",
+     "galleryDark": "hsl(24 13% 10%)",
+     "galleryAccentDark": "hsl(24 30% 68%)",
+     "galleryLight": "hsl(0 0% 90%)",
+     "galleryInk": "hsl(0 0% 13%)",
+     "galleryAccent": "hsl(0 30% 32%)",
+     "barDark": "hsl(25 14% 8%)",
+     "barAccent": "hsl(28 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 105117,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105117/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(9 29% 13%)",
+     "accentDark": "hsl(31 77% 60%)",
+     "panelLight": "hsl(20 25% 80%)",
+     "inkLight": "hsl(9 15% 13%)",
+     "accentLight": "hsl(31 77% 42%)",
+     "galleryDark": "hsl(317 50% 7%)",
+     "galleryAccentDark": "hsl(317 70% 68%)",
+     "galleryLight": "hsl(260 55% 90%)",
+     "galleryInk": "hsl(260 30% 13%)",
+     "galleryAccent": "hsl(260 70% 32%)",
+     "barDark": "hsl(9 25% 8%)",
+     "barAccent": "hsl(31 77% 40%)"
+    }
+   },
+   {
+    "id": 105104,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105104/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(9 29% 13%)",
+     "accentDark": "hsl(31 77% 60%)",
+     "panelLight": "hsl(20 25% 80%)",
+     "inkLight": "hsl(9 15% 13%)",
+     "accentLight": "hsl(31 77% 42%)",
+     "galleryDark": "hsl(317 50% 7%)",
+     "galleryAccentDark": "hsl(317 70% 68%)",
+     "galleryLight": "hsl(260 55% 90%)",
+     "galleryInk": "hsl(260 30% 13%)",
+     "galleryAccent": "hsl(260 70% 32%)",
+     "barDark": "hsl(9 25% 8%)",
+     "barAccent": "hsl(31 77% 40%)"
+    }
+   },
+   {
+    "id": 76507,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/76507/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(35 30% 13%)",
+     "accentDark": "hsl(38 55% 60%)",
+     "panelLight": "hsl(42 13% 80%)",
+     "inkLight": "hsl(35 15% 13%)",
+     "accentLight": "hsl(38 53% 42%)",
+     "galleryDark": "hsl(9 29% 7%)",
+     "galleryAccentDark": "hsl(9 44% 68%)",
+     "galleryLight": "hsl(41 17% 78%)",
+     "galleryInk": "hsl(41 17% 13%)",
+     "galleryAccent": "hsl(41 32% 32%)",
+     "barDark": "hsl(35 25% 8%)",
+     "barAccent": "hsl(38 55% 40%)"
+    }
+   },
+   {
+    "id": 76215,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/76215/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(345 30% 13%)",
+     "accentDark": "hsl(345 55% 60%)",
+     "panelLight": "hsl(345 25% 80%)",
+     "inkLight": "hsl(345 15% 13%)",
+     "accentLight": "hsl(345 52% 42%)",
+     "galleryDark": "hsl(203 8% 9%)",
+     "galleryAccentDark": "hsl(203 30% 68%)",
+     "galleryLight": "hsl(328 21% 78%)",
+     "galleryInk": "hsl(328 21% 13%)",
+     "galleryAccent": "hsl(328 36% 32%)",
+     "barDark": "hsl(345 25% 8%)",
+     "barAccent": "hsl(345 55% 40%)"
+    }
+   },
+   {
+    "id": 70451,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/70451/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(146 30% 13%)",
+     "accentDark": "hsl(141 61% 60%)",
+     "panelLight": "hsl(140 25% 80%)",
+     "inkLight": "hsl(146 15% 13%)",
+     "accentLight": "hsl(141 61% 36%)",
+     "galleryDark": "hsl(142 50% 20%)",
+     "galleryAccentDark": "hsl(142 70% 68%)",
+     "galleryLight": "hsl(142 55% 78%)",
+     "galleryInk": "hsl(142 30% 13%)",
+     "galleryAccent": "hsl(142 70% 32%)",
+     "barDark": "hsl(146 25% 8%)",
+     "barAccent": "hsl(141 61% 36%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-12-13",
@@ -3030,7 +5262,45 @@
    "galleryAccent": "hsl(21 30% 32%)",
    "barDark": "hsl(24 25% 8%)",
    "barAccent": "hsl(7 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/77011/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(24 28% 13%)",
+     "accentDark": "hsl(7 55% 60%)",
+     "panelLight": "hsl(18 25% 80%)",
+     "inkLight": "hsl(24 15% 13%)",
+     "accentLight": "hsl(7 50% 42%)",
+     "galleryDark": "hsl(178 13% 10%)",
+     "galleryAccentDark": "hsl(178 30% 68%)",
+     "galleryLight": "hsl(21 13% 78%)",
+     "galleryInk": "hsl(21 13% 13%)",
+     "galleryAccent": "hsl(21 30% 32%)",
+     "barDark": "hsl(24 25% 8%)",
+     "barAccent": "hsl(7 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 67861,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/67861/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(159 13% 13%)",
+     "accentDark": "hsl(33 55% 60%)",
+     "panelLight": "hsl(33 25% 80%)",
+     "inkLight": "hsl(159 13% 13%)",
+     "accentLight": "hsl(33 50% 42%)",
+     "galleryDark": "hsl(26 50% 8%)",
+     "galleryAccentDark": "hsl(26 70% 68%)",
+     "galleryLight": "hsl(36 55% 90%)",
+     "galleryInk": "hsl(36 30% 13%)",
+     "galleryAccent": "hsl(36 70% 32%)",
+     "barDark": "hsl(159 13% 8%)",
+     "barAccent": "hsl(33 55% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-12-14",
@@ -3116,7 +5386,45 @@
    "galleryAccent": "hsl(29 30% 32%)",
    "barDark": "hsl(29 25% 8%)",
    "barAccent": "hsl(30 55% 35%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/97482/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(29 30% 13%)",
+     "accentDark": "hsl(30 55% 60%)",
+     "panelLight": "hsl(30 25% 80%)",
+     "inkLight": "hsl(29 15% 13%)",
+     "accentLight": "hsl(30 50% 35%)",
+     "galleryDark": "hsl(29 7% 14%)",
+     "galleryAccentDark": "hsl(29 30% 68%)",
+     "galleryLight": "hsl(29 0% 90%)",
+     "galleryInk": "hsl(29 0% 13%)",
+     "galleryAccent": "hsl(29 30% 32%)",
+     "barDark": "hsl(29 25% 8%)",
+     "barAccent": "hsl(30 55% 35%)"
+    },
+    "official": true
+   },
+   {
+    "id": 70402,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/70402/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(62 27% 13%)",
+     "accentDark": "hsl(52 60% 60%)",
+     "panelLight": "hsl(79 25% 80%)",
+     "inkLight": "hsl(62 15% 13%)",
+     "accentLight": "hsl(52 60% 41%)",
+     "galleryDark": "hsl(232 32% 20%)",
+     "galleryAccentDark": "hsl(232 47% 68%)",
+     "galleryLight": "hsl(70 21% 78%)",
+     "galleryInk": "hsl(70 21% 13%)",
+     "galleryAccent": "hsl(70 36% 32%)",
+     "barDark": "hsl(62 25% 8%)",
+     "barAccent": "hsl(52 60% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-12-15",
@@ -3189,7 +5497,153 @@
    "galleryAccent": "hsl(28 30% 32%)",
    "barDark": "hsl(38 25% 8%)",
    "barAccent": "hsl(38 70% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/104842/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(38 30% 13%)",
+     "accentDark": "hsl(38 70% 60%)",
+     "panelLight": "hsl(38 25% 80%)",
+     "inkLight": "hsl(38 15% 13%)",
+     "accentLight": "hsl(38 70% 42%)",
+     "galleryDark": "hsl(38 30% 20%)",
+     "galleryAccentDark": "hsl(38 45% 68%)",
+     "galleryLight": "hsl(28 11% 80%)",
+     "galleryInk": "hsl(28 11% 13%)",
+     "galleryAccent": "hsl(28 30% 32%)",
+     "barDark": "hsl(38 25% 8%)",
+     "barAccent": "hsl(38 70% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 111626,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/111626/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(194 14% 13%)",
+     "accentDark": "hsl(18 95% 60%)",
+     "panelLight": "hsl(188 25% 80%)",
+     "inkLight": "hsl(194 14% 13%)",
+     "accentLight": "hsl(18 95% 42%)",
+     "galleryDark": "hsl(17 50% 20%)",
+     "galleryAccentDark": "hsl(17 70% 68%)",
+     "galleryLight": "hsl(40 15% 78%)",
+     "galleryInk": "hsl(40 15% 13%)",
+     "galleryAccent": "hsl(40 30% 32%)",
+     "barDark": "hsl(194 14% 8%)",
+     "barAccent": "hsl(18 95% 40%)"
+    }
+   },
+   {
+    "id": 111610,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/111610/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(300 6% 13%)",
+     "accentDark": "hsl(18 94% 60%)",
+     "panelLight": "hsl(188 25% 80%)",
+     "inkLight": "hsl(300 6% 13%)",
+     "accentLight": "hsl(18 94% 42%)",
+     "galleryDark": "hsl(17 50% 20%)",
+     "galleryAccentDark": "hsl(17 70% 68%)",
+     "galleryLight": "hsl(41 15% 78%)",
+     "galleryInk": "hsl(41 15% 13%)",
+     "galleryAccent": "hsl(41 30% 32%)",
+     "barDark": "hsl(300 6% 8%)",
+     "barAccent": "hsl(18 94% 40%)"
+    }
+   },
+   {
+    "id": 96341,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/96341/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(25 28% 13%)",
+     "accentDark": "hsl(0 55% 60%)",
+     "panelLight": "hsl(355 25% 80%)",
+     "inkLight": "hsl(25 15% 13%)",
+     "accentLight": "hsl(0 50% 42%)",
+     "galleryDark": "hsl(214 13% 20%)",
+     "galleryAccentDark": "hsl(214 30% 68%)",
+     "galleryLight": "hsl(360 42% 78%)",
+     "galleryInk": "hsl(360 30% 13%)",
+     "galleryAccent": "hsl(360 57% 32%)",
+     "barDark": "hsl(25 25% 8%)",
+     "barAccent": "hsl(0 55% 40%)"
+    }
+   },
+   {
+    "id": 96314,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/96314/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(25 28% 13%)",
+     "accentDark": "hsl(0 55% 60%)",
+     "panelLight": "hsl(355 25% 80%)",
+     "inkLight": "hsl(25 15% 13%)",
+     "accentLight": "hsl(0 50% 42%)",
+     "galleryDark": "hsl(214 13% 20%)",
+     "galleryAccentDark": "hsl(214 30% 68%)",
+     "galleryLight": "hsl(360 42% 78%)",
+     "galleryInk": "hsl(360 30% 13%)",
+     "galleryAccent": "hsl(360 57% 32%)",
+     "barDark": "hsl(25 25% 8%)",
+     "barAccent": "hsl(0 55% 40%)"
+    }
+   },
+   {
+    "id": 89560,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/89560/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(0 0% 13%)",
+     "accentDark": "hsl(0 55% 60%)",
+     "panelLight": "hsl(0 0% 80%)",
+     "inkLight": "hsl(0 0% 13%)",
+     "accentLight": "hsl(0 50% 42%)",
+     "galleryDark": "hsl(0 0% 7%)",
+     "galleryAccentDark": "hsl(0 30% 68%)",
+     "galleryLight": "hsl(0 0% 86%)",
+     "galleryInk": "hsl(0 0% 13%)",
+     "galleryAccent": "hsl(0 30% 32%)",
+     "barDark": "hsl(0 0% 8%)",
+     "barAccent": "hsl(0 55% 40%)"
+    }
+   },
+   {
+    "id": 73844,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/73844/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(20 3% 13%)",
+     "accentDark": "hsl(41 73% 65%)",
+     "panelLight": "hsl(32 25% 80%)",
+     "inkLight": "hsl(20 3% 13%)",
+     "accentLight": "hsl(41 73% 42%)",
+     "galleryDark": "hsl(29 12% 20%)",
+     "galleryAccentDark": "hsl(29 30% 68%)",
+     "galleryLight": "hsl(48 55% 90%)",
+     "galleryInk": "hsl(48 30% 13%)",
+     "galleryAccent": "hsl(48 70% 32%)",
+     "barDark": "hsl(20 3% 8%)",
+     "barAccent": "hsl(41 73% 40%)"
+    }
+   },
+   {
+    "id": 71756,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/71756/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(294 30% 13%)",
+     "accentDark": "hsl(251 76% 60%)",
+     "panelLight": "hsl(304 25% 80%)",
+     "inkLight": "hsl(294 15% 13%)",
+     "accentLight": "hsl(251 76% 42%)",
+     "galleryDark": "hsl(274 50% 20%)",
+     "galleryAccentDark": "hsl(274 70% 68%)",
+     "galleryLight": "hsl(180 22% 78%)",
+     "galleryInk": "hsl(180 22% 13%)",
+     "galleryAccent": "hsl(180 37% 32%)",
+     "barDark": "hsl(294 25% 8%)",
+     "barAccent": "hsl(251 76% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-12-16",
@@ -3276,7 +5730,117 @@
    "galleryAccent": "hsl(214 30% 32%)",
    "barDark": "hsl(202 25% 8%)",
    "barAccent": "hsl(34 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/89279/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(202 26% 13%)",
+     "accentDark": "hsl(34 55% 60%)",
+     "panelLight": "hsl(20 24% 80%)",
+     "inkLight": "hsl(202 15% 13%)",
+     "accentLight": "hsl(34 50% 42%)",
+     "galleryDark": "hsl(11 11% 12%)",
+     "galleryAccentDark": "hsl(11 30% 68%)",
+     "galleryLight": "hsl(214 12% 78%)",
+     "galleryInk": "hsl(214 12% 13%)",
+     "galleryAccent": "hsl(214 30% 32%)",
+     "barDark": "hsl(202 25% 8%)",
+     "barAccent": "hsl(34 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 101206,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/101206/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(26 30% 13%)",
+     "accentDark": "hsl(50 86% 67%)",
+     "panelLight": "hsl(28 25% 80%)",
+     "inkLight": "hsl(26 15% 13%)",
+     "accentLight": "hsl(50 86% 42%)",
+     "galleryDark": "hsl(31 44% 20%)",
+     "galleryAccentDark": "hsl(31 59% 68%)",
+     "galleryLight": "hsl(51 55% 90%)",
+     "galleryInk": "hsl(51 30% 13%)",
+     "galleryAccent": "hsl(51 70% 32%)",
+     "barDark": "hsl(26 25% 8%)",
+     "barAccent": "hsl(50 86% 40%)"
+    }
+   },
+   {
+    "id": 77500,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/77500/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(13 23% 13%)",
+     "accentDark": "hsl(356 55% 60%)",
+     "panelLight": "hsl(21 25% 80%)",
+     "inkLight": "hsl(13 15% 13%)",
+     "accentLight": "hsl(356 53% 42%)",
+     "galleryDark": "hsl(9 23% 20%)",
+     "galleryAccentDark": "hsl(9 38% 68%)",
+     "galleryLight": "hsl(31 24% 89%)",
+     "galleryInk": "hsl(31 24% 13%)",
+     "galleryAccent": "hsl(31 39% 32%)",
+     "barDark": "hsl(13 23% 8%)",
+     "barAccent": "hsl(356 55% 40%)"
+    }
+   },
+   {
+    "id": 72427,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/72427/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(200 4% 13%)",
+     "accentDark": "hsl(200 55% 60%)",
+     "panelLight": "hsl(180 3% 80%)",
+     "inkLight": "hsl(200 4% 13%)",
+     "accentLight": "hsl(200 50% 42%)",
+     "galleryDark": "hsl(210 9% 13%)",
+     "galleryAccentDark": "hsl(210 30% 68%)",
+     "galleryLight": "hsl(210 3% 78%)",
+     "galleryInk": "hsl(210 3% 13%)",
+     "galleryAccent": "hsl(210 30% 32%)",
+     "barDark": "hsl(200 4% 8%)",
+     "barAccent": "hsl(200 55% 40%)"
+    }
+   },
+   {
+    "id": 57996,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/57996/972x1728.jpg",
+    "theme": {
+     "panelDark": "hsl(14 30% 13%)",
+     "accentDark": "hsl(35 83% 60%)",
+     "panelLight": "hsl(26 25% 80%)",
+     "inkLight": "hsl(14 15% 13%)",
+     "accentLight": "hsl(35 83% 42%)",
+     "galleryDark": "hsl(17 18% 20%)",
+     "galleryAccentDark": "hsl(17 33% 68%)",
+     "galleryLight": "hsl(192 20% 78%)",
+     "galleryInk": "hsl(192 20% 13%)",
+     "galleryAccent": "hsl(192 35% 32%)",
+     "barDark": "hsl(14 25% 8%)",
+     "barAccent": "hsl(35 83% 40%)"
+    }
+   },
+   {
+    "id": 56486,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/56486/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(35 23% 13%)",
+     "accentDark": "hsl(30 55% 60%)",
+     "panelLight": "hsl(29 16% 80%)",
+     "inkLight": "hsl(35 15% 13%)",
+     "accentLight": "hsl(30 50% 42%)",
+     "galleryDark": "hsl(35 23% 20%)",
+     "galleryAccentDark": "hsl(35 38% 68%)",
+     "galleryLight": "hsl(30 17% 78%)",
+     "galleryInk": "hsl(30 17% 13%)",
+     "galleryAccent": "hsl(30 32% 32%)",
+     "barDark": "hsl(35 23% 8%)",
+     "barAccent": "hsl(30 55% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-12-17",
@@ -3363,7 +5927,135 @@
    "galleryAccent": "hsl(12 55% 32%)",
    "barDark": "hsl(266 25% 8%)",
    "barAccent": "hsl(197 80% 34%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/113679/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(266 29% 13%)",
+     "accentDark": "hsl(197 80% 60%)",
+     "panelLight": "hsl(319 25% 80%)",
+     "inkLight": "hsl(266 15% 13%)",
+     "accentLight": "hsl(197 80% 34%)",
+     "galleryDark": "hsl(220 43% 20%)",
+     "galleryAccentDark": "hsl(220 58% 68%)",
+     "galleryLight": "hsl(12 40% 79%)",
+     "galleryInk": "hsl(12 30% 13%)",
+     "galleryAccent": "hsl(12 55% 32%)",
+     "barDark": "hsl(266 25% 8%)",
+     "barAccent": "hsl(197 80% 34%)"
+    },
+    "official": true
+   },
+   {
+    "id": 105123,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105123/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(23 30% 13%)",
+     "accentDark": "hsl(27 68% 60%)",
+     "panelLight": "hsl(222 25% 80%)",
+     "inkLight": "hsl(23 15% 13%)",
+     "accentLight": "hsl(27 68% 42%)",
+     "galleryDark": "hsl(5 24% 12%)",
+     "galleryAccentDark": "hsl(5 39% 68%)",
+     "galleryLight": "hsl(38 31% 86%)",
+     "galleryInk": "hsl(38 30% 13%)",
+     "galleryAccent": "hsl(38 46% 32%)",
+     "barDark": "hsl(23 25% 8%)",
+     "barAccent": "hsl(27 68% 40%)"
+    }
+   },
+   {
+    "id": 105098,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105098/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(23 30% 13%)",
+     "accentDark": "hsl(27 68% 60%)",
+     "panelLight": "hsl(222 25% 80%)",
+     "inkLight": "hsl(23 15% 13%)",
+     "accentLight": "hsl(27 68% 42%)",
+     "galleryDark": "hsl(5 24% 12%)",
+     "galleryAccentDark": "hsl(5 39% 68%)",
+     "galleryLight": "hsl(38 31% 86%)",
+     "galleryInk": "hsl(38 30% 13%)",
+     "galleryAccent": "hsl(38 46% 32%)",
+     "barDark": "hsl(23 25% 8%)",
+     "barAccent": "hsl(27 68% 40%)"
+    }
+   },
+   {
+    "id": 104688,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/104688/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(307 30% 13%)",
+     "accentDark": "hsl(44 89% 60%)",
+     "panelLight": "hsl(347 25% 80%)",
+     "inkLight": "hsl(307 15% 13%)",
+     "accentLight": "hsl(44 89% 42%)",
+     "galleryDark": "hsl(261 50% 20%)",
+     "galleryAccentDark": "hsl(261 70% 68%)",
+     "galleryLight": "hsl(276 11% 78%)",
+     "galleryInk": "hsl(276 11% 13%)",
+     "galleryAccent": "hsl(276 30% 32%)",
+     "barDark": "hsl(307 25% 8%)",
+     "barAccent": "hsl(44 89% 40%)"
+    }
+   },
+   {
+    "id": 79509,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/79509/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(225 29% 13%)",
+     "accentDark": "hsl(181 55% 60%)",
+     "panelLight": "hsl(251 25% 80%)",
+     "inkLight": "hsl(225 15% 13%)",
+     "accentLight": "hsl(181 50% 42%)",
+     "galleryDark": "hsl(188 37% 20%)",
+     "galleryAccentDark": "hsl(188 52% 68%)",
+     "galleryLight": "hsl(132 20% 88%)",
+     "galleryInk": "hsl(132 20% 13%)",
+     "galleryAccent": "hsl(132 35% 32%)",
+     "barDark": "hsl(225 25% 8%)",
+     "barAccent": "hsl(181 55% 40%)"
+    }
+   },
+   {
+    "id": 68417,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/68417/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(207 30% 13%)",
+     "accentDark": "hsl(207 55% 60%)",
+     "panelLight": "hsl(219 25% 80%)",
+     "inkLight": "hsl(207 15% 13%)",
+     "accentLight": "hsl(207 50% 42%)",
+     "galleryDark": "hsl(227 28% 20%)",
+     "galleryAccentDark": "hsl(227 43% 68%)",
+     "galleryLight": "hsl(333 55% 78%)",
+     "galleryInk": "hsl(333 30% 13%)",
+     "galleryAccent": "hsl(333 70% 32%)",
+     "barDark": "hsl(207 25% 8%)",
+     "barAccent": "hsl(207 55% 40%)"
+    }
+   },
+   {
+    "id": 67847,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/67847/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(251 20% 13%)",
+     "accentDark": "hsl(205 57% 60%)",
+     "panelLight": "hsl(207 25% 80%)",
+     "inkLight": "hsl(251 15% 13%)",
+     "accentLight": "hsl(205 57% 42%)",
+     "galleryDark": "hsl(244 17% 19%)",
+     "galleryAccentDark": "hsl(244 32% 68%)",
+     "galleryLight": "hsl(257 45% 81%)",
+     "galleryInk": "hsl(257 30% 13%)",
+     "galleryAccent": "hsl(257 60% 32%)",
+     "barDark": "hsl(251 20% 8%)",
+     "barAccent": "hsl(205 57% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-12-18",
@@ -3464,7 +6156,81 @@
    "galleryAccent": "hsl(164 34% 32%)",
    "barDark": "hsl(22 25% 8%)",
    "barAccent": "hsl(22 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/84668/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(22 30% 13%)",
+     "accentDark": "hsl(22 55% 67%)",
+     "panelLight": "hsl(18 6% 80%)",
+     "inkLight": "hsl(22 15% 13%)",
+     "accentLight": "hsl(22 50% 42%)",
+     "galleryDark": "hsl(200 29% 20%)",
+     "galleryAccentDark": "hsl(200 44% 68%)",
+     "galleryLight": "hsl(164 19% 90%)",
+     "galleryInk": "hsl(164 19% 13%)",
+     "galleryAccent": "hsl(164 34% 32%)",
+     "barDark": "hsl(22 25% 8%)",
+     "barAccent": "hsl(22 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 107558,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/107558/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(16 15% 13%)",
+     "accentDark": "hsl(66 97% 60%)",
+     "panelLight": "hsl(21 25% 80%)",
+     "inkLight": "hsl(16 15% 13%)",
+     "accentLight": "hsl(66 97% 42%)",
+     "galleryDark": "hsl(13 17% 20%)",
+     "galleryAccentDark": "hsl(13 32% 68%)",
+     "galleryLight": "hsl(28 6% 90%)",
+     "galleryInk": "hsl(28 6% 13%)",
+     "galleryAccent": "hsl(28 30% 32%)",
+     "barDark": "hsl(16 15% 8%)",
+     "barAccent": "hsl(66 97% 40%)"
+    }
+   },
+   {
+    "id": 99776,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/99776/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(22 24% 13%)",
+     "accentDark": "hsl(28 55% 60%)",
+     "panelLight": "hsl(189 25% 80%)",
+     "inkLight": "hsl(22 15% 13%)",
+     "accentLight": "hsl(28 50% 42%)",
+     "galleryDark": "hsl(20 9% 7%)",
+     "galleryAccentDark": "hsl(20 30% 68%)",
+     "galleryLight": "hsl(159 3% 78%)",
+     "galleryInk": "hsl(159 3% 13%)",
+     "galleryAccent": "hsl(159 30% 32%)",
+     "barDark": "hsl(22 24% 8%)",
+     "barAccent": "hsl(28 55% 40%)"
+    }
+   },
+   {
+    "id": 66181,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/66181/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(231 30% 13%)",
+     "accentDark": "hsl(235 55% 60%)",
+     "panelLight": "hsl(237 25% 80%)",
+     "inkLight": "hsl(231 15% 13%)",
+     "accentLight": "hsl(235 50% 42%)",
+     "galleryDark": "hsl(233 37% 9%)",
+     "galleryAccentDark": "hsl(233 52% 68%)",
+     "galleryLight": "hsl(261 23% 78%)",
+     "galleryInk": "hsl(261 23% 13%)",
+     "galleryAccent": "hsl(261 38% 32%)",
+     "barDark": "hsl(231 25% 8%)",
+     "barAccent": "hsl(235 55% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-12-19",
@@ -3565,7 +6331,63 @@
    "galleryAccent": "hsl(119 49% 32%)",
    "barDark": "hsl(240 7% 8%)",
    "barAccent": "hsl(128 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/67864/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(240 7% 13%)",
+     "accentDark": "hsl(128 55% 67%)",
+     "panelLight": "hsl(119 19% 80%)",
+     "inkLight": "hsl(240 7% 13%)",
+     "accentLight": "hsl(128 50% 42%)",
+     "galleryDark": "hsl(104 0% 7%)",
+     "galleryAccentDark": "hsl(104 30% 68%)",
+     "galleryLight": "hsl(119 34% 78%)",
+     "galleryInk": "hsl(119 30% 13%)",
+     "galleryAccent": "hsl(119 49% 32%)",
+     "barDark": "hsl(240 7% 8%)",
+     "barAccent": "hsl(128 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 104686,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/104686/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(60 24% 13%)",
+     "accentDark": "hsl(48 82% 66%)",
+     "panelLight": "hsl(53 25% 80%)",
+     "inkLight": "hsl(60 15% 13%)",
+     "accentLight": "hsl(48 82% 42%)",
+     "galleryDark": "hsl(216 50% 10%)",
+     "galleryAccentDark": "hsl(216 70% 68%)",
+     "galleryLight": "hsl(213 55% 78%)",
+     "galleryInk": "hsl(213 30% 13%)",
+     "galleryAccent": "hsl(213 70% 32%)",
+     "barDark": "hsl(60 24% 8%)",
+     "barAccent": "hsl(48 82% 40%)"
+    }
+   },
+   {
+    "id": 104668,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/104668/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(66 21% 13%)",
+     "accentDark": "hsl(48 76% 65%)",
+     "panelLight": "hsl(53 25% 80%)",
+     "inkLight": "hsl(66 15% 13%)",
+     "accentLight": "hsl(48 76% 42%)",
+     "galleryDark": "hsl(216 50% 10%)",
+     "galleryAccentDark": "hsl(216 70% 68%)",
+     "galleryLight": "hsl(213 55% 78%)",
+     "galleryInk": "hsl(213 30% 13%)",
+     "galleryAccent": "hsl(213 70% 32%)",
+     "barDark": "hsl(66 21% 8%)",
+     "barAccent": "hsl(48 76% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-12-20",
@@ -3645,7 +6467,27 @@
    "galleryAccent": "hsl(186 48% 32%)",
    "barDark": "hsl(168 25% 8%)",
    "barAccent": "hsl(188 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105624/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(168 28% 13%)",
+     "accentDark": "hsl(188 55% 64%)",
+     "panelLight": "hsl(180 22% 80%)",
+     "inkLight": "hsl(168 15% 13%)",
+     "accentLight": "hsl(188 50% 42%)",
+     "galleryDark": "hsl(155 28% 13%)",
+     "galleryAccentDark": "hsl(155 43% 68%)",
+     "galleryLight": "hsl(186 33% 78%)",
+     "galleryInk": "hsl(186 30% 13%)",
+     "galleryAccent": "hsl(186 48% 32%)",
+     "barDark": "hsl(168 25% 8%)",
+     "barAccent": "hsl(188 55% 40%)"
+    },
+    "official": true
+   }
+  ]
  },
  {
   "date": "2026-12-21",
@@ -3716,7 +6558,27 @@
    "galleryAccent": "hsl(44 30% 32%)",
    "barDark": "hsl(29 22% 8%)",
    "barAccent": "hsl(29 55% 37%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/98425/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(29 22% 13%)",
+     "accentDark": "hsl(29 55% 60%)",
+     "panelLight": "hsl(28 25% 80%)",
+     "inkLight": "hsl(29 15% 13%)",
+     "accentLight": "hsl(29 50% 37%)",
+     "galleryDark": "hsl(101 14% 7%)",
+     "galleryAccentDark": "hsl(101 30% 68%)",
+     "galleryLight": "hsl(44 4% 80%)",
+     "galleryInk": "hsl(44 4% 13%)",
+     "galleryAccent": "hsl(44 30% 32%)",
+     "barDark": "hsl(29 22% 8%)",
+     "barAccent": "hsl(29 55% 37%)"
+    },
+    "official": true
+   }
+  ]
  },
  {
   "date": "2026-12-22",
@@ -3796,7 +6658,99 @@
    "galleryAccent": "hsl(33 38% 32%)",
    "barDark": "hsl(46 25% 8%)",
    "barAccent": "hsl(32 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/113699/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(46 29% 13%)",
+     "accentDark": "hsl(32 55% 60%)",
+     "panelLight": "hsl(33 25% 80%)",
+     "inkLight": "hsl(46 15% 13%)",
+     "accentLight": "hsl(32 50% 42%)",
+     "galleryDark": "hsl(33 50% 8%)",
+     "galleryAccentDark": "hsl(33 70% 68%)",
+     "galleryLight": "hsl(33 23% 78%)",
+     "galleryInk": "hsl(33 23% 13%)",
+     "galleryAccent": "hsl(33 38% 32%)",
+     "barDark": "hsl(46 25% 8%)",
+     "barAccent": "hsl(32 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 93412,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/93412/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(354 30% 13%)",
+     "accentDark": "hsl(356 70% 60%)",
+     "panelLight": "hsl(356 25% 80%)",
+     "inkLight": "hsl(354 15% 13%)",
+     "accentLight": "hsl(356 70% 36%)",
+     "galleryDark": "hsl(354 50% 20%)",
+     "galleryAccentDark": "hsl(354 70% 68%)",
+     "galleryLight": "hsl(356 55% 78%)",
+     "galleryInk": "hsl(356 30% 13%)",
+     "galleryAccent": "hsl(356 70% 32%)",
+     "barDark": "hsl(354 25% 8%)",
+     "barAccent": "hsl(356 70% 36%)"
+    }
+   },
+   {
+    "id": 93409,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/93409/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(359 30% 13%)",
+     "accentDark": "hsl(356 75% 60%)",
+     "panelLight": "hsl(356 25% 80%)",
+     "inkLight": "hsl(359 15% 13%)",
+     "accentLight": "hsl(356 75% 32%)",
+     "galleryDark": "hsl(358 50% 20%)",
+     "galleryAccentDark": "hsl(358 70% 68%)",
+     "galleryLight": "hsl(357 55% 78%)",
+     "galleryInk": "hsl(357 30% 13%)",
+     "galleryAccent": "hsl(357 70% 32%)",
+     "barDark": "hsl(359 25% 8%)",
+     "barAccent": "hsl(356 75% 32%)"
+    }
+   },
+   {
+    "id": 79357,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/79357/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(9 30% 13%)",
+     "accentDark": "hsl(7 70% 60%)",
+     "panelLight": "hsl(180 0% 80%)",
+     "inkLight": "hsl(9 15% 13%)",
+     "accentLight": "hsl(7 70% 42%)",
+     "galleryDark": "hsl(284 4% 7%)",
+     "galleryAccentDark": "hsl(284 30% 68%)",
+     "galleryLight": "hsl(16 17% 78%)",
+     "galleryInk": "hsl(16 17% 13%)",
+     "galleryAccent": "hsl(16 32% 32%)",
+     "barDark": "hsl(9 25% 8%)",
+     "barAccent": "hsl(7 70% 40%)"
+    }
+   },
+   {
+    "id": 78271,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/78271/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(5 6% 13%)",
+     "accentDark": "hsl(184 55% 60%)",
+     "panelLight": "hsl(186 25% 80%)",
+     "inkLight": "hsl(5 6% 13%)",
+     "accentLight": "hsl(184 50% 42%)",
+     "galleryDark": "hsl(7 4% 20%)",
+     "galleryAccentDark": "hsl(7 30% 68%)",
+     "galleryLight": "hsl(183 25% 78%)",
+     "galleryInk": "hsl(183 25% 13%)",
+     "galleryAccent": "hsl(183 40% 32%)",
+     "barDark": "hsl(5 6% 8%)",
+     "barAccent": "hsl(184 55% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-12-23",
@@ -3869,7 +6823,153 @@
    "galleryAccent": "hsl(214 60% 32%)",
    "barDark": "hsl(178 21% 8%)",
    "barAccent": "hsl(210 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105628/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(178 21% 13%)",
+     "accentDark": "hsl(210 55% 67%)",
+     "panelLight": "hsl(203 18% 80%)",
+     "inkLight": "hsl(178 15% 13%)",
+     "accentLight": "hsl(210 50% 42%)",
+     "galleryDark": "hsl(155 28% 13%)",
+     "galleryAccentDark": "hsl(155 43% 68%)",
+     "galleryLight": "hsl(214 45% 78%)",
+     "galleryInk": "hsl(214 30% 13%)",
+     "galleryAccent": "hsl(214 60% 32%)",
+     "barDark": "hsl(178 21% 8%)",
+     "barAccent": "hsl(210 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 105168,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105168/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(8 30% 13%)",
+     "accentDark": "hsl(0 98% 60%)",
+     "panelLight": "hsl(0 25% 80%)",
+     "inkLight": "hsl(8 15% 13%)",
+     "accentLight": "hsl(0 98% 42%)",
+     "galleryDark": "hsl(0 50% 20%)",
+     "galleryAccentDark": "hsl(0 70% 68%)",
+     "galleryLight": "hsl(6 55% 78%)",
+     "galleryInk": "hsl(6 30% 13%)",
+     "galleryAccent": "hsl(6 70% 32%)",
+     "barDark": "hsl(8 25% 8%)",
+     "barAccent": "hsl(0 98% 40%)"
+    }
+   },
+   {
+    "id": 105131,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105131/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(197 30% 13%)",
+     "accentDark": "hsl(355 90% 60%)",
+     "panelLight": "hsl(44 25% 80%)",
+     "inkLight": "hsl(197 15% 13%)",
+     "accentLight": "hsl(355 90% 42%)",
+     "galleryDark": "hsl(356 50% 20%)",
+     "galleryAccentDark": "hsl(356 70% 68%)",
+     "galleryLight": "hsl(37 55% 82%)",
+     "galleryInk": "hsl(37 30% 13%)",
+     "galleryAccent": "hsl(37 70% 32%)",
+     "barDark": "hsl(197 25% 8%)",
+     "barAccent": "hsl(355 90% 40%)"
+    }
+   },
+   {
+    "id": 105130,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105130/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(204 30% 13%)",
+     "accentDark": "hsl(41 65% 61%)",
+     "panelLight": "hsl(39 25% 80%)",
+     "inkLight": "hsl(204 15% 13%)",
+     "accentLight": "hsl(41 65% 42%)",
+     "galleryDark": "hsl(215 50% 9%)",
+     "galleryAccentDark": "hsl(215 70% 68%)",
+     "galleryLight": "hsl(202 8% 78%)",
+     "galleryInk": "hsl(202 8% 13%)",
+     "galleryAccent": "hsl(202 30% 32%)",
+     "barDark": "hsl(204 25% 8%)",
+     "barAccent": "hsl(41 65% 40%)"
+    }
+   },
+   {
+    "id": 105129,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105129/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(143 30% 13%)",
+     "accentDark": "hsl(55 59% 60%)",
+     "panelLight": "hsl(121 24% 80%)",
+     "inkLight": "hsl(143 15% 13%)",
+     "accentLight": "hsl(55 59% 42%)",
+     "galleryDark": "hsl(146 50% 20%)",
+     "galleryAccentDark": "hsl(146 70% 68%)",
+     "galleryLight": "hsl(204 52% 82%)",
+     "galleryInk": "hsl(204 30% 13%)",
+     "galleryAccent": "hsl(204 67% 32%)",
+     "barDark": "hsl(143 25% 8%)",
+     "barAccent": "hsl(55 59% 40%)"
+    }
+   },
+   {
+    "id": 105128,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105128/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(193 29% 13%)",
+     "accentDark": "hsl(39 68% 62%)",
+     "panelLight": "hsl(202 25% 80%)",
+     "inkLight": "hsl(193 15% 13%)",
+     "accentLight": "hsl(39 68% 42%)",
+     "galleryDark": "hsl(199 40% 20%)",
+     "galleryAccentDark": "hsl(199 55% 68%)",
+     "galleryLight": "hsl(40 55% 85%)",
+     "galleryInk": "hsl(40 30% 13%)",
+     "galleryAccent": "hsl(40 70% 32%)",
+     "barDark": "hsl(193 25% 8%)",
+     "barAccent": "hsl(39 68% 40%)"
+    }
+   },
+   {
+    "id": 105126,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105126/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(8 30% 13%)",
+     "accentDark": "hsl(0 98% 60%)",
+     "panelLight": "hsl(0 25% 80%)",
+     "inkLight": "hsl(8 15% 13%)",
+     "accentLight": "hsl(0 98% 42%)",
+     "galleryDark": "hsl(0 50% 20%)",
+     "galleryAccentDark": "hsl(0 70% 68%)",
+     "galleryLight": "hsl(6 55% 78%)",
+     "galleryInk": "hsl(6 30% 13%)",
+     "galleryAccent": "hsl(6 70% 32%)",
+     "barDark": "hsl(8 25% 8%)",
+     "barAccent": "hsl(0 98% 40%)"
+    }
+   },
+   {
+    "id": 93418,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/93418/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(143 24% 13%)",
+     "accentDark": "hsl(48 70% 60%)",
+     "panelLight": "hsl(180 25% 80%)",
+     "inkLight": "hsl(143 15% 13%)",
+     "accentLight": "hsl(48 70% 42%)",
+     "galleryDark": "hsl(85 11% 20%)",
+     "galleryAccentDark": "hsl(85 30% 68%)",
+     "galleryLight": "hsl(43 41% 80%)",
+     "galleryInk": "hsl(43 30% 13%)",
+     "galleryAccent": "hsl(43 56% 32%)",
+     "barDark": "hsl(143 24% 8%)",
+     "barAccent": "hsl(48 70% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-12-24",
@@ -3956,7 +7056,153 @@
    "galleryAccent": "hsl(26 60% 32%)",
    "barDark": "hsl(27 25% 8%)",
    "barAccent": "hsl(27 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/113700/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(27 30% 13%)",
+     "accentDark": "hsl(27 55% 63%)",
+     "panelLight": "hsl(26 22% 80%)",
+     "inkLight": "hsl(27 15% 13%)",
+     "accentLight": "hsl(27 50% 42%)",
+     "galleryDark": "hsl(29 23% 20%)",
+     "galleryAccentDark": "hsl(29 38% 68%)",
+     "galleryLight": "hsl(26 45% 78%)",
+     "galleryInk": "hsl(26 30% 13%)",
+     "galleryAccent": "hsl(26 60% 32%)",
+     "barDark": "hsl(27 25% 8%)",
+     "barAccent": "hsl(27 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 105168,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105168/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(8 30% 13%)",
+     "accentDark": "hsl(0 98% 60%)",
+     "panelLight": "hsl(0 25% 80%)",
+     "inkLight": "hsl(8 15% 13%)",
+     "accentLight": "hsl(0 98% 42%)",
+     "galleryDark": "hsl(0 50% 20%)",
+     "galleryAccentDark": "hsl(0 70% 68%)",
+     "galleryLight": "hsl(6 55% 78%)",
+     "galleryInk": "hsl(6 30% 13%)",
+     "galleryAccent": "hsl(6 70% 32%)",
+     "barDark": "hsl(8 25% 8%)",
+     "barAccent": "hsl(0 98% 40%)"
+    }
+   },
+   {
+    "id": 105131,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105131/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(197 30% 13%)",
+     "accentDark": "hsl(355 90% 60%)",
+     "panelLight": "hsl(44 25% 80%)",
+     "inkLight": "hsl(197 15% 13%)",
+     "accentLight": "hsl(355 90% 42%)",
+     "galleryDark": "hsl(356 50% 20%)",
+     "galleryAccentDark": "hsl(356 70% 68%)",
+     "galleryLight": "hsl(37 55% 82%)",
+     "galleryInk": "hsl(37 30% 13%)",
+     "galleryAccent": "hsl(37 70% 32%)",
+     "barDark": "hsl(197 25% 8%)",
+     "barAccent": "hsl(355 90% 40%)"
+    }
+   },
+   {
+    "id": 105130,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105130/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(204 30% 13%)",
+     "accentDark": "hsl(41 65% 61%)",
+     "panelLight": "hsl(39 25% 80%)",
+     "inkLight": "hsl(204 15% 13%)",
+     "accentLight": "hsl(41 65% 42%)",
+     "galleryDark": "hsl(215 50% 9%)",
+     "galleryAccentDark": "hsl(215 70% 68%)",
+     "galleryLight": "hsl(202 8% 78%)",
+     "galleryInk": "hsl(202 8% 13%)",
+     "galleryAccent": "hsl(202 30% 32%)",
+     "barDark": "hsl(204 25% 8%)",
+     "barAccent": "hsl(41 65% 40%)"
+    }
+   },
+   {
+    "id": 105129,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105129/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(143 30% 13%)",
+     "accentDark": "hsl(55 59% 60%)",
+     "panelLight": "hsl(121 24% 80%)",
+     "inkLight": "hsl(143 15% 13%)",
+     "accentLight": "hsl(55 59% 42%)",
+     "galleryDark": "hsl(146 50% 20%)",
+     "galleryAccentDark": "hsl(146 70% 68%)",
+     "galleryLight": "hsl(204 52% 82%)",
+     "galleryInk": "hsl(204 30% 13%)",
+     "galleryAccent": "hsl(204 67% 32%)",
+     "barDark": "hsl(143 25% 8%)",
+     "barAccent": "hsl(55 59% 40%)"
+    }
+   },
+   {
+    "id": 105128,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105128/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(193 29% 13%)",
+     "accentDark": "hsl(39 68% 62%)",
+     "panelLight": "hsl(202 25% 80%)",
+     "inkLight": "hsl(193 15% 13%)",
+     "accentLight": "hsl(39 68% 42%)",
+     "galleryDark": "hsl(199 40% 20%)",
+     "galleryAccentDark": "hsl(199 55% 68%)",
+     "galleryLight": "hsl(40 55% 85%)",
+     "galleryInk": "hsl(40 30% 13%)",
+     "galleryAccent": "hsl(40 70% 32%)",
+     "barDark": "hsl(193 25% 8%)",
+     "barAccent": "hsl(39 68% 40%)"
+    }
+   },
+   {
+    "id": 105126,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105126/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(8 30% 13%)",
+     "accentDark": "hsl(0 98% 60%)",
+     "panelLight": "hsl(0 25% 80%)",
+     "inkLight": "hsl(8 15% 13%)",
+     "accentLight": "hsl(0 98% 42%)",
+     "galleryDark": "hsl(0 50% 20%)",
+     "galleryAccentDark": "hsl(0 70% 68%)",
+     "galleryLight": "hsl(6 55% 78%)",
+     "galleryInk": "hsl(6 30% 13%)",
+     "galleryAccent": "hsl(6 70% 32%)",
+     "barDark": "hsl(8 25% 8%)",
+     "barAccent": "hsl(0 98% 40%)"
+    }
+   },
+   {
+    "id": 93418,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/93418/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(143 24% 13%)",
+     "accentDark": "hsl(48 70% 60%)",
+     "panelLight": "hsl(180 25% 80%)",
+     "inkLight": "hsl(143 15% 13%)",
+     "accentLight": "hsl(48 70% 42%)",
+     "galleryDark": "hsl(85 11% 20%)",
+     "galleryAccentDark": "hsl(85 30% 68%)",
+     "galleryLight": "hsl(43 41% 80%)",
+     "galleryInk": "hsl(43 30% 13%)",
+     "galleryAccent": "hsl(43 56% 32%)",
+     "barDark": "hsl(143 24% 8%)",
+     "barAccent": "hsl(48 70% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-12-25",
@@ -4057,7 +7303,135 @@
    "galleryAccent": "hsl(146 42% 32%)",
    "barDark": "hsl(147 25% 8%)",
    "barAccent": "hsl(144 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/85470/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(147 30% 13%)",
+     "accentDark": "hsl(144 55% 60%)",
+     "panelLight": "hsl(144 25% 80%)",
+     "inkLight": "hsl(147 15% 13%)",
+     "accentLight": "hsl(144 50% 42%)",
+     "galleryDark": "hsl(145 26% 9%)",
+     "galleryAccentDark": "hsl(145 41% 68%)",
+     "galleryLight": "hsl(146 27% 78%)",
+     "galleryInk": "hsl(146 27% 13%)",
+     "galleryAccent": "hsl(146 42% 32%)",
+     "barDark": "hsl(147 25% 8%)",
+     "barAccent": "hsl(144 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 105113,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/105113/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(240 23% 13%)",
+     "accentDark": "hsl(242 56% 69%)",
+     "panelLight": "hsl(240 22% 80%)",
+     "inkLight": "hsl(240 15% 13%)",
+     "accentLight": "hsl(242 56% 42%)",
+     "galleryDark": "hsl(240 50% 20%)",
+     "galleryAccentDark": "hsl(240 70% 68%)",
+     "galleryLight": "hsl(241 55% 90%)",
+     "galleryInk": "hsl(241 30% 13%)",
+     "galleryAccent": "hsl(241 70% 32%)",
+     "barDark": "hsl(240 23% 8%)",
+     "barAccent": "hsl(242 56% 40%)"
+    }
+   },
+   {
+    "id": 93392,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/93392/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(192 30% 13%)",
+     "accentDark": "hsl(48 55% 60%)",
+     "panelLight": "hsl(46 19% 80%)",
+     "inkLight": "hsl(192 15% 13%)",
+     "accentLight": "hsl(48 50% 42%)",
+     "galleryDark": "hsl(28 11% 20%)",
+     "galleryAccentDark": "hsl(28 30% 68%)",
+     "galleryLight": "hsl(51 18% 78%)",
+     "galleryInk": "hsl(51 18% 13%)",
+     "galleryAccent": "hsl(51 33% 32%)",
+     "barDark": "hsl(192 25% 8%)",
+     "barAccent": "hsl(48 55% 40%)"
+    }
+   },
+   {
+    "id": 93390,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/93390/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(232 30% 13%)",
+     "accentDark": "hsl(232 72% 60%)",
+     "panelLight": "hsl(210 25% 80%)",
+     "inkLight": "hsl(232 15% 13%)",
+     "accentLight": "hsl(232 72% 42%)",
+     "galleryDark": "hsl(232 50% 20%)",
+     "galleryAccentDark": "hsl(232 70% 68%)",
+     "galleryLight": "hsl(210 34% 78%)",
+     "galleryInk": "hsl(210 30% 13%)",
+     "galleryAccent": "hsl(210 49% 32%)",
+     "barDark": "hsl(232 25% 8%)",
+     "barAccent": "hsl(232 72% 40%)"
+    }
+   },
+   {
+    "id": 85477,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/85477/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(147 30% 13%)",
+     "accentDark": "hsl(144 55% 60%)",
+     "panelLight": "hsl(144 25% 80%)",
+     "inkLight": "hsl(147 15% 13%)",
+     "accentLight": "hsl(144 50% 42%)",
+     "galleryDark": "hsl(145 26% 9%)",
+     "galleryAccentDark": "hsl(145 41% 68%)",
+     "galleryLight": "hsl(146 27% 78%)",
+     "galleryInk": "hsl(146 27% 13%)",
+     "galleryAccent": "hsl(146 42% 32%)",
+     "barDark": "hsl(147 25% 8%)",
+     "barAccent": "hsl(144 55% 40%)"
+    }
+   },
+   {
+    "id": 85476,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/85476/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(147 30% 13%)",
+     "accentDark": "hsl(144 55% 60%)",
+     "panelLight": "hsl(144 25% 80%)",
+     "inkLight": "hsl(147 15% 13%)",
+     "accentLight": "hsl(144 50% 42%)",
+     "galleryDark": "hsl(145 26% 9%)",
+     "galleryAccentDark": "hsl(145 41% 68%)",
+     "galleryLight": "hsl(146 27% 78%)",
+     "galleryInk": "hsl(146 27% 13%)",
+     "galleryAccent": "hsl(146 42% 32%)",
+     "barDark": "hsl(147 25% 8%)",
+     "barAccent": "hsl(144 55% 40%)"
+    }
+   },
+   {
+    "id": 67855,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/67855/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(191 21% 13%)",
+     "accentDark": "hsl(210 55% 60%)",
+     "panelLight": "hsl(197 12% 80%)",
+     "inkLight": "hsl(191 15% 13%)",
+     "accentLight": "hsl(210 50% 42%)",
+     "galleryDark": "hsl(181 11% 17%)",
+     "galleryAccentDark": "hsl(181 30% 68%)",
+     "galleryLight": "hsl(205 15% 78%)",
+     "galleryInk": "hsl(205 15% 13%)",
+     "galleryAccent": "hsl(205 30% 32%)",
+     "barDark": "hsl(191 21% 8%)",
+     "barAccent": "hsl(210 55% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-12-26",
@@ -4144,7 +7518,63 @@
    "galleryAccent": "hsl(210 30% 32%)",
    "barDark": "hsl(216 25% 8%)",
    "barAccent": "hsl(204 56% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/91356/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(216 28% 13%)",
+     "accentDark": "hsl(204 56% 60%)",
+     "panelLight": "hsl(218 9% 80%)",
+     "inkLight": "hsl(216 15% 13%)",
+     "accentLight": "hsl(204 56% 42%)",
+     "galleryDark": "hsl(202 41% 7%)",
+     "galleryAccentDark": "hsl(202 56% 68%)",
+     "galleryLight": "hsl(210 5% 78%)",
+     "galleryInk": "hsl(210 5% 13%)",
+     "galleryAccent": "hsl(210 30% 32%)",
+     "barDark": "hsl(216 25% 8%)",
+     "barAccent": "hsl(204 56% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 58149,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/58149/720x1280.jpg",
+    "theme": {
+     "panelDark": "hsl(221 30% 13%)",
+     "accentDark": "hsl(51 96% 60%)",
+     "panelLight": "hsl(329 25% 80%)",
+     "inkLight": "hsl(221 15% 13%)",
+     "accentLight": "hsl(51 96% 42%)",
+     "galleryDark": "hsl(224 35% 20%)",
+     "galleryAccentDark": "hsl(224 50% 68%)",
+     "galleryLight": "hsl(41 46% 78%)",
+     "galleryInk": "hsl(41 30% 13%)",
+     "galleryAccent": "hsl(41 61% 32%)",
+     "barDark": "hsl(221 25% 8%)",
+     "barAccent": "hsl(51 96% 40%)"
+    }
+   },
+   {
+    "id": 56485,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/56485/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(29 23% 13%)",
+     "accentDark": "hsl(34 55% 60%)",
+     "panelLight": "hsl(30 3% 80%)",
+     "inkLight": "hsl(29 15% 13%)",
+     "accentLight": "hsl(34 50% 32%)",
+     "galleryDark": "hsl(24 19% 10%)",
+     "galleryAccentDark": "hsl(24 34% 68%)",
+     "galleryLight": "hsl(31 18% 78%)",
+     "galleryInk": "hsl(31 18% 13%)",
+     "galleryAccent": "hsl(31 33% 32%)",
+     "barDark": "hsl(29 23% 8%)",
+     "barAccent": "hsl(34 55% 32%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-12-27",
@@ -4231,7 +7661,63 @@
    "galleryAccent": "hsl(148 59% 32%)",
    "barDark": "hsl(56 25% 8%)",
    "barAccent": "hsl(41 59% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/69982/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(56 30% 13%)",
+     "accentDark": "hsl(41 59% 60%)",
+     "panelLight": "hsl(40 25% 80%)",
+     "inkLight": "hsl(56 15% 13%)",
+     "accentLight": "hsl(41 59% 42%)",
+     "galleryDark": "hsl(100 9% 20%)",
+     "galleryAccentDark": "hsl(100 30% 68%)",
+     "galleryLight": "hsl(148 44% 78%)",
+     "galleryInk": "hsl(148 30% 13%)",
+     "galleryAccent": "hsl(148 59% 32%)",
+     "barDark": "hsl(56 25% 8%)",
+     "barAccent": "hsl(41 59% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 95598,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/95598/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(0 30% 13%)",
+     "accentDark": "hsl(13 55% 60%)",
+     "panelLight": "hsl(24 21% 80%)",
+     "inkLight": "hsl(0 15% 13%)",
+     "accentLight": "hsl(13 50% 42%)",
+     "galleryDark": "hsl(39 4% 16%)",
+     "galleryAccentDark": "hsl(39 30% 68%)",
+     "galleryLight": "hsl(25 29% 78%)",
+     "galleryInk": "hsl(25 29% 13%)",
+     "galleryAccent": "hsl(25 44% 32%)",
+     "barDark": "hsl(0 25% 8%)",
+     "barAccent": "hsl(13 55% 40%)"
+    }
+   },
+   {
+    "id": 72912,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/72912/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(0 0% 13%)",
+     "accentDark": "hsl(0 55% 60%)",
+     "panelLight": "hsl(0 0% 80%)",
+     "inkLight": "hsl(0 0% 13%)",
+     "accentLight": "hsl(0 50% 42%)",
+     "galleryDark": "hsl(0 0% 9%)",
+     "galleryAccentDark": "hsl(0 30% 68%)",
+     "galleryLight": "hsl(0 0% 78%)",
+     "galleryInk": "hsl(0 0% 13%)",
+     "galleryAccent": "hsl(0 30% 32%)",
+     "barDark": "hsl(0 0% 8%)",
+     "barAccent": "hsl(0 55% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-12-28",
@@ -4304,7 +7790,63 @@
    "galleryAccent": "hsl(29 55% 32%)",
    "barDark": "hsl(30 25% 8%)",
    "barAccent": "hsl(32 92% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/89276/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(30 30% 13%)",
+     "accentDark": "hsl(32 92% 69%)",
+     "panelLight": "hsl(32 25% 80%)",
+     "inkLight": "hsl(30 15% 13%)",
+     "accentLight": "hsl(32 92% 42%)",
+     "galleryDark": "hsl(28 39% 17%)",
+     "galleryAccentDark": "hsl(28 54% 68%)",
+     "galleryLight": "hsl(29 40% 78%)",
+     "galleryInk": "hsl(29 30% 13%)",
+     "galleryAccent": "hsl(29 55% 32%)",
+     "barDark": "hsl(30 25% 8%)",
+     "barAccent": "hsl(32 92% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 112982,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/112982/2600x4600.jpg",
+    "theme": {
+     "panelDark": "hsl(13 23% 13%)",
+     "accentDark": "hsl(217 95% 60%)",
+     "panelLight": "hsl(215 25% 80%)",
+     "inkLight": "hsl(13 15% 13%)",
+     "accentLight": "hsl(217 95% 34%)",
+     "galleryDark": "hsl(218 50% 20%)",
+     "galleryAccentDark": "hsl(218 70% 68%)",
+     "galleryLight": "hsl(38 45% 78%)",
+     "galleryInk": "hsl(38 30% 13%)",
+     "galleryAccent": "hsl(38 60% 32%)",
+     "barDark": "hsl(13 23% 8%)",
+     "barAccent": "hsl(217 95% 34%)"
+    }
+   },
+   {
+    "id": 77609,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/77609/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(49 30% 13%)",
+     "accentDark": "hsl(50 98% 60%)",
+     "panelLight": "hsl(187 25% 80%)",
+     "inkLight": "hsl(49 15% 13%)",
+     "accentLight": "hsl(50 98% 42%)",
+     "galleryDark": "hsl(44 50% 20%)",
+     "galleryAccentDark": "hsl(44 70% 68%)",
+     "galleryLight": "hsl(30 55% 89%)",
+     "galleryInk": "hsl(30 30% 13%)",
+     "galleryAccent": "hsl(30 70% 32%)",
+     "barDark": "hsl(49 25% 8%)",
+     "barAccent": "hsl(50 98% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-12-29",
@@ -4377,7 +7919,99 @@
    "galleryAccent": "hsl(212 30% 32%)",
    "barDark": "hsl(48 25% 8%)",
    "barAccent": "hsl(33 58% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/104874/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(48 25% 13%)",
+     "accentDark": "hsl(33 58% 60%)",
+     "panelLight": "hsl(31 25% 80%)",
+     "inkLight": "hsl(48 15% 13%)",
+     "accentLight": "hsl(33 58% 42%)",
+     "galleryDark": "hsl(31 38% 20%)",
+     "galleryAccentDark": "hsl(31 53% 68%)",
+     "galleryLight": "hsl(212 1% 80%)",
+     "galleryInk": "hsl(212 1% 13%)",
+     "galleryAccent": "hsl(212 30% 32%)",
+     "barDark": "hsl(48 25% 8%)",
+     "barAccent": "hsl(33 58% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 104689,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/104689/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(44 30% 13%)",
+     "accentDark": "hsl(44 97% 60%)",
+     "panelLight": "hsl(44 25% 80%)",
+     "inkLight": "hsl(44 15% 13%)",
+     "accentLight": "hsl(44 97% 42%)",
+     "galleryDark": "hsl(43 50% 20%)",
+     "galleryAccentDark": "hsl(43 70% 68%)",
+     "galleryLight": "hsl(49 55% 78%)",
+     "galleryInk": "hsl(49 30% 13%)",
+     "galleryAccent": "hsl(49 70% 32%)",
+     "barDark": "hsl(44 25% 8%)",
+     "barAccent": "hsl(44 97% 40%)"
+    }
+   },
+   {
+    "id": 104669,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/104669/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(48 30% 13%)",
+     "accentDark": "hsl(48 97% 60%)",
+     "panelLight": "hsl(48 25% 80%)",
+     "inkLight": "hsl(48 15% 13%)",
+     "accentLight": "hsl(48 97% 42%)",
+     "galleryDark": "hsl(35 50% 20%)",
+     "galleryAccentDark": "hsl(35 70% 68%)",
+     "galleryLight": "hsl(49 55% 78%)",
+     "galleryInk": "hsl(49 30% 13%)",
+     "galleryAccent": "hsl(49 70% 32%)",
+     "barDark": "hsl(48 25% 8%)",
+     "barAccent": "hsl(48 97% 40%)"
+    }
+   },
+   {
+    "id": 73853,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/73853/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(116 10% 13%)",
+     "accentDark": "hsl(349 55% 60%)",
+     "panelLight": "hsl(352 25% 80%)",
+     "inkLight": "hsl(116 10% 13%)",
+     "accentLight": "hsl(349 50% 36%)",
+     "galleryDark": "hsl(51 6% 20%)",
+     "galleryAccentDark": "hsl(51 30% 68%)",
+     "galleryLight": "hsl(43 8% 78%)",
+     "galleryInk": "hsl(43 8% 13%)",
+     "galleryAccent": "hsl(43 30% 32%)",
+     "barDark": "hsl(116 10% 8%)",
+     "barAccent": "hsl(349 55% 36%)"
+    }
+   },
+   {
+    "id": 72514,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/72514/1100x1956.jpg",
+    "theme": {
+     "panelDark": "hsl(120 6% 13%)",
+     "accentDark": "hsl(57 73% 60%)",
+     "panelLight": "hsl(59 24% 80%)",
+     "inkLight": "hsl(120 6% 13%)",
+     "accentLight": "hsl(57 73% 42%)",
+     "galleryDark": "hsl(121 4% 16%)",
+     "galleryAccentDark": "hsl(121 30% 68%)",
+     "galleryLight": "hsl(59 4% 90%)",
+     "galleryInk": "hsl(59 4% 13%)",
+     "galleryAccent": "hsl(59 30% 32%)",
+     "barDark": "hsl(120 6% 8%)",
+     "barAccent": "hsl(57 73% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2026-12-30",
@@ -4450,7 +8084,27 @@
    "galleryAccent": "hsl(32 37% 32%)",
    "barDark": "hsl(31 25% 8%)",
    "barAccent": "hsl(32 55% 32%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/102963/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(31 30% 13%)",
+     "accentDark": "hsl(32 55% 60%)",
+     "panelLight": "hsl(27 25% 80%)",
+     "inkLight": "hsl(31 15% 13%)",
+     "accentLight": "hsl(32 50% 32%)",
+     "galleryDark": "hsl(85 1% 7%)",
+     "galleryAccentDark": "hsl(85 30% 68%)",
+     "galleryLight": "hsl(32 22% 78%)",
+     "galleryInk": "hsl(32 22% 13%)",
+     "galleryAccent": "hsl(32 37% 32%)",
+     "barDark": "hsl(31 25% 8%)",
+     "barAccent": "hsl(32 55% 32%)"
+    },
+    "official": true
+   }
+  ]
  },
  {
   "date": "2026-12-31",
@@ -4544,7 +8198,153 @@
    "galleryAccent": "hsl(140 55% 32%)",
    "barDark": "hsl(161 25% 8%)",
    "barAccent": "hsl(161 56% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/86026/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(161 30% 13%)",
+     "accentDark": "hsl(161 56% 69%)",
+     "panelLight": "hsl(141 25% 80%)",
+     "inkLight": "hsl(161 15% 13%)",
+     "accentLight": "hsl(161 56% 42%)",
+     "galleryDark": "hsl(123 25% 20%)",
+     "galleryAccentDark": "hsl(123 40% 68%)",
+     "galleryLight": "hsl(140 40% 78%)",
+     "galleryInk": "hsl(140 30% 13%)",
+     "galleryAccent": "hsl(140 55% 32%)",
+     "barDark": "hsl(161 25% 8%)",
+     "barAccent": "hsl(161 56% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 101678,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/101678/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(207 7% 13%)",
+     "accentDark": "hsl(29 75% 60%)",
+     "panelLight": "hsl(36 25% 80%)",
+     "inkLight": "hsl(207 7% 13%)",
+     "accentLight": "hsl(29 75% 42%)",
+     "galleryDark": "hsl(26 50% 20%)",
+     "galleryAccentDark": "hsl(26 66% 68%)",
+     "galleryLight": "hsl(57 55% 85%)",
+     "galleryInk": "hsl(57 30% 13%)",
+     "galleryAccent": "hsl(57 70% 32%)",
+     "barDark": "hsl(207 7% 8%)",
+     "barAccent": "hsl(29 75% 40%)"
+    }
+   },
+   {
+    "id": 96325,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/96325/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(9 22% 13%)",
+     "accentDark": "hsl(54 98% 60%)",
+     "panelLight": "hsl(15 25% 80%)",
+     "inkLight": "hsl(9 15% 13%)",
+     "accentLight": "hsl(54 98% 42%)",
+     "galleryDark": "hsl(223 45% 14%)",
+     "galleryAccentDark": "hsl(223 60% 68%)",
+     "galleryLight": "hsl(53 55% 78%)",
+     "galleryInk": "hsl(53 30% 13%)",
+     "galleryAccent": "hsl(53 70% 32%)",
+     "barDark": "hsl(9 22% 8%)",
+     "barAccent": "hsl(54 98% 40%)"
+    }
+   },
+   {
+    "id": 86029,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/86029/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(161 30% 13%)",
+     "accentDark": "hsl(161 56% 69%)",
+     "panelLight": "hsl(141 25% 80%)",
+     "inkLight": "hsl(161 15% 13%)",
+     "accentLight": "hsl(161 56% 42%)",
+     "galleryDark": "hsl(123 25% 20%)",
+     "galleryAccentDark": "hsl(123 40% 68%)",
+     "galleryLight": "hsl(140 40% 78%)",
+     "galleryInk": "hsl(140 30% 13%)",
+     "galleryAccent": "hsl(140 55% 32%)",
+     "barDark": "hsl(161 25% 8%)",
+     "barAccent": "hsl(161 56% 40%)"
+    }
+   },
+   {
+    "id": 78256,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/78256/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(198 21% 13%)",
+     "accentDark": "hsl(1 69% 60%)",
+     "panelLight": "hsl(340 25% 80%)",
+     "inkLight": "hsl(198 15% 13%)",
+     "accentLight": "hsl(1 69% 42%)",
+     "galleryDark": "hsl(355 50% 20%)",
+     "galleryAccentDark": "hsl(355 70% 68%)",
+     "galleryLight": "hsl(190 17% 78%)",
+     "galleryInk": "hsl(190 17% 13%)",
+     "galleryAccent": "hsl(190 32% 32%)",
+     "barDark": "hsl(198 21% 8%)",
+     "barAccent": "hsl(1 69% 40%)"
+    }
+   },
+   {
+    "id": 76217,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/76217/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(10 29% 13%)",
+     "accentDark": "hsl(26 55% 60%)",
+     "panelLight": "hsl(23 25% 80%)",
+     "inkLight": "hsl(10 15% 13%)",
+     "accentLight": "hsl(26 50% 41%)",
+     "galleryDark": "hsl(10 8% 9%)",
+     "galleryAccentDark": "hsl(10 30% 68%)",
+     "galleryLight": "hsl(21 12% 78%)",
+     "galleryInk": "hsl(21 12% 13%)",
+     "galleryAccent": "hsl(21 30% 32%)",
+     "barDark": "hsl(10 25% 8%)",
+     "barAccent": "hsl(26 55% 40%)"
+    }
+   },
+   {
+    "id": 69160,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/69160/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(19 27% 13%)",
+     "accentDark": "hsl(23 55% 60%)",
+     "panelLight": "hsl(12 25% 80%)",
+     "inkLight": "hsl(19 15% 13%)",
+     "accentLight": "hsl(23 50% 42%)",
+     "galleryDark": "hsl(28 15% 9%)",
+     "galleryAccentDark": "hsl(28 30% 68%)",
+     "galleryLight": "hsl(20 17% 78%)",
+     "galleryInk": "hsl(20 17% 13%)",
+     "galleryAccent": "hsl(20 32% 32%)",
+     "barDark": "hsl(19 25% 8%)",
+     "barAccent": "hsl(23 55% 40%)"
+    }
+   },
+   {
+    "id": 67868,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/67868/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(206 30% 13%)",
+     "accentDark": "hsl(195 91% 60%)",
+     "panelLight": "hsl(267 25% 80%)",
+     "inkLight": "hsl(206 15% 13%)",
+     "accentLight": "hsl(195 91% 39%)",
+     "galleryDark": "hsl(285 50% 18%)",
+     "galleryAccentDark": "hsl(285 70% 68%)",
+     "galleryLight": "hsl(37 17% 90%)",
+     "galleryInk": "hsl(37 17% 13%)",
+     "galleryAccent": "hsl(37 32% 32%)",
+     "barDark": "hsl(206 25% 8%)",
+     "barAccent": "hsl(195 91% 39%)"
+    }
+   }
+  ]
  },
  {
   "date": "2027-01-01",
@@ -4638,7 +8438,81 @@
    "galleryAccent": "hsl(39 30% 32%)",
    "barDark": "hsl(48 25% 8%)",
    "barAccent": "hsl(60 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/116255/900x1600.jpg",
+    "theme": {
+     "panelDark": "hsl(48 28% 13%)",
+     "accentDark": "hsl(60 55% 60%)",
+     "panelLight": "hsl(35 12% 80%)",
+     "inkLight": "hsl(48 15% 13%)",
+     "accentLight": "hsl(60 50% 42%)",
+     "galleryDark": "hsl(107 26% 11%)",
+     "galleryAccentDark": "hsl(107 41% 68%)",
+     "galleryLight": "hsl(39 6% 78%)",
+     "galleryInk": "hsl(39 6% 13%)",
+     "galleryAccent": "hsl(39 30% 32%)",
+     "barDark": "hsl(48 25% 8%)",
+     "barAccent": "hsl(60 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 86044,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/86044/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(286 30% 13%)",
+     "accentDark": "hsl(352 97% 61%)",
+     "panelLight": "hsl(191 25% 80%)",
+     "inkLight": "hsl(286 15% 13%)",
+     "accentLight": "hsl(352 97% 42%)",
+     "galleryDark": "hsl(317 38% 20%)",
+     "galleryAccentDark": "hsl(317 53% 68%)",
+     "galleryLight": "hsl(356 35% 78%)",
+     "galleryInk": "hsl(356 30% 13%)",
+     "galleryAccent": "hsl(356 50% 32%)",
+     "barDark": "hsl(286 25% 8%)",
+     "barAccent": "hsl(352 97% 40%)"
+    }
+   },
+   {
+    "id": 78257,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/78257/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(200 30% 13%)",
+     "accentDark": "hsl(202 55% 60%)",
+     "panelLight": "hsl(201 25% 80%)",
+     "inkLight": "hsl(200 15% 13%)",
+     "accentLight": "hsl(202 50% 42%)",
+     "galleryDark": "hsl(201 26% 20%)",
+     "galleryAccentDark": "hsl(201 41% 68%)",
+     "galleryLight": "hsl(26 7% 83%)",
+     "galleryInk": "hsl(26 7% 13%)",
+     "galleryAccent": "hsl(26 30% 32%)",
+     "barDark": "hsl(200 25% 8%)",
+     "barAccent": "hsl(202 55% 40%)"
+    }
+   },
+   {
+    "id": 70407,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/70407/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(50 22% 13%)",
+     "accentDark": "hsl(96 83% 60%)",
+     "panelLight": "hsl(209 20% 80%)",
+     "inkLight": "hsl(50 15% 13%)",
+     "accentLight": "hsl(96 83% 42%)",
+     "galleryDark": "hsl(83 10% 7%)",
+     "galleryAccentDark": "hsl(83 30% 68%)",
+     "galleryLight": "hsl(279 2% 81%)",
+     "galleryInk": "hsl(279 2% 13%)",
+     "galleryAccent": "hsl(279 30% 32%)",
+     "barDark": "hsl(50 22% 8%)",
+     "barAccent": "hsl(96 83% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2027-01-02",
@@ -4718,7 +8592,63 @@
    "galleryAccent": "hsl(33 30% 32%)",
    "barDark": "hsl(31 25% 8%)",
    "barAccent": "hsl(34 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/97263/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(31 30% 13%)",
+     "accentDark": "hsl(34 55% 60%)",
+     "panelLight": "hsl(31 9% 80%)",
+     "inkLight": "hsl(31 15% 13%)",
+     "accentLight": "hsl(34 50% 42%)",
+     "galleryDark": "hsl(42 26% 7%)",
+     "galleryAccentDark": "hsl(42 41% 68%)",
+     "galleryLight": "hsl(33 12% 78%)",
+     "galleryInk": "hsl(33 12% 13%)",
+     "galleryAccent": "hsl(33 30% 32%)",
+     "barDark": "hsl(31 25% 8%)",
+     "barAccent": "hsl(34 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 58335,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/58335/720x1280.jpg",
+    "theme": {
+     "panelDark": "hsl(20 21% 13%)",
+     "accentDark": "hsl(41 89% 61%)",
+     "panelLight": "hsl(21 25% 80%)",
+     "inkLight": "hsl(20 15% 13%)",
+     "accentLight": "hsl(41 89% 42%)",
+     "galleryDark": "hsl(22 41% 20%)",
+     "galleryAccentDark": "hsl(22 56% 68%)",
+     "galleryLight": "hsl(40 55% 90%)",
+     "galleryInk": "hsl(40 30% 13%)",
+     "galleryAccent": "hsl(40 70% 32%)",
+     "barDark": "hsl(20 21% 8%)",
+     "barAccent": "hsl(41 89% 40%)"
+    }
+   },
+   {
+    "id": 56480,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/56480/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(204 30% 13%)",
+     "accentDark": "hsl(25 55% 60%)",
+     "panelLight": "hsl(27 25% 80%)",
+     "inkLight": "hsl(204 15% 13%)",
+     "accentLight": "hsl(25 50% 42%)",
+     "galleryDark": "hsl(211 16% 7%)",
+     "galleryAccentDark": "hsl(211 31% 68%)",
+     "galleryLight": "hsl(23 4% 78%)",
+     "galleryInk": "hsl(23 4% 13%)",
+     "galleryAccent": "hsl(23 30% 32%)",
+     "barDark": "hsl(204 25% 8%)",
+     "barAccent": "hsl(25 55% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2027-01-03",
@@ -4791,7 +8721,63 @@
    "galleryAccent": "hsl(180 34% 32%)",
    "barDark": "hsl(25 23% 8%)",
    "barAccent": "hsl(36 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/102584/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(25 23% 13%)",
+     "accentDark": "hsl(36 55% 60%)",
+     "panelLight": "hsl(47 25% 80%)",
+     "inkLight": "hsl(25 15% 13%)",
+     "accentLight": "hsl(36 50% 42%)",
+     "galleryDark": "hsl(24 24% 20%)",
+     "galleryAccentDark": "hsl(24 39% 68%)",
+     "galleryLight": "hsl(180 19% 90%)",
+     "galleryInk": "hsl(180 19% 13%)",
+     "galleryAccent": "hsl(180 34% 32%)",
+     "barDark": "hsl(25 23% 8%)",
+     "barAccent": "hsl(36 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 93395,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/93395/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(303 30% 13%)",
+     "accentDark": "hsl(270 95% 67%)",
+     "panelLight": "hsl(13 25% 80%)",
+     "inkLight": "hsl(303 15% 13%)",
+     "accentLight": "hsl(270 95% 42%)",
+     "galleryDark": "hsl(303 31% 20%)",
+     "galleryAccentDark": "hsl(303 46% 68%)",
+     "galleryLight": "hsl(13 31% 78%)",
+     "galleryInk": "hsl(13 30% 13%)",
+     "galleryAccent": "hsl(13 46% 32%)",
+     "barDark": "hsl(303 25% 8%)",
+     "barAccent": "hsl(270 95% 40%)"
+    }
+   },
+   {
+    "id": 85249,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/85249/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(3 30% 13%)",
+     "accentDark": "hsl(0 75% 60%)",
+     "panelLight": "hsl(22 25% 80%)",
+     "inkLight": "hsl(3 15% 13%)",
+     "accentLight": "hsl(0 75% 42%)",
+     "galleryDark": "hsl(0 0% 7%)",
+     "galleryAccentDark": "hsl(0 30% 68%)",
+     "galleryLight": "hsl(340 42% 78%)",
+     "galleryInk": "hsl(340 30% 13%)",
+     "galleryAccent": "hsl(340 57% 32%)",
+     "barDark": "hsl(3 25% 8%)",
+     "barAccent": "hsl(0 75% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2027-01-04",
@@ -4878,7 +8864,63 @@
    "galleryAccent": "hsl(12 30% 32%)",
    "barDark": "hsl(19 25% 8%)",
    "barAccent": "hsl(30 55% 33%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/97269/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(19 26% 13%)",
+     "accentDark": "hsl(30 55% 60%)",
+     "panelLight": "hsl(27 25% 80%)",
+     "inkLight": "hsl(19 15% 13%)",
+     "accentLight": "hsl(30 50% 33%)",
+     "galleryDark": "hsl(236 1% 10%)",
+     "galleryAccentDark": "hsl(236 30% 68%)",
+     "galleryLight": "hsl(12 2% 78%)",
+     "galleryInk": "hsl(12 2% 13%)",
+     "galleryAccent": "hsl(12 30% 32%)",
+     "barDark": "hsl(19 25% 8%)",
+     "barAccent": "hsl(30 55% 33%)"
+    },
+    "official": true
+   },
+   {
+    "id": 117125,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/117125/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(46 19% 13%)",
+     "accentDark": "hsl(29 55% 60%)",
+     "panelLight": "hsl(206 25% 80%)",
+     "inkLight": "hsl(46 15% 13%)",
+     "accentLight": "hsl(29 50% 42%)",
+     "galleryDark": "hsl(268 2% 20%)",
+     "galleryAccentDark": "hsl(268 30% 68%)",
+     "galleryLight": "hsl(98 5% 78%)",
+     "galleryInk": "hsl(98 5% 13%)",
+     "galleryAccent": "hsl(98 30% 32%)",
+     "barDark": "hsl(46 19% 8%)",
+     "barAccent": "hsl(29 55% 40%)"
+    }
+   },
+   {
+    "id": 58988,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/58988/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(0 0% 13%)",
+     "accentDark": "hsl(359 55% 70%)",
+     "panelLight": "hsl(0 19% 80%)",
+     "inkLight": "hsl(0 0% 13%)",
+     "accentLight": "hsl(359 50% 42%)",
+     "galleryDark": "hsl(310 1% 20%)",
+     "galleryAccentDark": "hsl(310 30% 68%)",
+     "galleryLight": "hsl(7 12% 90%)",
+     "galleryInk": "hsl(7 12% 13%)",
+     "galleryAccent": "hsl(7 30% 32%)",
+     "barDark": "hsl(0 0% 8%)",
+     "barAccent": "hsl(359 55% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2027-01-05",
@@ -4965,7 +9007,117 @@
    "galleryAccent": "hsl(186 57% 32%)",
    "barDark": "hsl(190 25% 8%)",
    "barAccent": "hsl(191 88% 38%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/92898/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(190 30% 13%)",
+     "accentDark": "hsl(191 88% 60%)",
+     "panelLight": "hsl(187 25% 80%)",
+     "inkLight": "hsl(190 15% 13%)",
+     "accentLight": "hsl(191 88% 38%)",
+     "galleryDark": "hsl(190 50% 20%)",
+     "galleryAccentDark": "hsl(190 70% 68%)",
+     "galleryLight": "hsl(186 42% 78%)",
+     "galleryInk": "hsl(186 30% 13%)",
+     "galleryAccent": "hsl(186 57% 32%)",
+     "barDark": "hsl(190 25% 8%)",
+     "barAccent": "hsl(191 88% 38%)"
+    },
+    "official": true
+   },
+   {
+    "id": 111649,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/111649/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(191 30% 13%)",
+     "accentDark": "hsl(210 90% 60%)",
+     "panelLight": "hsl(165 21% 80%)",
+     "inkLight": "hsl(191 15% 13%)",
+     "accentLight": "hsl(210 90% 42%)",
+     "galleryDark": "hsl(210 50% 20%)",
+     "galleryAccentDark": "hsl(210 70% 68%)",
+     "galleryLight": "hsl(209 55% 78%)",
+     "galleryInk": "hsl(209 30% 13%)",
+     "galleryAccent": "hsl(209 70% 32%)",
+     "barDark": "hsl(191 25% 8%)",
+     "barAccent": "hsl(210 90% 40%)"
+    }
+   },
+   {
+    "id": 103843,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/103843/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(92 30% 13%)",
+     "accentDark": "hsl(104 66% 60%)",
+     "panelLight": "hsl(104 25% 80%)",
+     "inkLight": "hsl(92 15% 13%)",
+     "accentLight": "hsl(104 66% 34%)",
+     "galleryDark": "hsl(257 10% 12%)",
+     "galleryAccentDark": "hsl(257 30% 68%)",
+     "galleryLight": "hsl(247 6% 78%)",
+     "galleryInk": "hsl(247 6% 13%)",
+     "galleryAccent": "hsl(247 30% 32%)",
+     "barDark": "hsl(92 25% 8%)",
+     "barAccent": "hsl(104 66% 34%)"
+    }
+   },
+   {
+    "id": 103820,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/103820/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(92 30% 13%)",
+     "accentDark": "hsl(104 66% 60%)",
+     "panelLight": "hsl(104 25% 80%)",
+     "inkLight": "hsl(92 15% 13%)",
+     "accentLight": "hsl(104 66% 34%)",
+     "galleryDark": "hsl(257 10% 12%)",
+     "galleryAccentDark": "hsl(257 30% 68%)",
+     "galleryLight": "hsl(247 6% 78%)",
+     "galleryInk": "hsl(247 6% 13%)",
+     "galleryAccent": "hsl(247 30% 32%)",
+     "barDark": "hsl(92 25% 8%)",
+     "barAccent": "hsl(104 66% 34%)"
+    }
+   },
+   {
+    "id": 94022,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/94022/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(14 12% 13%)",
+     "accentDark": "hsl(42 89% 60%)",
+     "panelLight": "hsl(24 25% 80%)",
+     "inkLight": "hsl(14 12% 13%)",
+     "accentLight": "hsl(42 89% 42%)",
+     "galleryDark": "hsl(335 1% 20%)",
+     "galleryAccentDark": "hsl(335 30% 68%)",
+     "galleryLight": "hsl(42 55% 78%)",
+     "galleryInk": "hsl(42 30% 13%)",
+     "galleryAccent": "hsl(42 70% 32%)",
+     "barDark": "hsl(14 12% 8%)",
+     "barAccent": "hsl(42 89% 40%)"
+    }
+   },
+   {
+    "id": 70060,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/70060/1080x1920.jpg",
+    "theme": {
+     "panelDark": "hsl(341 30% 13%)",
+     "accentDark": "hsl(341 92% 65%)",
+     "panelLight": "hsl(324 22% 80%)",
+     "inkLight": "hsl(341 15% 13%)",
+     "accentLight": "hsl(341 92% 42%)",
+     "galleryDark": "hsl(250 50% 20%)",
+     "galleryAccentDark": "hsl(250 70% 68%)",
+     "galleryLight": "hsl(343 55% 78%)",
+     "galleryInk": "hsl(343 30% 13%)",
+     "galleryAccent": "hsl(343 70% 32%)",
+     "barDark": "hsl(341 25% 8%)",
+     "barAccent": "hsl(341 92% 40%)"
+    }
+   }
+  ]
  },
  {
   "date": "2027-01-06",
@@ -5038,6 +9190,44 @@
    "galleryAccent": "hsl(8 35% 32%)",
    "barDark": "hsl(315 14% 8%)",
    "barAccent": "hsl(9 55% 40%)"
-  }
+  },
+  "bgs": [
+   {
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/116235/900x1600.jpg",
+    "theme": {
+     "panelDark": "hsl(315 14% 13%)",
+     "accentDark": "hsl(9 55% 60%)",
+     "panelLight": "hsl(4 25% 80%)",
+     "inkLight": "hsl(315 14% 13%)",
+     "accentLight": "hsl(9 50% 42%)",
+     "galleryDark": "hsl(346 16% 20%)",
+     "galleryAccentDark": "hsl(346 31% 68%)",
+     "galleryLight": "hsl(8 20% 78%)",
+     "galleryInk": "hsl(8 20% 13%)",
+     "galleryAccent": "hsl(8 35% 32%)",
+     "barDark": "hsl(315 14% 8%)",
+     "barAccent": "hsl(9 55% 40%)"
+    },
+    "official": true
+   },
+   {
+    "id": 78258,
+    "url": "https://imageproxy.youversionapi.com/1449x2576/https://s3.amazonaws.com/static-youversionapi-com/images/base/78258/1280x2276.jpg",
+    "theme": {
+     "panelDark": "hsl(214 30% 13%)",
+     "accentDark": "hsl(197 70% 60%)",
+     "panelLight": "hsl(214 25% 80%)",
+     "inkLight": "hsl(214 15% 13%)",
+     "accentLight": "hsl(197 70% 42%)",
+     "galleryDark": "hsl(290 10% 12%)",
+     "galleryAccentDark": "hsl(290 30% 68%)",
+     "galleryLight": "hsl(196 55% 78%)",
+     "galleryInk": "hsl(196 30% 13%)",
+     "galleryAccent": "hsl(196 70% 32%)",
+     "barDark": "hsl(214 25% 8%)",
+     "barAccent": "hsl(197 70% 40%)"
+    }
+   }
+  ]
  }
 ]

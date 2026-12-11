@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Bible.com · VOTD New Layout Prototype (Matt’s copy)</title>
+<link rel="preconnect" href="https://use.typekit.net" crossorigin>
+<link rel="stylesheet" href="https://use.typekit.net/wfn2tts.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet">
@@ -57,7 +59,7 @@
   --radius-8: 8px;
   --radius-12: 12px;
   --radius-32: 32px;
-  --font-sans: "Inter", "Aktiv Grotesk App", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-sans: "aktiv-grotesk", "Inter", -apple-system, "Helvetica Neue", Arial, sans-serif;
   --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
 }
 html { scroll-padding-top: env(safe-area-inset-top, 0px); height: 100%; }
@@ -156,7 +158,7 @@ svg { display: block; }
 /* ================= New layout ================= */
 /* Page content is always dark: all white text uses Text/Everwhite (the side nav and top bar keep Text/Primary) */
 .stage, .comments { color: var(--text-everwhite); }
-html { scroll-padding-top: 0; height: auto; --scrim: .54; --side: 220px; --panel: 0px; --avail: calc(100vw - var(--side) - var(--panel) - 64px); }
+html { scroll-padding-top: 0; height: auto; --scrim: .54; --side: 220px; --panel: 0px; --avail: calc(100vw - var(--side) - var(--panel) - 2 * var(--page-x)); }
 html.nav-collapsed { --side: 64px; }
 @media (max-width: 900px) { html, html.nav-collapsed { --side: 0px; } }   /* the sidebar is hidden on phones and tablets: nothing should make room for it */
 
@@ -178,12 +180,12 @@ html.nav-collapsed .sidenav .collapse .icon { transform: rotate(180deg); }
 
 /* page frame */
 .main { position: relative; z-index: 2; margin-left: var(--side); padding-right: var(--panel); min-height: 100vh; transition: margin-left .5s cubic-bezier(.3,.7,.2,1), padding-right .4s cubic-bezier(.3,.7,.2,1); }
-.topbar { position: fixed; top: 0; left: var(--side); right: var(--panel); z-index: 25; height: 72px; padding: 16px 40px; display: flex; align-items: center; gap: 8px; background: var(--canvas); transition: transform .5s cubic-bezier(.3,.7,.2,1), left .5s cubic-bezier(.3,.7,.2,1), right .4s cubic-bezier(.3,.7,.2,1); }
+.topbar { position: fixed; top: 0; left: var(--side); right: var(--panel); z-index: 25; height: 72px; padding: 16px var(--page-x); display: flex; align-items: center; gap: 8px; background: var(--canvas); transition: transform .5s cubic-bezier(.3,.7,.2,1), left .5s cubic-bezier(.3,.7,.2,1), right .4s cubic-bezier(.3,.7,.2,1); }
 .search { background: var(--surface-primary); }
 
 
 .stage { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: start; container-type: inline-size; container-name: stage; }
-.col { grid-column: 2; width: min(900px, var(--avail)); display: flex; flex-direction: column; align-items: center; gap: 64px; padding: 139px 0 140px; transition: padding-top .5s cubic-bezier(.3,.7,.2,1), width .5s cubic-bezier(.3,.7,.2,1); }
+.col { grid-column: 2; width: min(900px, var(--avail)); display: flex; flex-direction: column; align-items: center; gap: 64px; padding: 139px 0 64px; transition: padding-top .5s cubic-bezier(.3,.7,.2,1), width .5s cubic-bezier(.3,.7,.2,1); }
 .sec { width: min(900px, 100%); container-type: inline-size; }
 /* extra left and right breathing room around the devotional and the boxes below it as the window gets narrower (up to 48px each side, none on phones) */
 .col > .sec, .col > .qr-strip { width: min(900px, calc(100% - 2 * clamp(0px, calc((1100px - 100cqi) * .2), 48px))); }
@@ -327,22 +329,7 @@ html.modal-open body { overflow: hidden; }
 .qs-card { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 20px; padding: 0 24px 32px; background: rgba(18,18,18,.5); border: 0; border-radius: clamp(24px, 5.33cqi, 48px); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
 .qs-qr-wrap { position: relative; flex: none; width: 134px; height: 154px; perspective: 700px; }
 .qs-qr { position: relative; width: 100%; height: 100%; border-radius: 22px; overflow: hidden; background: #fff var(--img-qr) center / cover no-repeat; box-shadow: 0 10px 30px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.95), inset 0 -3px 5px rgba(0,0,0,.1); transform-style: preserve-3d; }
-/* holographic tint and a bright streak live on top of the badge and only move when it first appears */
-.qs-qr::before, .qs-qr::after { content: ""; position: absolute; pointer-events: none; opacity: 0; }
-.qs-qr::before { inset: 0; border-radius: inherit; background: linear-gradient(115deg, #ff8fd0, #ffd36e, #8affc9, #86c8ff, #c4a0ff, #ff8fd0); background-size: 300% 100%; mix-blend-mode: multiply; }
-.qs-qr::after { top: -15%; bottom: -15%; left: 0; width: 42%; background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.95), rgba(255,255,255,0)); transform: translateX(-130%) skewX(-20deg); }
-.qs-qr-wrap.shine .qs-qr { animation: qrTilt 3.2s cubic-bezier(.45, .05, .3, 1) forwards; }
-.qs-qr-wrap.shine .qs-qr::before { animation: qrHolo 3.2s ease-in-out forwards; }
-.qs-qr-wrap.shine .qs-qr::after { animation: qrGlint 3.2s ease-in-out forwards; }
-@keyframes qrTilt { 0% { transform: rotateY(-24deg) rotateX(10deg); box-shadow: 18px 14px 30px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.95), inset 0 -3px 5px rgba(0,0,0,.1); } 35% { transform: rotateY(18deg) rotateX(-9deg); box-shadow: -16px 12px 28px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.95), inset 0 -3px 5px rgba(0,0,0,.1); } 70% { transform: rotateY(-7deg) rotateX(3deg); } 100% { transform: none; } }
-@keyframes qrHolo { 0% { opacity: 0; background-position: 0% 0; } 20% { opacity: .6; } 70% { opacity: .4; background-position: 100% 0; } 100% { opacity: 0; background-position: 100% 0; } }
-@keyframes qrGlint { 0% { opacity: 1; transform: translateX(-130%) skewX(-20deg); } 45% { opacity: 1; transform: translateX(360%) skewX(-20deg); } 55% { opacity: 1; transform: translateX(-130%) skewX(-20deg); } 100% { opacity: 1; transform: translateX(360%) skewX(-20deg); } }
-.qs-sparkles { position: absolute; inset: 0; pointer-events: none; }
-.qs-sparkles i { position: absolute; left: var(--x); top: var(--y); width: var(--s); height: var(--s); margin: calc(var(--s) / -2) 0 0 calc(var(--s) / -2); color: #fff; opacity: 0; filter: drop-shadow(0 0 5px rgba(255,255,255,.95)); }
-.qs-sparkles svg { width: 100%; height: 100%; display: block; }
-.qs-qr-wrap.shine .qs-sparkles i { animation: qrSparkle 1.2s ease-in-out var(--d) 2 both; }
-@keyframes qrSparkle { 0% { opacity: 0; transform: scale(0) rotate(0); } 45% { opacity: 1; transform: scale(1) rotate(45deg); } 100% { opacity: 0; transform: scale(0) rotate(90deg); } }
-@media (prefers-reduced-motion: reduce) { .qs-qr-wrap.shine .qs-qr, .qs-qr-wrap.shine .qs-qr::before, .qs-qr-wrap.shine .qs-qr::after, .qs-qr-wrap.shine .qs-sparkles i { animation: none; } }
+/* the badge rests as is: no tilt, shine or sparkles */
 .qs-copy { min-width: 0; }
 .qs-footer { align-self: stretch; margin-top: 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; }
 .qs-rating { display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 16px; font-weight: 500; line-height: 1.25; text-align: center; }
@@ -460,10 +447,6 @@ html.tidy3 .cmt-counts { display: none; }
 @keyframes flipIn { 0% { opacity: 1; transform: rotateY(-90deg) scale(.9); } 100% { opacity: 1; transform: rotateY(0) scale(1); } }
 
 
-/* TEMPORARY replay button under the QR section */
-.replay-row { margin-top: -32px; display: flex; justify-content: center; }
-.replay-btn { height: 32px; padding: 0 16px; border: 1px solid var(--border-default); border-radius: 16px; color: var(--text-secondary); font-size: 12px; font-weight: 700; line-height: 1.25; transition: background .15s, color .15s; }
-.replay-btn:hover { background: #fff; color: #121212; }
 
 /* like burst, toast */
 .burst-layer { position: fixed; inset: 0; z-index: 70; pointer-events: none; overflow: hidden; }
@@ -477,7 +460,7 @@ html.tidy3 .cmt-counts { display: none; }
   .hero-left { width: min(400px, 100%); }
   .video-card { --vh: min(711px, 150vw); }
 }
-@media (max-width: 900px) { .sidenav { display: none; } .main { margin-left: 0 !important; } .topbar { left: 0 !important; padding: 16px; } .col { width: calc(100vw - 32px) !important; } }
+@media (max-width: 900px) { .sidenav { display: none; } .main { margin-left: 0 !important; } .topbar { left: 0 !important; padding: 16px var(--page-x); } .col { width: calc(100cqi - 2 * var(--page-x)) !important; } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 
 /* ---------- Day picker (prototype): preview other days' verses ---------- */
@@ -518,9 +501,12 @@ html.tidy3 .cmt-counts { display: none; }
 
 /* Wider body on big screens: the column grows from 900px up to 1400px with the window */
 html { --colmax: clamp(900px, 72vw, 1400px); }
-.col { width: min(var(--colmax), var(--avail)); }
+/* page gutter, as bible.com: 24px on phones, 40px from 640px up (px-6 md:px-10) */
+html { --page-x: 40px; }
+@media (max-width: 639px) { html { --page-x: 24px; } }
+.col { width: min(var(--colmax), calc(100cqi - 2 * var(--page-x))); }   /* 100cqi = the stage, so the scrollbar and side nav never skew the gutter */
 .sec, .qr-strip { width: min(var(--colmax), 100%); }
-.col > .sec, .col > .qr-strip { width: min(var(--colmax), calc(100% - 2 * clamp(0px, calc((1100px - 100cqi) * .2), 48px))); }
+.col > .sec, .col > .qr-strip { width: min(var(--colmax), 100%); }   /* the page gutter alone sets the edge, as on bible.com */
 @media (max-width: 600px) { .col > .sec, .col > .qr-strip { width: 100%; } }
 @media (min-width: 1101px) { .hero-left { width: auto; flex: 1 1 400px; max-width: 680px; } }
 .dv-body, .dv-plan { max-width: 36em; }   /* ~70 characters a line: the column widens on big screens, the reading measure doesn't */
@@ -552,10 +538,10 @@ html.layout-split.panel-light .split {
 /* everything moved into the panel reads the panel's ink through the shared color tokens */
 .sp-left { min-width: 0; display: flex; flex-direction: column; background: var(--sp-panel); color: var(--sp-ink); transition: background .5s ease;
   --text-everwhite: var(--sp-ink); --text-primary: var(--sp-ink); --text-secondary: var(--sp-ink2); --text-tertiary: var(--sp-ink3); --border-subtle: var(--sp-line); --active-selected: var(--sp-line); }
-.layout-split { --sp-pad: clamp(32px, 4.5vw, 80px); }   /* one left edge for the panel text, the Watch button and the page below */
+.layout-split { --sp-pad: var(--page-x); }   /* one left edge for the panel text, the Watch button and the page below */
 /* below the split hero, a narrower centered column, like a gallery wall under the hero piece */
-html.layout-split .col { width: min(var(--wrap), calc(100vw - var(--side) - 2 * var(--sp-pad))) !important; padding-top: 120px; }
-@media (max-width: 900px) { html.layout-split .col { width: calc(100vw - 2 * var(--sp-pad)) !important; } }
+html.layout-split .col { width: min(var(--wrap), calc(100cqi - 2 * var(--sp-pad))) !important; padding-top: 120px; }
+@media (max-width: 900px) { html.layout-split .col { width: calc(100cqi - 2 * var(--sp-pad)) !important; } }
 html.layout-split .col > .sec, html.layout-split .col > .qr-strip { width: 100%; }
 .sp-content { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; padding: 40px var(--sp-pad); overflow: hidden; }
 html.layout-split .sp-content .verse-info { display: contents; }
@@ -606,7 +592,7 @@ html.layout-split #videoCard { --vh: min(711px, calc(var(--sph) - 64px)); }
 .sp-close .ico { width: 26px; height: 26px; }
 @media (max-width: 1180px) {
   html.layout-split .split { grid-template-columns: 1fr; height: auto; }
-  html.layout-split { --sp-pad: 32px; }
+  html.layout-split { --sp-pad: var(--page-x); }
   .sp-content { padding: 56px var(--sp-pad) 48px; }
   .sp-right { height: min(86vh, 780px); }
   html.layout-split #videoCard { --vh: min(711px, calc(min(86vh, 780px) - 64px)); }
@@ -664,8 +650,8 @@ html.layout-full .cmt-open span { font-size: 13px; letter-spacing: 0; text-trans
 .gal-cap { display: none; }
 /* Gallery width: the art is sized to the window's height, so a wide window gives its extra width to the
    verse column instead of to empty margins. Side margins shrink to 48-96px. */
-html.layout-gallery { --g-wrap: clamp(880px, calc(100vw - var(--side) - 2 * clamp(48px, 5vw, 96px)), 1600px); }
-@media (min-width: 901px) { html.layout-gallery .col { width: min(var(--g-wrap), calc(100vw - var(--side) - 2 * var(--sp-pad))) !important; } }   /* the page below keeps the hero's left edge */
+html.layout-gallery { --g-wrap: clamp(880px, calc(100vw - var(--side) - 2 * var(--page-x)), 1600px); }
+@media (min-width: 901px) { html.layout-gallery .col { width: min(var(--g-wrap), calc(100cqi - 2 * var(--sp-pad))) !important; } }   /* the page below keeps the hero's left edge */
 html.layout-gallery .split { --g-edge: max(var(--sp-pad), calc((100% - var(--g-wrap)) / 2));
   display: grid; grid-template-columns: minmax(0, 1fr) min(calc((100% - 64px) * .632), calc((100vh - 220px) * .75)); grid-template-rows: auto auto; column-gap: 64px; row-gap: 14px; align-items: start;
   height: auto; padding: 56px var(--g-edge) 76px; background: var(--sp-panel); color: var(--sp-ink); transition: background .5s ease; }
@@ -736,11 +722,10 @@ html.theme-light.tidy3 .dv-body { color: rgba(18,18,18,.84); }
 html.theme-light.tidy3 .cmt-text { color: rgba(18,18,18,.8); }
 html.theme-light.tidy3.layout-full .sp-left .verse-text { color: rgba(255,255,255,.92); }
 html.theme-light.tidy3.layout-full .sp-left .cmt-text { color: rgba(255,255,255,.8); }
-html.theme-light .replay-btn:hover, html.theme-light .toast, html.theme-light .dp-day.sel, html.theme-light .seg button.on { background: #121212; color: #fff; }
+html.theme-light .toast, html.theme-light .dp-day.sel, html.theme-light .seg button.on { background: #121212; color: #fff; }
 html.theme-light .comments { box-shadow: 0 40px 100px rgba(0,0,0,.18), 0 0 0 1px rgba(0,0,0,.06); }
 html.theme-light .comment-backdrop { background: rgba(0,0,0,.3); }
 html.theme-light .day-pop, html.theme-light .vmenu { box-shadow: 0 16px 40px rgba(0,0,0,.16); }
-html.theme-light .qs-sparkles i { color: #f0b400; }
 /* white ink stays on anything over an image */
 html.theme-light :is(.video-card, .wall-dl, .more-btn, .sp-right),
 html.theme-light.layout-full .sp-left {
@@ -768,6 +753,7 @@ html[data-band="haze"] .gal-bg::before { inset: -15%; background-image: var(--ga
 
 /* ================= Gallery art strip: thumbs under the frame swap the art; the active one draws a ring around its edge, then moves on ================= */
 .gal-thumbs, .sp-slide { display: none; }
+html.layout-gallery:not(.gal-over) .gal-thumbs .gth:first-child { display: none; }   /* Beside leads with the verse images */
 html.layout-gallery .gal-thumbs { display: flex; align-items: center; gap: 10px; margin-right: auto; padding: 4px; }
 html.layout-gallery .gal-thumbs[hidden] { display: none; }
 html.layout-gallery .gal-cap { align-items: center; }
@@ -890,6 +876,15 @@ html.tidy #pip .vid-controls .time, #pip .vid-controls .time { font-size: 12px; 
 .seg button { padding: 4px 12px; border-radius: 12px; font-size: 12px; font-weight: 600; color: var(--text-secondary); }
 .seg button.on { background: #fff; color: #121212; }
 .dp-copy { padding: 6px 12px; border-radius: 14px; font-size: 12px; font-weight: 600; color: var(--text-primary); background: var(--surface-secondary); }
+.dp-bg { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border-subtle); font-size: 12px; color: var(--text-secondary); }
+.dp-bg[hidden] { display: none; }
+.dp-bg-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 28px; }
+.dp-bg-list { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.dp-bg-list button { position: relative; width: 32px; height: 56px; border-radius: 6px; background: #000 center / cover no-repeat; box-shadow: inset 0 0 0 1px rgba(255,255,255,.12); opacity: .72; transition: opacity .15s, box-shadow .15s; }
+.dp-bg-list button:hover { opacity: 1; }
+.dp-bg-list button.on { opacity: 1; box-shadow: 0 0 0 2px var(--surface-elevated), 0 0 0 4px #fff; }
+.dp-bg-list button.saved::after { content: ""; position: absolute; right: 3px; top: 3px; width: 7px; height: 7px; border-radius: 50%; background: var(--brand-red); box-shadow: 0 0 0 1.5px #fff; }   /* the team's saved pick */
+.dp-bg-note { margin: 6px 0 0; min-height: 16px; font-size: 11px; line-height: 16px; color: var(--text-tertiary); }
 .dp-copy:hover { background: var(--active-selected, rgba(255,255,255,.12)); }
 
 
@@ -905,7 +900,7 @@ html.layout-editorial body, html.layout-editorial .main { background: var(--ed-p
 html.layout-editorial .split {
   --sp-ink: var(--ed-ink); --sp-ink2: var(--ed-ink2); --sp-ink3: var(--ed-ink2); --sp-line: var(--ed-line); --sp-panel: transparent;
   display: grid; height: auto; margin-top: 72px; padding: 72px 0 96px; background: var(--ed-paper); color: var(--ed-ink);
-  grid-template-columns: 12px [wide-start] 1fr [meta-start] minmax(0, var(--ed-meta)) [meta-end] var(--ed-gap) [text-start] minmax(0, var(--ed-text)) [text-end] 1fr [wide-end] 12px;
+  grid-template-columns: var(--page-x) [wide-start] 1fr [meta-start] minmax(0, var(--ed-meta)) [meta-end] var(--ed-gap) [text-start] minmax(0, var(--ed-text)) [text-end] 1fr [wide-end] var(--page-x);
   grid-template-rows: auto auto auto auto auto 1fr auto; }
 html.layout-editorial .sp-left, html.layout-editorial .sp-content { display: contents; }
 html.layout-editorial .sp-bar, html.layout-editorial .sp-shade, html.layout-editorial .sp-share, html.layout-editorial .gal-cap, html.layout-editorial .gal-bg { display: none !important; }
@@ -917,10 +912,10 @@ html.layout-editorial .eb-date { display: block; padding: 0; background: none; b
 html.layout-editorial .eb-date::after { content: attr(data-long); font-size: clamp(32px, 3.4vw, 48px); }
 /* masthead: the title in Source Serif 4, the date a quiet Inter line beneath */
 html.layout-editorial .sp-content .verse-info .eb { font-family: var(--font-serif); letter-spacing: -.015em; }
-html.layout-editorial .eb-date { margin-top: 10px; font-family: Inter, sans-serif; letter-spacing: -.005em; }
+html.layout-editorial .eb-date { margin-top: 10px; font-family: var(--font-sans); letter-spacing: -.005em; }
 html.layout-editorial .eb-date::after { font-size: clamp(14px, 1.1vw, 17px); line-height: 1.4; font-variant-numeric: tabular-nums; }
 
-/* cover: the textless art, edge to edge with a 12px margin */
+/* cover: the textless art, edge to edge inside the page gutter */
 html.layout-editorial .sp-right { grid-column: wide-start / wide-end; grid-row: 2; height: auto; aspect-ratio: auto; justify-self: stretch; height: clamp(320px, 34vw, 54vh); margin-bottom: 72px; border-radius: 0; background: #000; }
 html.layout-editorial .sp-art { animation: none; background-position: center 40%; }
 html.layout-editorial #videoCard { --vh: min(620px, calc(100vh - 220px)); }
@@ -928,8 +923,8 @@ html.layout-editorial #videoCard { --vh: min(620px, calc(100vh - 220px)); }
 /* metadata column: tiny Inter labels over serif values */
 html.layout-editorial .sp-content .verse-info .ref,
 html.layout-editorial .fw, html.layout-editorial .sp-content .cta-block { grid-column: meta-start / meta-end; align-self: start; margin: 0 0 20px; }
-html.layout-editorial .sp-content .verse-info .ref { grid-row: 3; width: auto; white-space: normal; font-family: Inter, sans-serif; font-size: 15px !important; font-weight: 500; line-height: 22px; letter-spacing: -.005em; text-transform: none; color: var(--ed-ink); top: 0; }
-html.layout-editorial .sp-content .verse-info .ref::before, html.layout-editorial .fw-label { display: block; font-family: Inter, sans-serif; font-size: 11px; font-weight: 500; line-height: 16px; letter-spacing: 0; color: var(--ed-ink2); }
+html.layout-editorial .sp-content .verse-info .ref { grid-row: 3; width: auto; white-space: normal; font-family: var(--font-sans); font-size: 15px !important; font-weight: 500; line-height: 22px; letter-spacing: -.005em; text-transform: none; color: var(--ed-ink); top: 0; }
+html.layout-editorial .sp-content .verse-info .ref::before, html.layout-editorial .fw-label { display: block; font-family: var(--font-sans); font-size: 11px; font-weight: 500; line-height: 16px; letter-spacing: 0; color: var(--ed-ink2); }
 html.layout-editorial .sp-content .verse-info .ref::before { content: 'Reference'; }
 html.layout-editorial .sp-content .verse-info .ref::after { content: ' \00b7  NIV'; color: var(--ed-ink2); }
 html.layout-editorial .fw { grid-row: 4; display: flex; align-items: center; gap: 12px; padding: 0; color: var(--ed-ink); text-align: left; }
@@ -939,7 +934,7 @@ html.layout-editorial .fw-text { gap: 0; padding: 0; text-shadow: none; }
 html.layout-editorial .fw-label { top: 0; gap: 5px; display: inline-flex; align-items: center; }
 html.layout-editorial .fw-label svg { width: 7px; height: 7px; }
 html.layout-editorial .fw-lock { height: auto; }
-html.layout-editorial .fw-by { font-family: Inter, sans-serif; font-size: 15px; font-weight: 500; line-height: 22px; letter-spacing: -.005em; color: var(--ed-ink); top: 0; }
+html.layout-editorial .fw-by { font-family: var(--font-sans); font-size: 15px; font-weight: 500; line-height: 22px; letter-spacing: -.005em; color: var(--ed-ink); top: 0; }
 /* desktop: the speaker video as a tall poster filling the metadata column, under the actions */
 @media (min-width: 901px) {
   html.layout-editorial .split { grid-template-rows: auto auto auto 1fr auto auto; }
@@ -972,27 +967,27 @@ html.layout-editorial .sp-content .verse-text { grid-column: text-start / text-e
 html.layout-editorial .sp-content .cmt-card { grid-column: text-start / text-end; grid-row: 7; margin-top: 40px; max-width: none; }
 
 /* the page below: the devotional set as the story's body, in the same text column */
-html.layout-editorial .col { width: min(var(--ed-w), calc(100vw - var(--side) - 48px)) !important; padding-top: 24px; }
+html.layout-editorial .col { width: min(var(--ed-w), calc(100cqi - 2 * var(--page-x))) !important; padding-top: 24px; }
 html.layout-editorial .col > .sec, html.layout-editorial .col > .qr-strip { width: 100%; }
 /* room to breathe between the story's end and the app promo */
 html.layout-editorial .col > .qr-strip { margin-top: 72px; padding-top: 120px; border-top: 1px solid var(--ed-line); }
-html.layout-editorial .col > .replay-row { margin-top: 40px; margin-bottom: 120px; }
 @media (max-width: 900px) { html.layout-editorial .col > .qr-strip { margin-top: 40px; padding-top: 72px; } }
 html.layout-editorial .sec.devo { position: relative; padding-left: calc(var(--ed-meta) + var(--ed-gap)); container-type: normal; }
 html.layout-editorial .devo-head { margin-bottom: 28px; }
 html.layout-editorial .dv-eyebrow { font-size: 11px; font-weight: 500; line-height: 16px; color: var(--ed-ink2); margin-bottom: 8px; }
-html.layout-editorial .devo-head h2 { font-family: Inter, sans-serif; font-size: clamp(28px, 2.4vw, 36px); font-weight: 600; line-height: 1.12; letter-spacing: -.028em; color: var(--ed-ink); }
-html.layout-editorial .dv-body { max-width: none; font-family: Inter, sans-serif; font-size: 17px; line-height: 26px; letter-spacing: -.006em; color: var(--ed-ink); }
+html.layout-editorial .devo-head h2 { font-family: var(--font-sans); font-size: clamp(28px, 2.4vw, 36px); font-weight: 600; line-height: 1.12; letter-spacing: -.028em; color: var(--ed-ink); }
+html.layout-editorial .dv-body { max-width: none; font-family: var(--font-sans); font-size: 17px; line-height: 26px; letter-spacing: -.006em; color: var(--ed-ink); }
 html.layout-editorial .dv-body p { margin: 0 0 14px; }
+html.layout-editorial .dv-body > :last-child { margin-bottom: 0; }   /* the section ends on the last line, so the pull quote (bottom: 0) shares its baseline */
 html.layout-editorial .dv-body strong { font-weight: 600; }
 /* subheads: small Inter labels that sit tight on the paragraph they introduce */
-html.layout-editorial .dv-body p.dv-h { margin: 32px 0 6px; font-family: Inter, sans-serif; font-size: 13px; font-weight: 600; line-height: 20px; letter-spacing: 0; color: var(--ed-ink); }
+html.layout-editorial .dv-body p.dv-h { margin: 32px 0 6px; font-family: var(--font-sans); font-size: 13px; font-weight: 600; line-height: 20px; letter-spacing: 0; color: var(--ed-ink); }
 html.layout-editorial .dv-body p.dv-h:first-child { margin-top: 0; }
 html.layout-editorial .dv-body p.dv-h strong { font-weight: inherit; }
 html.layout-editorial .dv-body p.dv-h + p.dv-h { margin-top: 20px; }
 /* scripture inside the devotional: reference as a label, the passage as an indented serif block */
 html.layout-editorial .dv-body p.dv-scr { margin: 0 0 18px; padding-left: 20px; border-left: 1px solid var(--ed-line); font-family: var(--font-serif); font-size: 18px; letter-spacing: -.003em; }   /* scripture keeps the serif */
-html.layout-editorial .dv-scr-ref { display: block; margin-bottom: 4px; font-family: Inter, sans-serif; font-size: 12px; font-weight: 500; line-height: 16px; color: var(--ed-ink2); font-variant-numeric: tabular-nums; }
+html.layout-editorial .dv-scr-ref { display: block; margin-bottom: 4px; font-family: var(--font-sans); font-size: 12px; font-weight: 500; line-height: 16px; color: var(--ed-ink2); font-variant-numeric: tabular-nums; }
 html.layout-editorial .dv-plan { max-width: none; }
 .dv-pull, .dv-pair { display: none; }
 /* scripture cited inside a devotional, every layout: the reference as a small label over the passage */
@@ -1001,7 +996,7 @@ html.layout-editorial .dv-pull.clash { visibility: hidden; }   /* a short devoti
 .dv-body a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
 /* the pull quote stands on the devotional's last line (the plan card's bottom edge) and rises from there */
 html.layout-editorial .dv-pull { display: block; position: absolute; left: 0; bottom: 0; width: var(--ed-meta); margin: 0;
-  font-family: Inter, sans-serif; font-size: 22px; font-weight: 500; line-height: 28px; letter-spacing: -.02em; text-indent: -.4em; color: var(--ed-ink); text-wrap: pretty; }
+  font-family: var(--font-sans); font-size: 22px; font-weight: 500; line-height: 28px; letter-spacing: -.02em; text-indent: -.4em; color: var(--ed-ink); text-wrap: pretty; }
 html.layout-editorial .dv-pair { display: grid; grid-template-columns: repeat(var(--n, 2), minmax(0, 1fr)); gap: 16px; clear: both; margin: 40px 0 40px calc(-1 * (var(--ed-meta) + var(--ed-gap))); }
 html.layout-editorial .dv-img { position: relative; aspect-ratio: 1; background: center / cover no-repeat; }
 html.layout-editorial .dv-img-share { width: 36px; height: 36px; right: 8px; bottom: 8px; opacity: 0; transition: opacity .2s; }
@@ -1017,20 +1012,76 @@ html.layout-editorial .col > .sec:has(#cardText) { display: none; }
 html.layout-editorial .xcard { display: grid; grid-template-columns: var(--ed-meta) minmax(0, 1fr); column-gap: var(--ed-gap); align-items: baseline;
   padding: 32px 0 0; border: 0; border-top: 1px solid var(--ed-line); border-radius: 0; background: none; backdrop-filter: none; -webkit-backdrop-filter: none; }
 html.layout-editorial .xcard .eb { font-size: 11px; font-weight: 500; line-height: 16px; color: var(--ed-ink2); margin: 0; }
-html.layout-editorial .xcard .bold, html.layout-editorial .xcard .serif { font-family: Inter, sans-serif; font-size: 22px; font-weight: 500; line-height: 30px; letter-spacing: -.018em; color: var(--ed-ink); }
+html.layout-editorial .xcard .bold, html.layout-editorial .xcard .serif { font-family: var(--font-sans); font-size: 22px; font-weight: 500; line-height: 30px; letter-spacing: -.018em; color: var(--ed-ink); }
 html.layout-editorial .wall { border: 0; border-top: 1px solid var(--ed-line); border-radius: 0; background: none; padding-left: 0; padding-right: 0; }
 html.layout-editorial .wall-label { font-size: 11px; font-weight: 500; line-height: 16px; color: var(--ed-ink2); }
 @media (max-width: 900px) {
   html.layout-editorial .xcard { grid-template-columns: 1fr; row-gap: 12px; }
 }
+
+/* ---------- More devotionals (Editorial mock): partner plan devotionals bible.com runs after the day's story ----------
+   Same story grid as the cards above: label + plan facts in the metadata column, the devotional in the text column.
+   Built as a list: one or more .xdv items; each opens collapsed and expands in place. */
+.xdevos { display: none; }
+html.layout-editorial .col > .xdevos { display: flex; flex-direction: column; gap: 72px; width: 100%; }
+html.layout-editorial .xdv { display: grid; grid-template-columns: var(--ed-meta) minmax(0, 1fr); column-gap: var(--ed-gap); padding-top: 32px; border-top: 1px solid var(--ed-line); color: var(--ed-ink); }
+html.layout-editorial .xdv-meta { display: flex; flex-direction: column; gap: 20px; align-self: start; position: sticky; top: 104px; }
+html.layout-editorial .xdv-eb { font-size: 11px; font-weight: 500; line-height: 16px; color: var(--ed-ink2); margin: 0; }
+html.layout-editorial .xdv-pub { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 500; line-height: 20px; color: var(--ed-ink); }
+html.layout-editorial .xdv-pub i { width: 32px; height: 32px; border-radius: 50%; flex: none; background: #fff center / cover no-repeat; box-shadow: inset 0 0 0 1px var(--ed-line); }
+html.layout-editorial .xdv-fact { display: block; font-size: 11px; font-weight: 500; line-height: 16px; color: var(--ed-ink2); }
+html.layout-editorial .xdv-fact b { display: block; margin-top: 2px; font-size: 15px; font-weight: 500; line-height: 22px; color: var(--ed-ink); font-variant-numeric: tabular-nums; }
+html.layout-editorial .xdv-start { align-self: flex-start; min-height: 40px; padding: 0 20px; border-radius: 20px; background: var(--ed-ink); color: var(--ed-paper); font-size: 14px; font-weight: 700; }
+html.layout-editorial .xdv-start:hover { opacity: .9; }
+/* the featured plan's cover and name, leading the plan facts */
+html.layout-editorial .xdv-mplan { display: flex; flex-direction: column; gap: 10px; color: var(--ed-ink); text-decoration: none; }
+html.layout-editorial .xdv-mplan i { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 6px; background: #000 center / cover no-repeat; transition: opacity .2s; }
+html.layout-editorial .xdv-mplan strong { font-size: 15px; font-weight: 500; line-height: 20px; letter-spacing: -.005em; text-wrap: balance; }
+html.layout-editorial .xdv-mplan:hover i { opacity: .88; }
+html.layout-editorial .xdv-days { margin-top: -8px; font-size: 13px; font-weight: 500; line-height: 18px; color: var(--ed-ink2); font-variant-numeric: tabular-nums; }
+html.layout-editorial .xdv-mplan:hover strong { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+@media (max-width: 900px) { html.layout-editorial .xdv-mplan { display: none; } }
+html.layout-editorial .xdv-cover { aspect-ratio: 16 / 9; margin: 0 0 28px; background: #000 center / cover no-repeat; }
+html.layout-editorial .xdv-title { margin: 0 0 20px; font-family: var(--font-sans); font-size: clamp(28px, 2.4vw, 36px); font-weight: 700; line-height: 1.12; letter-spacing: -.028em; text-wrap: balance; }
+html.layout-editorial .xdv-body { position: relative; font-size: 17px; line-height: 26px; letter-spacing: -.006em; }
+html.layout-editorial .xdv-body p { margin: 0 0 14px; }
+html.layout-editorial .xdv-body .dv-scr { margin: 0 0 22px; padding-left: 20px; border-left: 1px solid var(--ed-line); font-family: var(--font-serif); font-size: 18px; }
+html.layout-editorial .xdv-body .dv-h { margin: 32px 0 6px; font-size: 13px; font-weight: 700; line-height: 20px; }
+html.layout-editorial .xdv-body a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+/* collapsed: the opening, then a fade into "Continue reading" */
+html.layout-editorial .xdv:not(.open) .xdv-body { max-height: 300px; overflow: hidden; }
+html.layout-editorial .xdv:not(.open) .xdv-body::after { content: ""; position: absolute; inset: auto 0 0; height: 120px; background: linear-gradient(rgba(0,0,0,0), var(--ed-paper)); pointer-events: none; }
+html.layout-editorial .xdv-more { display: inline-flex; align-items: center; gap: 6px; margin-top: 16px; font-size: 14px; font-weight: 700; color: var(--ed-ink); }
+html.layout-editorial .xdv-more::after { content: ""; width: 7px; height: 7px; margin-top: -4px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); transition: transform .2s; }
+html.layout-editorial .xdv.open .xdv-more::after { margin-top: 3px; transform: rotate(-135deg); }
+/* the plan it comes from, closing the devotional */
+html.layout-editorial .xdv-plan { display: flex; align-items: center; gap: 16px; margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--ed-line); color: var(--ed-ink); text-decoration: none; }
+html.layout-editorial .xdv-plan i { width: 72px; aspect-ratio: 1; flex: none; border-radius: 6px; background: #000 center / cover no-repeat; }
+html.layout-editorial .xdv-plan span { display: flex; flex-direction: column; gap: 4px; min-width: 0; font-size: 11px; font-weight: 500; line-height: 16px; color: var(--ed-ink2); }
+html.layout-editorial .xdv-plan strong { font-size: 17px; font-weight: 500; line-height: 22px; letter-spacing: -.01em; color: var(--ed-ink); text-wrap: balance; }
+html.layout-editorial .xdv-plan:hover strong { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+/* on desktop the plan already leads the sticky metadata column, so the closing link only shows on phones */
+@media (min-width: 901px) { html.layout-editorial .xdv-plan { display: none; } }
 @media (max-width: 900px) {
-  html.layout-editorial .split { padding-top: 40px; grid-template-columns: 12px [wide-start meta-start text-start] 1fr [wide-end meta-end text-end] 12px; grid-template-rows: none; }
+  html.layout-editorial .col > .xdevos { gap: 56px; }
+  html.layout-editorial .xdv { grid-template-columns: 1fr; row-gap: 20px; }
+  html.layout-editorial .xdv-meta { position: static; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+  html.layout-editorial .xdv-eb { flex-basis: 100%; }
+  html.layout-editorial .xdv-meta .xdv-fact, html.layout-editorial .xdv-days { display: none; }
+  html.layout-editorial .xdv-start { margin-left: auto; }
+  html.layout-editorial .xdv-cover { margin-left: calc(-1 * var(--page-x)); margin-right: calc(-1 * var(--page-x)); }   /* photo runs edge to edge on phones */
+  html.layout-editorial .xdv-plan i { width: 64px; }
+}
+@media (max-width: 900px) {
+  html.layout-editorial .split { padding-top: 40px; grid-template-columns: var(--page-x) [wide-start meta-start text-start] 1fr [wide-end meta-end text-end] var(--page-x); grid-template-rows: none; }
   html.layout-editorial .split > *, html.layout-editorial .sp-left * { grid-row: auto !important; }
   html.layout-editorial .sp-content .verse-info .eb, html.layout-editorial .sp-content .verse-text, html.layout-editorial .sp-content .verse-info .ref,
-  html.layout-editorial .fw, html.layout-editorial .sp-content .cta-block, html.layout-editorial .sp-content .cmt-card { margin-left: 12px; margin-right: 12px; }
+  html.layout-editorial .fw, html.layout-editorial .sp-content .cta-block, html.layout-editorial .sp-content .cmt-card { margin-left: 0; margin-right: 0; }
   html.layout-editorial .sp-right { height: auto; aspect-ratio: 3 / 2; max-height: 52vh; margin-bottom: 40px; }   /* short hero: verse shows sooner */
   html.layout-editorial .sp-content .verse-info .eb { order: 1; margin-bottom: 32px; } html.layout-editorial .sp-right { order: 2; }
   html.layout-editorial .sp-content .verse-text { order: 3; margin-top: 0; margin-bottom: 24px; } html.layout-editorial .sp-content .verse-info .ref { order: 4; }
+  html.layout-editorial .fw { gap: 16px; } html.layout-editorial .fw-thumb { width: 72px; height: 128px; border-radius: 8px; }   /* the speaker poster reads at phone size */
+  html.layout-editorial .fw-by { font-size: 17px; line-height: 24px; }
   html.layout-editorial .fw { order: 5; } html.layout-editorial .sp-content .cta-block { order: 6; } html.layout-editorial .sp-content .cmt-card { order: 7; }
   html.layout-editorial .sec.devo { padding-left: 0; }
   html.layout-editorial .dv-pull { position: static; width: auto; margin: 32px 0; font-size: 24px; line-height: 30px; }
@@ -1070,10 +1121,10 @@ html.layout-gallery .dv-img:hover .dv-img-share, html.layout-gallery .dv-img-sha
 @media (hover: none) { html.layout-gallery .dv-img-share { opacity: 1; } }
 @media (max-width: 600px) { html.layout-gallery .dv-pair { grid-template-columns: 1fr 1fr; gap: 8px; margin: 32px 0; } }
 
-html.layout-gallery .dv-body p.dv-h { margin: 40px 0 8px; font-family: Inter, sans-serif; font-size: .82em; font-weight: 600; line-height: 1.4; letter-spacing: -.005em; color: var(--text-everwhite, #fff); text-wrap: balance; }
+html.layout-gallery .dv-body p.dv-h { margin: 40px 0 8px; font-family: var(--font-sans); font-size: .82em; font-weight: 600; line-height: 1.4; letter-spacing: -.005em; color: var(--text-everwhite, #fff); text-wrap: balance; }
 html.layout-gallery .dv-body p.dv-h:first-child { margin-top: 0; }
 html.layout-gallery .dv-body p.dv-scr { margin: 28px 0; padding-left: 20px; border-left: 1px solid var(--border-default, rgba(255,255,255,.24)); font-family: var(--font-serif); font-size: 1.05em; line-height: 1.5; letter-spacing: -.004em; color: var(--text-everwhite, #fff); }
-html.layout-gallery .dv-body p.dv-scr .dv-scr-ref { margin-bottom: 6px; font-family: Inter, sans-serif; font-size: 13px; line-height: 16px; letter-spacing: 0; }
+html.layout-gallery .dv-body p.dv-scr .dv-scr-ref { margin-bottom: 6px; font-family: var(--font-sans); font-size: 13px; line-height: 16px; letter-spacing: 0; }
 
 html.layout-gallery .xcard { background: none; border: 0; border-top: 1px solid var(--border-subtle); border-radius: 0; padding: 32px 0 0; gap: 16px; backdrop-filter: none; -webkit-backdrop-filter: none; }
 html.layout-gallery .xcard .eb { font-size: 13px; line-height: 16px; color: var(--text-secondary); }
@@ -1155,6 +1206,8 @@ html.theme-light .gal-bg { display: none !important; }
   html.layout-gallery .gal-cap { height: auto; min-height: 40px; }
   html.layout-gallery .gal-cap #galCapRef { display: none; }   /* thumbnails + Share this art fit one line */
 }
+/* Editorial cover: full bleed, edge to edge of the page (outside the gutter) */
+html.layout-editorial .sp-right { grid-column: 1 / -1; }
 /* hero art on phones: shorter, so the verse shows sooner */
 @media (max-width: 600px) {
   html.layout-gallery .sp-right { height: round(down, 100cqi, var(--bl)); }   /* square instead of 3:4 */
@@ -1162,9 +1215,8 @@ html.theme-light .gal-bg { display: none !important; }
 }
 /* verse images in the story: a swipeable row that runs to the screen edges */
 @media (max-width: 600px) {
-  html.layout-editorial .dv-pair, html.layout-gallery .dv-pair { --bleed: 24px; display: flex; gap: 10px; margin: 32px calc(-1 * var(--bleed)); padding: 0 var(--bleed);
+  html.layout-editorial .dv-pair, html.layout-gallery .dv-pair { --bleed: var(--page-x); display: flex; gap: 10px; margin: 32px calc(-1 * var(--bleed)); padding: 0 var(--bleed);
     overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 var(--bleed); scrollbar-width: none; -webkit-overflow-scrolling: touch; }
-  html.layout-gallery .dv-pair { --bleed: 32px; }
   html.layout-editorial .dv-pair::-webkit-scrollbar, html.layout-gallery .dv-pair::-webkit-scrollbar { display: none; }
   html.layout-editorial .dv-img, html.layout-gallery .dv-img { flex: 0 0 80%; scroll-snap-align: start; }
 }
@@ -1247,6 +1299,7 @@ html.theme-light .gal-bg { display: none !important; }
         <div class="dp-opt" id="optText"><span>Verse</span><div class="seg" id="segText"><button type="button" data-v="beside">Beside</button><button type="button" data-v="over">On art</button></div></div>
         <div class="dp-opt" id="optBand"><span>Band</span><div class="seg" id="segBand"><button type="button" data-v="solid">Solid</button><button type="button" data-v="strata">Strata</button><button type="button" data-v="haze">Haze</button></div></div>
         <div class="dp-opt" id="optPanel"><span>Theme</span><div class="seg" id="segPanel"><button type="button" data-v="dark">Dark</button><button type="button" data-v="light">Light</button></div></div>
+        <div class="dp-bg" id="optBg" hidden><div class="dp-bg-head"><span>Hero image</span><button type="button" class="dp-copy" id="bgSave" hidden>Save for everyone</button></div><div class="dp-bg-list" id="bgList" role="radiogroup" aria-label="Hero image"></div><p class="dp-bg-note" id="bgNote"></p></div>
         <div class="dp-opt" id="optLink"><span>Share view</span><button type="button" class="dp-copy" id="copyView">Copy link</button></div>
         <p class="dp-hint"><kbd>&larr;</kbd> <kbd>&rarr;</kbd> step through days</p>
       </div>
@@ -1361,9 +1414,36 @@ html.theme-light .gal-bg { display: none !important; }
         </div>
       </div></div></section>
 
+      <!-- MOCK: partner plan devotionals that run after the day's story (content from plan 75965, Day 1) -->
+      <section class="xdevos" aria-label="More devotionals">
+        <article class="xdv" id="xdv1">
+          <div class="xdv-meta">
+            <p class="xdv-eb">Devotional</p>
+            <span class="xdv-pub"><i style="background-image:url(&quot;https://imageproxy.youversionapi.com/96x96/https://storage.googleapis.com/organizations.youversionapi.com/organization/49aebd7b-a540-44dd-b320-e51fa2cb06cb.jpg&quot;)"></i>World Vision</span>
+            <a class="xdv-mplan js-toast" href="#" data-toast="Opens the Plan (prototype)"><i style="background-image:url(&quot;https://imageproxy.youversionapi.com/https://s3.amazonaws.com/yvplans/75965/640x360.jpg&quot;)"></i><strong>Put Your Faith Into Action: A Six-Day Devotional</strong></a>
+            <span class="xdv-days">6-day plan · Day 1</span>
+            <button type="button" class="xdv-start js-toast" data-toast="Starts the Plan (prototype)">Start Plan</button>
+          </div>
+          <div class="xdv-main">
+            <div class="xdv-cover" role="img" aria-label="Children reading the Bible together" style="background-image:url(&quot;https://imageproxy.youversionapi.com/https://yv-partner-portal-uploads.s3.us-west-2.amazonaws.com/JbibC1KRrQnLFCiRj3aJQLCW&quot;)"></div>
+            <h3 class="xdv-title">Day 1: Habit</h3>
+            <div class="xdv-body" id="xdv1Body">
+              <p class="dv-scr"><span class="dv-scr-ref">Acts 2:42</span>And they devoted themselves to the apostles’ teaching and the fellowship, to the breaking of bread and the prayers.</p>
+              <p>Notice the use of “devoted.” Was the burgeoning church all in for just a cause or a cultural trend? No. They were practicing the cornerstone of the body of Christ: Hearing the preached Word, meeting together, enjoying rhythms of daily meals and communion, and <a href="https://www.worldvision.org/christian-faith-news-stories/keys-powerful-prayer-life-2022" target="_blank" rel="noopener">praying</a>. These seemingly simple practices — and others like Sabbath and fasting — have been forming God’s people into His living kingdom for millennia. When we act on the belief that God’s kingdom power can flourish through formative habits, done in trusting and repetitive faith in God, we’ll grow.</p>
+              <p>Without the formational rhythms of spiritual disciplines, we won’t just happen to become people who live for God, but daily habits can turn us into people who believe in His promises through any circumstance.</p>
+              <p class="dv-h">Reflect</p>
+              <p>Ask God to show you an area of your life that’s being formed more by the world than by His Word. How could a spiritual practice like contemplative prayer or fasting reorient yourself to His truth? Consider inviting a family member or friend to join you in this new discipline — accountability helps!</p>
+              <p class="dv-h">For kids and families</p>
+              <p>What’s one habit you could start, either on your own or with your family, that would help you grow closer to God this month?</p>
+            </div>
+            <button type="button" class="xdv-more" aria-expanded="false" aria-controls="xdv1Body">Continue reading</button>
+            <a class="xdv-plan js-toast" href="#" data-toast="Opens the Plan (prototype)"><i style="background-image:url(&quot;https://imageproxy.youversionapi.com/https://s3.amazonaws.com/yvplans/75965/320x320.jpg&quot;)"></i><span>From Day 1 of the Plan<strong>Put Your Faith Into Action: A Six-Day Devotional</strong></span></a>
+          </div>
+        </article>
+      </section>
       <aside class="qr-strip" aria-label="Get the app">
         <div class="qs-card">
-          <div class="qs-qr-wrap" id="qrWrap"><div class="qs-qr" role="img" aria-label="QR code: scan to get the Bible App"></div><span class="qs-sparkles" aria-hidden="true"><i style="--x:-6%;--y:12%;--s:16px;--d:.35s"><svg viewBox="0 0 24 24"><use href="#i-sparkle"/></svg></i><i style="--x:104%;--y:6%;--s:20px;--d:.9s"><svg viewBox="0 0 24 24"><use href="#i-sparkle"/></svg></i><i style="--x:96%;--y:58%;--s:12px;--d:1.5s"><svg viewBox="0 0 24 24"><use href="#i-sparkle"/></svg></i><i style="--x:-4%;--y:70%;--s:14px;--d:1.15s"><svg viewBox="0 0 24 24"><use href="#i-sparkle"/></svg></i><i style="--x:52%;--y:-5%;--s:12px;--d:1.9s"><svg viewBox="0 0 24 24"><use href="#i-sparkle"/></svg></i><i style="--x:70%;--y:104%;--s:16px;--d:.65s"><svg viewBox="0 0 24 24"><use href="#i-sparkle"/></svg></i></span></div>
+          <div class="qs-qr-wrap" id="qrWrap"><div class="qs-qr" role="img" aria-label="QR code: scan to get the Bible App"></div></div>
           <div class="qs-copy"><p class="qs-main">Install Bible App and get the Verse of the Day <em>every day!</em></p><p class="qs-fine">100% Free. No ads or purchases ever.</p></div>
           <div class="qs-footer">
             <div class="qs-badges">
@@ -1375,7 +1455,6 @@ html.theme-light .gal-bg { display: none !important; }
         </div>
       </aside>
 
-      <div class="replay-row"><button class="replay-btn" id="replayBtn" type="button">&#8635; Replay animation</button></div>
     </div>
   </div>
 </div>
@@ -1660,7 +1739,7 @@ html.theme-light .gal-bg { display: none !important; }
     }, { threshold: [0, 0.6] }).observe(strip);
   })();
 
-  /* Get the App QR badge: shimmer, sparkle and a little tilt when it first appears, then it rests */
+  /* Get the App QR badge: marks itself seen (the rating stars wait for it) */
   (function () {
     var wrap = $('#qrWrap'); if (!wrap || !window.IntersectionObserver) return;
     new IntersectionObserver(function (entries) {
@@ -1673,9 +1752,16 @@ html.theme-light .gal-bg { display: none !important; }
   })();
 
 
-  /* TEMPORARY: replay the QR and star animations */
-  $('#replayBtn').addEventListener('click', function () { document.dispatchEvent(new Event('votd-replay')); });
 
+
+  /* More devotionals (mock): Continue reading expands in place; collapsing returns you to the devotional's top */
+  $$('.xdv-more').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var a = b.closest('.xdv'), open = a.classList.toggle('open');
+      b.setAttribute('aria-expanded', open ? 'true' : 'false'); b.textContent = open ? 'Show less' : 'Continue reading';
+      if (!open && a.getBoundingClientRect().top < 0) a.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
   /* Custom: verse reference (After state). Same size as the devotional title, shrinks to stay on one line */
   var fitVerseRef = (function () {
     var ref = $('.verse-info .ref'), title = $('.devo-head h2');
@@ -1781,9 +1867,12 @@ html.theme-light .gal-bg { display: none !important; }
     /* Gallery art strip: the textless art first, then the day's verse images; auto-advances as the ring draws */
     var galThumbs = $('#galThumbs'), artList = [], artIdx = 0;
     function artThumbs() { return $$('#galThumbs .gth'); }
+    function skipBlank() { return artList.length > 1 && html.classList.contains('layout-gallery') && !html.classList.contains('gal-over'); }
+    window.votdArtRefresh = function () { if (artList.length) { galThumbs.hidden = artList.length - (skipBlank() ? 1 : 0) < 2; showArt(artIdx, true); } };
     function showArt(i, restart) {
       if (!artList.length) return;
       artIdx = (i + artList.length) % artList.length;
+      if (artIdx === 0 && skipBlank()) artIdx = 1;   // Gallery Beside leads with the verse images; the textless art waits for On art
       $$('#spRight .sp-slide').forEach(function (el, k) { el.classList.toggle('on', k === artIdx - 1); });
       artThumbs().forEach(function (b, k) {
         var on = k === artIdx;
@@ -1814,7 +1903,7 @@ html.theme-light .gal-bg { display: none !important; }
         b.addEventListener('click', function () { showArt(i, true); });
         galThumbs.appendChild(b);
       });
-      galThumbs.hidden = artList.length < 2;
+      galThumbs.hidden = artList.length - (skipBlank() ? 1 : 0) < 2;
       galThumbs.classList.toggle('run', artList.length > 1 && !reduceMotion);
       showArt(0, true);
     }
@@ -2105,6 +2194,7 @@ html.theme-light .gal-bg { display: none !important; }
       if (over) movable.forEach(function (e) { slot.appendChild(e); });
       else if (layout === 'gallery') movable.forEach(function (e) { if (e.parentNode === slot) spContent.appendChild(e); });   // other layouts place the lockup themselves
       if (window.fitVerseRef) window.fitVerseRef();
+      if (window.votdArtRefresh) window.votdArtRefresh();
     };
     function setGalText(t) {
       galText = t; html.classList.toggle('gal-over', t === 'over');
@@ -2143,9 +2233,18 @@ html.theme-light .gal-bg { display: none !important; }
       var q = $('#devoBody .dv-pull'), pair = $('#devoBody .dv-pair');
       if (!q) return;
       q.classList.remove('clash');
+      /* sit the quote's last line on the story's last line of text (the plan card's name when it shows) */
+      q.style.bottom = '';
+      if (getComputedStyle(q).position === 'absolute') {
+        var plan = $('#devoPlan'), tgt = plan && !plan.hidden && plan.offsetHeight ? plan : $$('#devoBody > p').pop();
+        var gb = function (el) { var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), t, lt; while ((t = w.nextNode())) if (t.textContent.trim()) lt = t; if (!lt) return null;
+          var r = document.createRange(), n = lt.textContent.replace(/\s+$/, '').length; r.setStart(lt, Math.max(0, n - 1)); r.setEnd(lt, n); var rc = r.getClientRects(); return rc.length ? rc[rc.length - 1].bottom : null; };
+        var tb = tgt && gb(tgt), qb = gb(q);
+        if (tb != null && qb != null) q.style.bottom = (q.getBoundingClientRect().bottom - qb) + (q.offsetParent.getBoundingClientRect().bottom - tb) + 'px';
+      }
       if (pair && getComputedStyle(q).position === 'absolute' && q.getBoundingClientRect().top < pair.getBoundingClientRect().bottom + 40) q.classList.add('clash');
     }
-    window.addEventListener('resize', pullClash); window.votdPullClash = pullClash;
+    window.addEventListener('resize', pullClash); window.votdPullClash = pullClash; if (document.fonts) document.fonts.ready.then(pullClash);   // re-seat once Aktiv and the serif have loaded
     function storyExtras(v) {
       /* never split a subhead from the paragraph it introduces: step back over any subheads */
       function slot(el) { while (el && el.previousElementSibling && el.previousElementSibling.classList.contains('dv-h')) el = el.previousElementSibling; return el; }
@@ -2272,13 +2371,53 @@ html.theme-light .gal-bg { display: none !important; }
       tiles[0].click();
     }
     tiles.forEach(function (t, i) { t.addEventListener('click', function () { showDesign(i); }); });
+    /* ---------- hero background picks: each day's alternate textless art (days.json `bgs`).
+       Clicking one previews it; "Save for everyone" stores it through /api/bg-picks, which every visitor reads. ---------- */
+    var PICKS_URL = '/api/bg-picks', bgPicks = {}, bgPreview = {}, picksOk = false;
+    function bgFor(v) { var u = v && (bgPreview[v.date] || bgPicks[v.date]); return u ? (v.bgs || []).filter(function (b) { return b.url === u; })[0] : null; }
+    function withPick(v) { var b = bgFor(v); if (!b) return v; var o = Object.assign({}, v, { bg: b.url }); if (b.theme) o.theme = b.theme; return o; }
+    function showBg(v) { var w = withPick(v); setBg(w.bg); setSplit(w); bgUI(); }
+    function bgUI() {
+      var v = sel && byDate[sel], box = $('#optBg'), list = $('#bgList'), save = $('#bgSave');
+      var bgs = (v && v.bgs) || [];
+      box.hidden = bgs.length < 2;
+      if (box.hidden) return;
+      var cur = (bgFor(v) || bgs[0]).url, saved = bgPicks[v.date] || bgs[0].url;
+      list.innerHTML = '';
+      bgs.forEach(function (b, i) {
+        var t = document.createElement('button'); t.type = 'button'; t.setAttribute('role', 'radio');
+        t.setAttribute('aria-checked', b.url === cur ? 'true' : 'false');
+        t.setAttribute('aria-label', (b.official ? 'Official image' : 'Alternate image ' + i) + (b.url === saved ? ', saved' : ''));
+        t.title = b.official ? 'Official (today\u2019s lesson)' : 'Alternate ' + i;
+        t.style.backgroundImage = 'url("' + b.url.replace('/1449x2576/', '/180x320/') + '")';
+        t.classList.toggle('on', b.url === cur); t.classList.toggle('saved', b.url === saved);
+        t.addEventListener('click', function () { if (b.url === (bgPicks[v.date] || bgs[0].url)) delete bgPreview[v.date]; else bgPreview[v.date] = b.url; $('#bgNote').textContent = ''; showBg(v); });
+        list.appendChild(t);
+      });
+      save.hidden = cur === saved;
+      if (!$('#bgNote').textContent) $('#bgNote').textContent = bgs.length + ' images for this verse' + (cur === saved ? '' : ' \u00b7 previewing');
+    }
+    $('#bgSave').addEventListener('click', function () {
+      var v = sel && byDate[sel], u = v && bgPreview[v.date]; if (!u) return;
+      var b = $('#bgSave'); b.disabled = true; b.textContent = 'Saving\u2026';
+      fetch(PICKS_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, credentials: 'same-origin', body: JSON.stringify({ date: v.date, url: u }) })
+        .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+        .then(function (all) { bgPicks = all || bgPicks; bgPicks[v.date] = u; delete bgPreview[v.date]; $('#bgNote').textContent = 'Saved \u2014 everyone now sees this image'; })
+        .catch(function (e) { $('#bgNote').textContent = 'Couldn\u2019t save here (' + e.message + '). Saving works on the Vercel preview.'; })
+        .then(function () { b.disabled = false; b.textContent = 'Save for everyone'; bgUI(); });
+    });
+    var picksLoad = fetch(PICKS_URL, { cache: 'no-store', credentials: 'same-origin' })
+      .then(function (r) { if (!r.ok || !/json/.test(r.headers.get('content-type') || '')) throw 0; return r.json(); })
+      .then(function (all) { picksOk = true; bgPicks = all || {}; if (sel && byDate[sel] && bgPicks[sel]) showBg(byDate[sel]); else bgUI(); })
+      .catch(function () {});
+
     function select(dateIso) {
       sel = dateIso;
       if (dateIso === null) { apply(orig); lbl.textContent = 'Prototype'; }
-      else { apply(byDate[dateIso]); lbl.textContent = short(dateIso) + (dateIso === todayIso ? ' · Today' : ''); }
+      else { apply(withPick(byDate[dateIso])); lbl.textContent = short(dateIso) + (dateIso === todayIso ? ' · Today' : ''); }
       window.votdDate = dateIso || null;
       if (window.votdSyncURL) window.votdSyncURL(); else try { history.replaceState(null, '', location.pathname + (dateIso ? '#' + dateIso : '')); } catch (e) {}
-      render();
+      render(); bgUI();
     }
     function step(n) {
       if (!days.length) return;

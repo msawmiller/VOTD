@@ -3,6 +3,7 @@
 // usage: node fetch-days.mjs <out.json>
 import { writeFileSync } from 'fs';
 import { themeFrom } from './palette.mjs';
+import { dayBgs } from './add-bgs.mjs';
 const H = { 'X-YouVersion-Client': 'youversion', 'X-YouVersion-App-Platform': 'ios', 'X-YouVersion-App-Version': '2025211', 'Referer': 'https://ios.youversionapi.com', 'Accept': 'application/json', 'Accept-Language': 'en' };
 const out = process.argv[2], BEFORE = 30, AFTER = 30, NIV = 111;
 const get = async u => { const r = await fetch(u, { headers: H }); if (!r.ok) throw new Error(r.status + ' ' + u); return r.json(); };
@@ -151,6 +152,7 @@ for (const d of days) {
   }
   // day palette from the background art (small rendition is plenty for color)
   if (day.bg) day.theme = await themeFrom(day.bg.replace('/1449x2576/', '/360x640/')).catch(e => (console.error('\n ! palette ' + e.message), undefined));
+  day.bgs = await dayBgs(usfm, day.bg, day.theme);   // alternates the prototype can switch to
   res.push(day);
   process.stdout.write(day.video ? 'v' : '.');
 }

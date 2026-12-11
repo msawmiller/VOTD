@@ -434,6 +434,41 @@ app.get('/api/search', (req, res) => {
   res.json({ results });
 });
 
+// ---------- Hero background picks for the /web prototype, shared by everyone ----------
+// GET returns { "YYYY-MM-DD": imageUrl }; POST { date, url } saves one. Stored as one JSON file in
+// Vercel Blob when the project has a Blob store (BLOB_READ_WRITE_TOKEN), else in a local file (dev).
+const PICKS_PATH = 'votd-web/bg-picks.json';
+const PICKS_FILE = join(__dirname, 'bg-picks.local.json');
+async function readPicks() {
+  if (process.env.BLOB_READ_WRITE_TOKEN) {
+    const { head } = await import('@vercel/blob');
+    try { const h = await head(PICKS_PATH); const r = await fetch(h.url + '?v=' + Date.now(), { cache: 'no-store' }); return r.ok ? await r.json() : {}; }
+    catch (e) { if (/not.?found/i.test(e?.name + e?.message)) return {}; throw e; }
+  }
+  const fs = await import('fs');
+  try { return JSON.parse(fs.readFileSync(PICKS_FILE, 'utf8')); } catch { return {}; }
+}
+async function writePicks(all) {
+  const body = JSON.stringify(all, null, 1);
+  if (process.env.BLOB_READ_WRITE_TOKEN) {
+    const { put } = await import('@vercel/blob');
+    await put(PICKS_PATH, body, { access: 'public', contentType: 'application/json', addRandomSuffix: false, allowOverwrite: true, cacheControlMaxAge: 60 });
+    return;
+  }
+  if (process.env.VERCEL) { const e = new Error('No Blob store connected to this project'); e.status = 503; throw e; }
+  (await import('fs')).writeFileSync(PICKS_FILE, body);
+}
+app.get('/api/bg-picks', async (_req, res) => {
+  try { res.set('Cache-Control', 'no-store').json(await readPicks()); }
+  catch (e) { console.error('bg-picks read', e); res.status(500).json({ error: 'read failed' }); }
+});
+app.post('/api/bg-picks', express.json({ limit: '4kb' }), async (req, res) => {
+  const { date, url } = req.body || {};
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date || '') || !/^https:\/\/imageproxy\.youversionapi\.com\/[\w\-./:,%]+$/.test(url || '')) return res.status(400).json({ error: 'bad date or url' });
+  try { const all = await readPicks(); all[date] = url; await writePicks(all); res.json(all); }
+  catch (e) { console.error('bg-picks write', e); res.status(e.status || 500).json({ error: e.message }); }
+});
+
 app.get('/', async (req, res) => {
   try {
     const requestedDate = req.query.date; // e.g. ?date=2026-01-15
