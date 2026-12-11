@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verse of the Day (web) · Developers</title>
+<link rel="preconnect" href="https://use.typekit.net" crossorigin>
+<link rel="stylesheet" href="https://use.typekit.net/wfn2tts.css">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet">
+<style>
+  :root { --page-x: 40px; --ink: #f2efe9; --ink2: rgba(242,239,233,.62); --line: rgba(242,239,233,.16); --paper: #121212; --panel: #1b1a1a; --code: #232121; }
+  @media (max-width: 639px) { :root { --page-x: 24px; } }
+  * { box-sizing: border-box; }
+  html { scroll-padding-top: 88px; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 400 16px/26px "aktiv-grotesk", "Inter", -apple-system, "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+  .bar { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 12px; height: 72px; padding: 0 var(--page-x); background: rgba(18,18,18,.92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+  .bar strong { font-size: 15px; font-weight: 500; }
+  .bar span { color: var(--ink2); font-size: 13px; }
+  .bar .sp { flex: 1; }
+  .btn { display: inline-flex; align-items: center; min-height: 36px; padding: 0 16px; border-radius: 18px; border: 1px solid var(--line); background: none; color: var(--ink); font: 500 13px/1 inherit; font-family: inherit; text-decoration: none; cursor: pointer; }
+  .btn:hover { border-color: var(--ink2); }
+  .btn.primary { background: var(--ink); color: var(--paper); border-color: var(--ink); font-weight: 700; }
+  .wrap { display: grid; grid-template-columns: 200px minmax(0, 760px); gap: 56px; justify-content: center; padding: 56px var(--page-x) 120px; }
+  nav.toc { position: sticky; top: 104px; align-self: start; max-height: calc(100vh - 128px); overflow: auto; font-size: 13px; line-height: 20px; }
+  nav.toc p { margin: 0 0 8px; font-size: 11px; line-height: 16px; font-weight: 500; color: var(--ink2); }
+  nav.toc a { display: block; padding: 3px 0; color: var(--ink2); text-decoration: none; }
+  nav.toc a:hover, nav.toc a.on { color: var(--ink); }
+  nav.toc a.h3 { padding-left: 12px; font-size: 12px; }
+  @media (max-width: 900px) { .wrap { grid-template-columns: minmax(0, 1fr); } nav.toc { display: none; } .bar span { display: none; } }
+  article h1 { margin: 0 0 20px; font-family: "Source Serif 4", Georgia, serif; font-size: clamp(32px, 3.4vw, 48px); font-weight: 400; line-height: 1.2; letter-spacing: -.025em; }
+  article h2 { margin: 72px 0 20px; padding-top: 32px; border-top: 1px solid var(--line); font-size: 28px; font-weight: 700; line-height: 1.15; letter-spacing: -.02em; }
+  article h3 { margin: 40px 0 12px; font-size: 18px; font-weight: 700; line-height: 24px; }
+  article p, article li { font-size: 16px; line-height: 26px; }
+  article p { margin: 0 0 14px; }
+  article ul, article ol { margin: 0 0 16px; padding-left: 22px; }
+  article li { margin: 4px 0; }
+  article strong { font-weight: 700; }
+  article a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  article hr { display: none; }
+  article code { padding: 1px 5px; border-radius: 4px; background: var(--code); font: 13px/1.5 ui-monospace, "SF Mono", Menlo, monospace; }
+  article pre { margin: 0 0 20px; padding: 16px 18px; border-radius: 10px; background: var(--code); overflow: auto; }
+  article pre code { padding: 0; background: none; font-size: 12.5px; line-height: 20px; }
+  article table { width: 100%; margin: 0 0 24px; border-collapse: collapse; font-size: 14px; line-height: 20px; display: block; overflow-x: auto; }
+  article th { text-align: left; font-size: 11px; line-height: 16px; font-weight: 500; color: var(--ink2); padding: 0 16px 8px 0; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  article td { padding: 10px 16px 10px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  article td code { font-size: 12px; }
+  .note { margin: 0 0 24px; padding: 14px 16px; border-radius: 10px; background: var(--panel); color: var(--ink2); font-size: 14px; line-height: 22px; }
+  .toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px); padding: 10px 18px; border-radius: 20px; background: #fff; color: #121212; font-size: 13px; font-weight: 700; opacity: 0; transition: all .25s; pointer-events: none; }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+</style>
+</head>
+<body>
+<header class="bar">
+  <strong>Verse of the Day · Developers</strong><span>Build spec for the web redesign</span>
+  <span class="sp"></span>
+  <a class="btn" id="back" href="./?layout=editorial&amp;theme=dark">Back to prototype</a>
+  <a class="btn" href="developers.md" target="_blank" rel="noopener">Raw .md</a>
+  <button class="btn primary" id="copy" type="button">Copy for your agent</button>
+</header>
+<div class="wrap">
+  <nav class="toc" id="toc" aria-label="Contents"><p>Contents</p></nav>
+  <article id="doc"><p class="note">Loading the spec…</p></article>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script>
+(function () {
+  try { var ref = document.referrer && new URL(document.referrer); if (ref && ref.origin === location.origin && !/developers/.test(ref.pathname)) document.getElementById('back').href = document.referrer; } catch (e) {}   // back to the exact view you came from
+  var md = '', doc = document.getElementById('doc'), toc = document.getElementById('toc');
+  function toast(t) { var e = document.getElementById('toast'); e.textContent = t; e.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(function () { e.classList.remove('show'); }, 1800); }
+  function slug(t) { return t.toLowerCase().replace(/[^\w\s-]/g, '').trim().replace(/\s+/g, '-'); }
+  fetch('developers.md', { cache: 'no-cache', credentials: 'same-origin' }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); }).then(function (t) {
+    md = t;
+    doc.innerHTML = window.marked ? marked.parse(t) : '<pre>' + t.replace(/[&<]/g, function (c) { return c === '&' ? '&amp;' : '&lt;'; }) + '</pre>';
+    doc.querySelectorAll('h2, h3').forEach(function (h) {
+      h.id = slug(h.textContent);
+      var a = document.createElement('a'); a.href = '#' + h.id; a.textContent = h.textContent; a.className = h.tagName.toLowerCase(); toc.appendChild(a);
+    });
+    doc.querySelectorAll('a[href^="http"]').forEach(function (a) { a.target = '_blank'; a.rel = 'noopener'; });
+    if (location.hash) { var el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
+    var links = [].slice.call(toc.querySelectorAll('a'));
+    var io = new IntersectionObserver(function (es) {   // highlight the section being read
+      es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (l) { l.classList.toggle('on', l.getAttribute('href') === '#' + e.target.id); }); });
+    }, { rootMargin: '-80px 0px -70% 0px' });
+    doc.querySelectorAll('h2, h3').forEach(function (h) { io.observe(h); });
+  }).catch(function (e) { doc.innerHTML = '<p class="note">Couldn’t load developers.md (' + e.message + '). If you’re on the Vercel preview, sign in to Vercel and reload.</p>'; });
+  document.getElementById('copy').addEventListener('click', function () {
+    if (!md) return;
+    var text = md.replace('# Verse of the Day (web): developer handoff', '# Verse of the Day (web): developer handoff\n\nSpec URL: ' + location.href.replace(/developers\.html.*$/, 'developers.md') + '\nPrototype: ' + location.href.replace(/developers\.html.*$/, '') + '\n');
+    navigator.clipboard.writeText(text).then(function () { toast('Copied. Paste it into your agent'); }, function () { toast('Couldn’t copy; use Raw .md'); });
+  });
+})();
+</script>
+</body>
+</html>

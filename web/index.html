@@ -463,6 +463,51 @@ html.tidy3 .cmt-counts { display: none; }
 @media (max-width: 900px) { .sidenav { display: none; } .main { margin-left: 0 !important; } .topbar { left: 0 !important; padding: 16px var(--page-x); } .col { width: calc(100cqi - 2 * var(--page-x)) !important; } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 
+/* ---------- Tablets and phones: bible.com's header (logo, search, Bible, language, menu, profile) and the side nav as a drawer ---------- */
+.m-menu, .m-logo, .m-cancel, .m-ico, .nav-scrim { display: none; }
+@media (max-width: 900px) {
+  .topbar { gap: 8px; }
+  .m-logo { display: block; order: 0; width: 124px; height: 26px; flex: none; margin-right: 8px; }   /* wider than the art at 26px tall, so dark (contain) and light (masked) draw the same size */
+  html.theme-light .topbar .m-logo::before { width: 26px; height: 26px; background-size: auto 26px; }
+  html.theme-light .topbar .m-logo::after { inset: 0 0 0 26px; -webkit-mask-position: -26px center; mask-position: -26px center; -webkit-mask-size: auto 26px; mask-size: auto 26px; }
+  .topbar .search { order: 1; flex: 1 1 auto; min-width: 0; max-width: 440px; }
+  .topbar .search input { font-size: 14px; }
+  .topbar .spacer { order: 2; flex: 0 0 8px; }
+  .topbar .day-btn .lbl { display: none; }   /* the date lives in the sheet; the bar keeps the icon */
+  .topbar .day-btn { width: 40px; padding: 0; justify-content: center; }
+  #getApp { display: none !important; }
+  .topbar .daypick { order: 3; }
+  .m-ico, .m-menu { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 20px; flex: none; color: var(--text-primary); }
+  .m-ico .icon, .m-menu .icon { width: 22px; height: 22px; }
+  .m-bible { order: 4; background: var(--surface-primary); }
+  .m-lang { order: 5; }
+  .m-menu { order: 6; }
+  .topbar .avatar { order: 7; }
+  /* the side nav slides in over the page */
+  /* the menu comes in from the right, as on bible.com (the menu button sits at the bar's right end) */
+  .sidenav { display: flex !important; position: fixed !important; top: 0; bottom: 0; left: auto !important; right: 0; height: 100%; width: min(300px, 84vw) !important; z-index: 60; transform: translateX(102%); transition: transform .3s cubic-bezier(.3,.7,.2,1); box-shadow: 0 0 40px rgba(0,0,0,.35); }
+  .sidenav .collapse { display: none; }
+  html.nav-open .sidenav { transform: none; }
+  .nav-scrim { display: block; position: fixed; inset: 0; z-index: 55; background: rgba(0,0,0,.5); opacity: 0; pointer-events: none; transition: opacity .3s; }
+  html.nav-open .nav-scrim { opacity: 1; pointer-events: auto; }
+  html.nav-open { overflow: hidden; }
+}
+@media (max-width: 719px) { .m-lang { display: none; } }
+/* phones: search folds to an icon (and takes the whole bar when tapped); Bible and language live in the drawer */
+@media (max-width: 599px) {
+  .topbar { gap: 4px; }
+  .m-bible, .m-lang { display: none; }
+  .topbar .search { flex: none; width: 40px; height: 40px; padding: 0; justify-content: center; cursor: pointer; background: none; }
+  .topbar .search input { flex: 0 0 0; width: 0; padding: 0; opacity: 0; }
+  .topbar .spacer { order: 0; flex: 1; }
+  .m-logo { margin-right: 0; }
+  .topbar .day-btn { background: none; }   /* a plain icon row, like bible.com */
+  .topbar.searching > :not(.search):not(.m-cancel) { display: none; }
+  .topbar.searching .search { order: 0; flex: 1; width: auto; padding-left: 12px; justify-content: flex-start; cursor: text; background: var(--surface-primary); }
+  .topbar.searching .search input { flex: 1; width: auto; opacity: 1; font-size: 16px; }   /* 16px keeps iOS from zooming in */
+  .topbar.searching .m-cancel { display: block; order: 1; padding: 0 4px 0 8px; font-size: 15px; font-weight: 600; color: var(--text-primary); }
+}
+
 /* ---------- Day picker (prototype): preview other days' verses ---------- */
 .daypick { position: relative; flex: none; }
 .day-btn { height: 40px; padding: 0 14px 0 12px; border-radius: 20px; display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 500; color: var(--text-primary); background: var(--surface-primary); transition: background .15s; }
@@ -710,7 +755,8 @@ html.theme-light #videoCard .time, html.theme-light #videoCard .creator, html.th
 html.theme-light #scrim { background: rgba(255,255,255,var(--scrim)); }
 html.theme-light .btn-stroked-m { border-color: currentColor; }
 html.theme-light .btn-stroked-m.on { background: var(--btn-contrast-fill); }
-html.theme-light .xcard, html.theme-light .qs-card { background: var(--surface-primary); }
+html.theme-light .xcard { background: var(--surface-primary); }
+html.theme-light .qs-card { background: none; backdrop-filter: none; -webkit-backdrop-filter: none; }   /* light: the app ask sits on the page, no box */
 /* light mode: the PNG's white wordmark is recolored through a mask; the red app icon is drawn untouched
    (inverting the whole image shifted the icon's colors) */
 html.theme-light .logo-full { position: relative; background: none; }
@@ -838,11 +884,14 @@ html.layout-gallery .sp-content .cta-block .cta button > span:not(.hwrap) { posi
 html.layout-gallery .fw-by { position: relative; top: -1px; }
 /* button text snaps to whole pixels, so a half-pixel shift overshoots: lift the baseline with the line box instead */
 html.layout-gallery .cmt-open span { line-height: 15px; margin-bottom: 1px; }
+/* re-measured with Aktiv Grotesk (the -.5px nudges above were tuned for Inter): these two already sit on the grid, and the comments link drops 1px onto it */
+html.layout-gallery .sp-content .verse-info .eb, html.layout-gallery .fw-label { top: 0; }
+html.layout-gallery .cmt-open span { line-height: 16px; margin-bottom: 0; }   /* lands .5px under the grid: button text snaps to whole pixels, so this is the closest it gets */
 /* caption row: 40px tall (thumbs 34 + 3px padding) with the 16px text centered, so it lands on the grid */
 html.layout-gallery .gal-thumbs { padding: 3px; }
 html.layout-gallery .gal-cap { height: 40px; }
 html.layout-gallery .sp-content .verse-text { --vlh: round(nearest, 1.26em, var(--bl)); line-height: var(--vlh); position: relative;
-  top: calc(round(nearest, var(--vlh) / 2 + .348em, var(--bl)) - var(--vlh) / 2 - .348em); }
+  top: calc(round(nearest, var(--vlh) / 2 + .35em, var(--bl)) - var(--vlh) / 2 - .35em); }   /* Source Serif 4: baseline = line center + .35em */
 
 /* ================= Picture in picture: a playing video follows you down the page in a corner mini player ================= */
 #pip { position: fixed; right: 24px; bottom: 24px; z-index: 80; display: none; }
@@ -885,6 +934,7 @@ html.tidy #pip .vid-controls .time, #pip .vid-controls .time { font-size: 12px; 
 .dp-bg-list button.on { opacity: 1; box-shadow: 0 0 0 2px var(--surface-elevated), 0 0 0 4px #fff; }
 .dp-bg-list button.saved::after { content: ""; position: absolute; right: 3px; top: 3px; width: 7px; height: 7px; border-radius: 50%; background: var(--brand-red); box-shadow: 0 0 0 1.5px #fff; }   /* the team's saved pick */
 .dp-bg-note { margin: 6px 0 0; min-height: 16px; font-size: 11px; line-height: 16px; color: var(--text-tertiary); }
+a.dp-copy { text-decoration: none; }
 .dp-copy:hover { background: var(--active-selected, rgba(255,255,255,.12)); }
 
 
@@ -911,7 +961,7 @@ html.layout-editorial .sp-content .verse-info .eb { grid-column: meta-start / te
 html.layout-editorial .eb-date { display: block; padding: 0; background: none; border-radius: 0; color: var(--ed-ink2); font-size: 0; font-weight: 400; letter-spacing: inherit; }
 html.layout-editorial .eb-date::after { content: attr(data-long); font-size: clamp(32px, 3.4vw, 48px); }
 /* masthead: the title in Source Serif 4, the date a quiet Inter line beneath */
-html.layout-editorial .sp-content .verse-info .eb { font-family: var(--font-serif); letter-spacing: -.015em; }
+html.layout-editorial .sp-content .verse-info .eb { font-family: var(--font-serif); letter-spacing: -.025em; }
 html.layout-editorial .eb-date { margin-top: 10px; font-family: var(--font-sans); letter-spacing: -.005em; }
 html.layout-editorial .eb-date::after { font-size: clamp(14px, 1.1vw, 17px); line-height: 1.4; font-variant-numeric: tabular-nums; }
 
@@ -974,7 +1024,7 @@ html.layout-editorial .col > .qr-strip { margin-top: 72px; padding-top: 120px; b
 @media (max-width: 900px) { html.layout-editorial .col > .qr-strip { margin-top: 40px; padding-top: 72px; } }
 html.layout-editorial .sec.devo { position: relative; padding-left: calc(var(--ed-meta) + var(--ed-gap)); container-type: normal; }
 html.layout-editorial .devo-head { margin-bottom: 28px; }
-html.layout-editorial .dv-eyebrow { font-size: 11px; font-weight: 500; line-height: 16px; color: var(--ed-ink2); margin-bottom: 8px; }
+html.layout-editorial .dv-eyebrow { font-size: 11px; font-weight: 500; line-height: 16px; color: var(--ed-ink2); margin-bottom: -4px; }   /* 8px to the title, with the head's 12px gap */
 html.layout-editorial .devo-head h2 { font-family: var(--font-sans); font-size: clamp(28px, 2.4vw, 36px); font-weight: 600; line-height: 1.12; letter-spacing: -.028em; color: var(--ed-ink); }
 html.layout-editorial .dv-body { max-width: none; font-family: var(--font-sans); font-size: 17px; line-height: 26px; letter-spacing: -.006em; color: var(--ed-ink); }
 html.layout-editorial .dv-body p { margin: 0 0 14px; }
@@ -1026,7 +1076,7 @@ html.layout-editorial .wall-label { font-size: 11px; font-weight: 500; line-heig
 html.layout-editorial .col > .xdevos { display: flex; flex-direction: column; gap: 72px; width: 100%; }
 html.layout-editorial .xdv { display: grid; grid-template-columns: var(--ed-meta) minmax(0, 1fr); column-gap: var(--ed-gap); padding-top: 32px; border-top: 1px solid var(--ed-line); color: var(--ed-ink); }
 html.layout-editorial .xdv-meta { display: flex; flex-direction: column; gap: 20px; align-self: start; position: sticky; top: 104px; }
-html.layout-editorial .xdv-eb { font-size: 11px; font-weight: 500; line-height: 16px; color: var(--ed-ink2); margin: 0; }
+html.layout-editorial .xdv-eb { font-size: 11px; font-weight: 500; line-height: 16px; color: var(--ed-ink2); margin: 0 0 -12px; }   /* the label sits close on the partner it names */
 html.layout-editorial .xdv-pub { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 500; line-height: 20px; color: var(--ed-ink); }
 html.layout-editorial .xdv-pub i { width: 32px; height: 32px; border-radius: 50%; flex: none; background: #fff center / cover no-repeat; box-shadow: inset 0 0 0 1px var(--ed-line); }
 html.layout-editorial .xdv-fact { display: block; font-size: 11px; font-weight: 500; line-height: 16px; color: var(--ed-ink2); }
@@ -1066,7 +1116,7 @@ html.layout-editorial .xdv-plan:hover strong { text-decoration: underline; text-
   html.layout-editorial .col > .xdevos { gap: 56px; }
   html.layout-editorial .xdv { grid-template-columns: 1fr; row-gap: 20px; }
   html.layout-editorial .xdv-meta { position: static; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
-  html.layout-editorial .xdv-eb { flex-basis: 100%; }
+  html.layout-editorial .xdv-eb { flex-basis: 100%; margin-bottom: -4px; }
   html.layout-editorial .xdv-meta .xdv-fact, html.layout-editorial .xdv-days { display: none; }
   html.layout-editorial .xdv-start { margin-left: auto; }
   html.layout-editorial .xdv-cover { margin-left: calc(-1 * var(--page-x)); margin-right: calc(-1 * var(--page-x)); }   /* photo runs edge to edge on phones */
@@ -1258,6 +1308,7 @@ html.layout-editorial .sp-right { grid-column: 1 / -1; }
 <symbol id="i-star-line" viewBox="0 0 24 24"><path d="M12 2.5l2.94 6.1 6.66.9-4.86 4.66 1.2 6.64L12 17.6l-5.94 3.2 1.2-6.64L2.4 9.5l6.66-.9z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
 <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 0l2.7 9.3L24 12l-9.3 2.7L12 24l-2.7-9.3L0 12l9.3-2.7z" fill="currentColor"/></symbol>
 </defs></svg>
+<div class="nav-scrim" id="navScrim" aria-hidden="true"></div>
 <aside class="sidenav" id="sidenav" aria-label="Primary">
     <div class="logo"><span class="logo-full" role="img" aria-label="Bible App"></span></div>
     <button class="collapse" id="collapseBtn" aria-label="Collapse navigation">
@@ -1280,10 +1331,15 @@ html.layout-editorial .sp-right { grid-column: 1 / -1; }
   </aside>
 <div class="main" id="main">
   <header class="topbar" id="topbar">
+    <button class="m-menu" id="mMenu" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="sidenav"><svg class="icon" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <span class="m-logo logo-full" role="img" aria-label="Bible App"></span>
     <label class="search">
       <svg class="icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.500"/><path d="M16 16l4 4"/></svg>
       <input type="text" placeholder="Search for verses, topics, or questions" aria-label="Search">
     </label>
+    <button class="m-cancel" id="mCancel" type="button">Cancel</button>
+    <button class="m-ico m-bible js-toast" type="button" aria-label="Bible" data-toast="Opens the Bible (prototype)"><svg class="icon" viewBox="0 0 24 24"><path d="M12 6c-2-1.5-5-2-8-1.5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-13C17 4 14 4.500 12 6zM12 6v13"/></svg></button>
+    <button class="m-ico m-lang js-toast" type="button" aria-label="Language" data-toast="Language picker (prototype)"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="M3.500 12h17M12 3.500c2.300 2.300 3.500 5.200 3.500 8.500s-1.200 6.200-3.500 8.500c-2.300-2.300-3.500-5.200-3.500-8.500s1.200-6.200 3.500-8.500z"/></svg></button>
     <span class="spacer"></span>
     <button class="btn btn-ghost-s" id="getApp">Get The App</button>
     <div class="daypick" id="dayPick">
@@ -1301,6 +1357,7 @@ html.layout-editorial .sp-right { grid-column: 1 / -1; }
         <div class="dp-opt" id="optPanel"><span>Theme</span><div class="seg" id="segPanel"><button type="button" data-v="dark">Dark</button><button type="button" data-v="light">Light</button></div></div>
         <div class="dp-bg" id="optBg" hidden><div class="dp-bg-head"><span>Hero image</span><button type="button" class="dp-copy" id="bgSave" hidden>Save for everyone</button></div><div class="dp-bg-list" id="bgList" role="radiogroup" aria-label="Hero image"></div><p class="dp-bg-note" id="bgNote"></p></div>
         <div class="dp-opt" id="optLink"><span>Share view</span><button type="button" class="dp-copy" id="copyView">Copy link</button></div>
+        <div class="dp-opt" id="optDev"><span>Developers</span><a class="dp-copy" id="devLink" href="developers.html">Build spec</a></div>
         <p class="dp-hint"><kbd>&larr;</kbd> <kbd>&rarr;</kbd> step through days</p>
       </div>
     </div>
@@ -1487,6 +1544,35 @@ html.layout-editorial .sp-right { grid-column: 1 / -1; }
   $('#getApp').addEventListener('click', function () { toast('Get the app (prototype)'); });
   $$('.nav-item, .recent').forEach(function (el) { el.addEventListener('click', function () { if (!el.classList.contains('active')) toast('Not part of this prototype'); }); });
   $('#collapseBtn').addEventListener('click', function () { html.classList.toggle('nav-collapsed'); });
+
+  /* phones: menu opens the side nav as a drawer; search starts as an icon and takes the bar when tapped */
+  (function () {
+    var menu = $('#mMenu'), scrim = $('#navScrim'), bar = $('#topbar'), field = bar.querySelector('.search input'), wasCollapsed = false;
+    function setNav(open) {
+      if (open) { wasCollapsed = html.classList.contains('nav-collapsed'); html.classList.remove('nav-collapsed'); }
+      else if (wasCollapsed) html.classList.add('nav-collapsed');
+      html.classList.toggle('nav-open', open); menu.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    menu.addEventListener('click', function () { setNav(!html.classList.contains('nav-open')); });
+    scrim.addEventListener('click', function () { setNav(false); });
+    $$('#sidenav .nav-item').forEach(function (b) { b.addEventListener('click', function () { if (html.classList.contains('nav-open')) setNav(false); }); });
+    function endSearch() { bar.classList.remove('searching'); field.value = ''; field.blur(); }
+    field.addEventListener('focus', function () { if (window.matchMedia('(max-width: 599px)').matches) bar.classList.add('searching'); });
+    field.addEventListener('blur', function () { if (!field.value) setTimeout(function () { if (document.activeElement !== field) bar.classList.remove('searching'); }, 120); });
+    $('#mCancel').addEventListener('mousedown', function (e) { e.preventDefault(); });
+    $('#mCancel').addEventListener('click', endSearch);
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape') return;
+      if (html.classList.contains('nav-open')) setNav(false);
+      if (bar.classList.contains('searching')) endSearch();
+    });
+    var fullPh = field.placeholder, mq = window.matchMedia('(max-width: 900px)');
+    var mqS = window.matchMedia('(max-width: 599px)');
+    function ph() { field.placeholder = mqS.matches ? 'Search verses and topics' : mq.matches ? 'Search verses, topics, and questions…' : fullPh; }
+    mqS.addEventListener('change', ph);
+    ph(); mq.addEventListener('change', ph);
+    window.matchMedia('(max-width: 900px)').addEventListener('change', function (m) { if (!m.matches) { if (html.classList.contains('nav-open')) setNav(false); bar.classList.remove('searching'); } });
+  })();
 
   /* fixed background gets a little darker as the page scrolls, so long text stays readable */
   function onScroll() { var p = Math.min(window.scrollY / 760, 1); html.style.setProperty('--scrim', (0.54 + 0.32 * p).toFixed(3)); }
@@ -2448,6 +2534,8 @@ html.layout-editorial .sp-right { grid-column: 1 / -1; }
     function close() { pop.hidden = true; btn.setAttribute('aria-expanded', 'false'); }
     btn.addEventListener('click', function (e) { e.stopPropagation(); if (pop.hidden) open(); else close(); });
     pop.addEventListener('click', function (e) { e.stopPropagation(); });
+    /* Build spec: navigate from script too, so it works in embedded browsers that ignore link taps inside the panel */
+    $('#devLink').addEventListener('click', function (e) { e.preventDefault(); location.assign(new URL('developers.html', location.href).href); });
     document.addEventListener('click', function () { if (!pop.hidden) close(); });
     grid.addEventListener('click', function (e) { var b = e.target.closest('.dp-day'); if (b && !b.disabled) select(b.getAttribute('data-d')); });
     $('#dpPrevM').addEventListener('click', function () { view = new Date(view.getFullYear(), view.getMonth() - 1, 1); render(); });
