@@ -158,6 +158,7 @@ svg { display: block; }
 .stage, .comments { color: var(--text-everwhite); }
 html { scroll-padding-top: 0; height: auto; --scrim: .54; --side: 220px; --panel: 0px; --avail: calc(100vw - var(--side) - var(--panel) - 64px); }
 html.nav-collapsed { --side: 64px; }
+@media (max-width: 900px) { html, html.nav-collapsed { --side: 0px; } }   /* the sidebar is hidden on phones and tablets: nothing should make room for it */
 
 body { height: auto; overflow-x: hidden; overflow-y: auto; background: #121212; }
 body::before { display: none; }
@@ -1027,7 +1028,7 @@ html.layout-editorial .wall-label { font-size: 11px; font-weight: 500; line-heig
   html.layout-editorial .split > *, html.layout-editorial .sp-left * { grid-row: auto !important; }
   html.layout-editorial .sp-content .verse-info .eb, html.layout-editorial .sp-content .verse-text, html.layout-editorial .sp-content .verse-info .ref,
   html.layout-editorial .fw, html.layout-editorial .sp-content .cta-block, html.layout-editorial .sp-content .cmt-card { margin-left: 12px; margin-right: 12px; }
-  html.layout-editorial .sp-right { height: auto; aspect-ratio: 4 / 5; margin-bottom: 40px; }
+  html.layout-editorial .sp-right { height: auto; aspect-ratio: 3 / 2; max-height: 52vh; margin-bottom: 40px; }   /* short hero: verse shows sooner */
   html.layout-editorial .sp-content .verse-info .eb { order: 1; margin-bottom: 32px; } html.layout-editorial .sp-right { order: 2; }
   html.layout-editorial .sp-content .verse-text { order: 3; margin-top: 0; margin-bottom: 24px; } html.layout-editorial .sp-content .verse-info .ref { order: 4; }
   html.layout-editorial .fw { order: 5; } html.layout-editorial .sp-content .cta-block { order: 6; } html.layout-editorial .sp-content .cmt-card { order: 7; }
@@ -1141,6 +1142,32 @@ html.pip-on.pip-docked #pip { animation: none; }
 html.theme-light { --ed-paper: #ffffff; }
 html.layout-split.panel-light .split, html.layout-gallery.panel-light .split { --sp-panel: #ffffff; --sp-ink: #121212; }
 html.theme-light .gal-bg { display: none !important; }
+
+/* ── Phones ── */
+#getApp { white-space: nowrap; }
+@media (max-width: 520px) { #getApp { display: none; } }   /* the app ask lives further down the page */
+@media (max-width: 900px) {
+  /* Gallery · On art: the art (with its caption) leads; the Watch block follows */
+  html.layout-gallery.gal-over .sp-right, html.layout-gallery.gal-over .gal-cap { order: -1; grid-row: auto; }
+  html.layout-gallery.gal-over .sp-left { grid-row: auto; }
+}
+@media (max-width: 600px) {
+  html.layout-gallery .gal-cap { height: auto; min-height: 40px; }
+  html.layout-gallery .gal-cap #galCapRef { display: none; }   /* thumbnails + Share this art fit one line */
+}
+/* hero art on phones: shorter, so the verse shows sooner */
+@media (max-width: 600px) {
+  html.layout-gallery .sp-right { height: round(down, 100cqi, var(--bl)); }   /* square instead of 3:4 */
+  html.layout-gallery.gal-over .sp-over .cmt-card { display: none; }   /* keep the art breathing above the verse */
+}
+/* verse images in the story: a swipeable row that runs to the screen edges */
+@media (max-width: 600px) {
+  html.layout-editorial .dv-pair, html.layout-gallery .dv-pair { --bleed: 24px; display: flex; gap: 10px; margin: 32px calc(-1 * var(--bleed)); padding: 0 var(--bleed);
+    overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 var(--bleed); scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  html.layout-gallery .dv-pair { --bleed: 32px; }
+  html.layout-editorial .dv-pair::-webkit-scrollbar, html.layout-gallery .dv-pair::-webkit-scrollbar { display: none; }
+  html.layout-editorial .dv-img, html.layout-gallery .dv-img { flex: 0 0 80%; scroll-snap-align: start; }
+}
 </style>
 </head>
 <body>
@@ -2104,6 +2131,8 @@ html.theme-light .gal-bg { display: none !important; }
           var h = /^#{1,6}\s+(.*)$/.exec(p);   // plan devotionals use markdown headings
           if (h) return '<p class="dv-h"><strong>' + esc(h[1].trim().replace(/:$/, '')) + '</strong></p>';
           if (p.length <= 40 && /:$/.test(p) && p.indexOf('\n') < 0) return '<p class="dv-h"><strong>' + esc(p.replace(/:$/, '')) + '</strong></p>';   // "Scriptures:", "Reflection:"
+          if (p.length <= 40 && /(\.\s*){2,}$|\u2026$/.test(p) && p.indexOf('\n') < 0) return '<p class="dv-h"><strong>' + esc(p.replace(/[\s.\u2026]+$/, '')) + '</strong></p>';   // "Prayer . . ."
+          if (/^\**(Prayer|Pause to Pray|Let'?s Pray)\**$/i.test(p)) return '<p class="dv-h"><strong>' + esc(p.replace(/\*/g, '')) + '</strong></p>';
           var c = SCRIPTURE_CITE.exec(p);   // "Isaiah 43:18–19 (NIV)– “Forget the former things…”"
           if (c) return '<p class="dv-scr"><span class="dv-scr-ref">' + esc(c[1].replace(/[-\u2013](?=\d)/g, '\u2013') + (c[2] ? ' ' + c[2] : '')) + '</span>' + lordSC(esc(c[3].trim())) + '</p>';
           return '<p>' + mdLinks(lordSC(esc(p))).replace(/\s*\n\s*/g, '<br>') + '</p>';
@@ -2141,8 +2170,11 @@ html.theme-light .gal-bg { display: none !important; }
         pair.style.setProperty('--n', ims.length);
         pair.innerHTML = ims.map(function (im, k) { return '<span class="dv-img" style="background-image:url(&quot;' + esc(im.square) + '&quot;)"><button type="button" class="wall-dl dv-img-share" aria-label="Share verse image ' + (k + 1) + '"><svg class="ico"><use href="#i-share"/></svg></button></span>'; }).join('');
         pair.addEventListener('click', function (e) { if (e.target.closest('.dv-img-share')) toast('Share sheet (prototype)'); });
-        var at = ps[Math.min(ps.length - 1, Math.max(2, Math.round(ps.length * 0.6)))];
-        body.insertBefore(pair, slot(at));
+        var at = slot(ps[Math.min(ps.length - 1, Math.max(2, Math.round(ps.length * 0.6)))]);
+        /* the images come before the prayer, never between its heading and its words or after it */
+        var ph = $$('#devoBody > p.dv-h').filter(function (h) { return /^(prayer|pause to pray|let'?s pray)\b/i.test(h.textContent.trim()); })[0];
+        if (ph && (ph.compareDocumentPosition(at) & Node.DOCUMENT_POSITION_FOLLOWING)) at = slot(ph);
+        body.insertBefore(pair, at);
       }
     }
     /* the prayer a devotional writes into its own text: "Prayer: …", or a "Prayer" heading and the paragraph after it */
